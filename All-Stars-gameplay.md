@@ -1,1 +1,6 @@
-work in progress, come back later
+# [![Homescreen](https://i.imgur.com/wjDmnqc.png)](/help/Homescreen/)
+# [![Items](https://i.imgur.com/jK0F2yh.png)](/help/Items/)
+# [![Lives](https://i.imgur.com/PtwYEht.png)](/help/Lives/)
+# [![Stories](https://i.imgur.com/fFcT4xy.png)](/help/Stories/)
+# [![Training camp](https://i.imgur.com/3Gz79wN.png)](/help/Training%20camp/)
+# [![Costumes change](https://i.imgur.com/cU0UKUA.png)](/help/Costumes%20change)
