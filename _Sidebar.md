@@ -5,13 +5,13 @@
 ## All Stars
 
 - [[About All Stars]]
-- [[Gameplay]]
+- [[All Stars gameplay]]
     - [[Homescreen]]
     - [[Items]]
     - [[Lives]]
     - [[Stories]]
     - [[Training camp]]
-    - [[Costumes changes]]
+    - [[Costumes change]]
 
 
 
