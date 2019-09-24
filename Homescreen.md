@@ -74,6 +74,6 @@ As your bond with the school idols deepens and increases, special stories called
 
 ![](https://i.imgur.com/B6iKz94.jpg?1)
 
-Side Episodes
+## Side Episodes
 
 Side episodes are basically like SIF side stories, they are unlocked by special training (training camp) or idolizing a card. The side episodes will be related to their costume and when unlocking the story, the particular costume will also be unlocked and can be used by going to ‘Accessories’.
