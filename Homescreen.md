@@ -34,7 +34,7 @@ Here is All Stars homescreen where you can browse through different buttons, acc
 
 | | | |
 |-|-|-|
-| 📓 | Notepad w. pencil; Here you can view the current and new missions and their rewards. |
+| 📓 | Notepad w. pencil | Here you can view the current and new missions and their rewards. |
 | 🎁| Giftbox | Get all of your rewards from either login bonus or other rewards here |
 | 🤝 | Friends | See your friendlist and (possibly) add more friends |
 | 👤| Rotate | Here you simply press the button and you can see your 'partner' in full mode |
