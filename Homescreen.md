@@ -1,9 +1,6 @@
 # ![Homescreen](https://i.imgur.com/wjDmnqc.png)
 
-Work in progress, please come back later!
-
-
-![](https://i.imgur.com/ZDhvWvi.jpg)
+![](https://i.imgur.com/aQX4BKR.jpg)
 
 Here is All Stars homescreen where you can browse through different buttons, access event/gacha banners/missions, see your current rank, AP, LP, G and Loveca Stars. You can also set a 'partner' that will be on your homescreen until you replace her.
 
