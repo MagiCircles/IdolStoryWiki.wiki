@@ -49,8 +49,6 @@ Here is All Stars homescreen where you can browse through different buttons, acc
 | ♚ | Accessories | Change your idols outfits here |
 | 🛒 | Shop | Purchase loveca stars, items ect here |
 
-![](https://i.imgur.com/6LG3EWb.jpg)
-
 
 
 
