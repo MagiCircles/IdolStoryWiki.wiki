@@ -21,7 +21,7 @@ The secret to a successful Live is a well prepared team for each song you will b
 ---
 
 
-**~ Notes ~**
+~ **Notes** ~
 
 There are  types of different notes that will be present in the live shows:
 
@@ -33,7 +33,7 @@ There are  types of different notes that will be present in the live shows:
 
 
 ---
-### **~ Further about Lives ~**
+### ~ **Further about Lives** ~
 
 
 
@@ -44,7 +44,7 @@ Make sure to level up and strengthen your cards before playing a live so that yo
 
 ---
 
-### **~ Building Units ~**
+### ~ **Building Units** ~
 ![](https://i.imgur.com/fYoY0IV.jpg)
 ![](https://i.imgur.com/TQN993V.jpg)
 
@@ -56,7 +56,7 @@ Make sure to eqip 'accessories' in the subunit arrangement screen to further boo
 ---
 
 
-### ~ Skills ~
+### ~ **Skills** ~
 
 ![](https://i.imgur.com/AJOQiUe.jpg)
 
