@@ -7,6 +7,7 @@
     - [[Items]]
     - [[Lives]]
     - [[Stories]]
+    - [[Episodes]]
     - [[Training camp]]
     - [[Costumes change]]
 
