@@ -1,10 +1,4 @@
-## Love Live!
-
-- [[About Love Live]]
-
-## All Stars
-
-- [[About All Stars]]
+- [About All Stars](/about_game/)
 - [[All Stars gameplay]]
     - [[Homescreen]]
     - [[Items]]
