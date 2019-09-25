@@ -8,7 +8,7 @@ Here is a little guide how the Live part of SIFAS will work.
 
 What must be remembered before you go ahead and play a live stage is that now it requires strategy and planning ahead, just like real time battles do!
 
-Another thing that will be important to remember is that your stamina will deplete *every time* you tap a note, soeven if you have perfect timing the stamina will still go down. Meaning that songs, especially high difficulty songs can not be cleared with a weak team. So focusing on strengthening and increasing your stamina is a good way of getting a strong team.
+Another thing that will be important to remember is that your stamina will deplete *every time* you tap a note, so even if you have perfect timing the stamina will still go down. Meaning that songs, especially high difficulty songs can not be cleared with a weak team. So focusing on strengthening and increasing your stamina is a good way of getting a strong team.
 
 The secret to a successful Live is a well prepared team for each song you will be playing.
 
@@ -51,7 +51,7 @@ Make sure to level up and strengthen your cards before playing a live so that yo
 A 9 person unit will be divided into groups of 3 subunits, each subunit having different skills and stat changes. During lives you can switch between the subunits using the marked arrows on the side of the screen, changing your strategy for certain parts of the live. 
 
 
-Make sure to eqip 'accessories' in the subunit arrangement screen to further boost idols cards stats and skills! 
+Make sure to eqip 'accessories' in the subunit arrangement screen to further boost the idols cards stats and skills! 
 
 ---
 
@@ -98,6 +98,6 @@ It shows which song you played,song rank, the amount of Voltage you scored, best
 
 ![](https://i.imgur.com/J40i7KG.jpg)
 
-Kizuna points will be giben out to everyone, witht he leader getting more than the others.
+Kizuna points will be given out to everyone, with the leader getting more than the others.
 To get to kizuna rank 1 for R cards, you much get 60 kizuna points.
 ![](https://i.imgur.com/PMdFmDk.jpg)
