@@ -10,10 +10,11 @@ Each Training Camp will cost 1 AP.
 
 
 Each training session image shows what kind of item you can obtain, drop rate and rarity.
-• **Bronze:** Very common
-• **Silver:** Common
-• **Gold (?):** Rare
-• **Multicolored:** Very rare
+
+- **Bronze:** Very common
+- **Silver:** Common
+- **Gold (?):** Rare
+- **Multicolored:** Very rare
 
 
 
