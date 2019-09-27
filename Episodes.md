@@ -1,39 +1,98 @@
 # ![Episodes](https://i.imgur.com/M4Nr0Kj.png)
 
-**Episode**
+~ **Episodes** ~
 ===
-![](https://i.imgur.com/nAX1KAn.jpg)
+
+![](https://i.imgur.com/EPiWmC6.jpg)
 
 
-In the tab [*Episodes*] you can view both Kizuna Stories and Side Stories as you progress in the game and increase your ond with the school idols. Both the side stories and bond episodes will be fully voiced but you can of course choose to have it on mute if you want to.
+To change your school idol's costume, first go to 'Episodes' and click on Full List.
 
-**But what is Kizuna and how can it be increased?**
+![](https://i.imgur.com/G37Mn9s.jpg)
+![](https://i.imgur.com/HloK1rI.jpg)
+![](https://i.imgur.com/aBURaj6.jpg)
 
-Kizuna means ‘bond’ and it can be increased by a number of ways
+You can choose your partnered girl or any other girl from any of the groups and click on her, you'l be taken to her page.
 
-- Live Show
-- Communicating (ex. Touching them on the homescreen)
+![](https://i.imgur.com/lzQtanY.jpg)
 
-As your bond with the school idols deepens and increases, special stories called ‘Kizuna Episode’ will be unlocked at certain levels where you can enjoy a deeper story between you and your favourite idol. Items for special training will be unlocked as well.
+On this screen you will find these
+
+**Kizuna Episodes** (キズナエピソード) = View the kizuna episodes with your and your school idol.
+**Side Episodes** (サイドエピソード)= View the idol's side stories
+**Voice** (ボイス)= Listen to many voice lines that is currently unlock. Some will unlock after a certain kizuna lvl is reached.
+**Change costume** (きせかえ)= Here you can change your school idols costume and background.
+**School Idol** (スクールアイドル): View all the available cards of the school idol.
+**Music Participation** (参加楽曲)= Which songs she has taken part in (group, duo or solo songs)
+
+**Sidebar**
+**Navigation Settings**
+**Kizuna Reward List:** Here you can see the cleared rewards you obtained through leveling up your kizuna withe your idol and the unlocked ones
+Profil
+
+
+---
+## **Changing Costumes + background**
+
+![](https://i.imgur.com/QSuJDsA.jpg)
+
+This is where you can change your idol's costume how many times you want. The unlocked ones can also e seen but not accessed until you obtained the right card and unlocked her sidestory from the special training.
+
+Kotori's 3 obtainable outfits right now are
+
+- Lovely Paris
+- Fresh Fruits Parlor
+- Otonokizaka Winter Uniform
+
+
+**Backgrounds**
+
+![](https://i.imgur.com/2aTiQ8b.jpg)
+
+Here you can change the current background. Many of these are still locked but they will open once the proper goal has been cleared.
 
 ---
 
-## **Kizuna Episodes**
-![](https://i.imgur.com/iFVWCKJ.jpg)
-![](https://i.imgur.com/VAVw7Ny.png)
+### **Kizuna Episodes**
 
+![](https://i.imgur.com/a53lRcQ.jpg)
 
-In Kizuna Episode you can read stories with you (the player) and the school idol of your choosing. Each girl will have a number of chapters as you increase their bond with you, and them opening up to you more and more by either touching them or playing lives with them.
+Here is the list of Kizuna Episodes. You unlock each chapter through leveling up your Kizuna level with any idol.
 
 
 
 ---
 
+### Side Episodes
 
-## **Side Episodes**
-![](https://i.imgur.com/hz7L7bX.jpg)
+![](https://i.imgur.com/mNj3TJO.jpg)
 
-When a side episode has been obtained, this page will pop up and ask you if you want to have it voiced or without. You can of course choose to cancel this and read it another time.
+Side Episodes are really similar to the Kizuna Episodes, but instead of leveling up your kizuna level, you must obtain said card and unlock it at special training to read it.
 
-This particular side episode is called '*Eating bread with Kotori-chan*'
-![](https://i.imgur.com/2G5TYBl.jpg)
+
+---
+
+### **Voice**
+
+![](https://i.imgur.com/6ui2BFP.jpg)
+
+Unlock more voice lines from cards through the special training.
+
+
+
+---
+
+### **School Idol**
+![](https://i.imgur.com/FH3Om2s.jpg)
+
+Here you can see all of the available cards of your school idol and their awakened versions.
+You can also click on the locked cards to see the full screen image as well.
+
+
+---
+
+### **Music Participating**
+
+![](https://i.imgur.com/Aomd63A.jpg)
+
+You can both see which songs (group, duo and solo) your school idol is in. When any song is unlocked it takes you to the Live page so you cna play said song.
