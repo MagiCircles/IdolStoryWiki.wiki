@@ -19,19 +19,27 @@ You can choose your partnered girl or any other girl from any of the groups and 
 On this screen you will find these
 
 **Kizuna Episodes** (キズナエピソード) = View the kizuna episodes with your and your school idol.
+
 **Side Episodes** (サイドエピソード)= View the idol's side stories
+
 **Voice** (ボイス)= Listen to many voice lines that is currently unlock. Some will unlock after a certain kizuna lvl is reached.
+
 **Change costume** (きせかえ)= Here you can change your school idols costume and background.
+
 **School Idol** (スクールアイドル): View all the available cards of the school idol.
+
 **Music Participation** (参加楽曲)= Which songs she has taken part in (group, duo or solo songs)
 
 **Sidebar**
+
 **Navigation Settings**
+
 **Kizuna Reward List:** Here you can see the cleared rewards you obtained through leveling up your kizuna withe your idol and the unlocked ones
 Profil
 
 
 ---
+
 ## **Changing Costumes + background**
 
 ![](https://i.imgur.com/QSuJDsA.jpg)
