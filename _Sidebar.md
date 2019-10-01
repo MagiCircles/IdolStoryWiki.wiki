@@ -9,7 +9,6 @@
     - [[Stories]]
     - [[Episodes]]
     - [[Training camp]]
-    - [[Costumes change]]
 
 
 
