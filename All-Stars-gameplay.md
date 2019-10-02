@@ -4,4 +4,3 @@
 # [![Stories](https://i.imgur.com/fFcT4xy.png)](/wiki/Stories/)
 # [![Episodes](https://i.imgur.com/M4Nr0Kj.png)](/wiki/Episodes/)
 # [![Training camp](https://i.imgur.com/3Gz79wN.png)](/wiki/Training%20camp/)
-# [![Costumes change](https://i.imgur.com/cU0UKUA.png)](/wiki/Costumes%20change)
