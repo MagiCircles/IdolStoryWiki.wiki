@@ -8,6 +8,7 @@
     - [[Lives]]
     - [[Stories]]
     - [[Episodes]]
+    - [[Special Training]]
     - [[Training camp]]
 
 
