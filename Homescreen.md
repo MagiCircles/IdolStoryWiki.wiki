@@ -5,7 +5,7 @@ SIFAS [Homescreen]
 
 
 
-![](https://i.imgur.com/aQX4BKR.jpg)
+![](https://i.imgur.com/qBb9pVe.jpg)
 
 Here is All Stars homescreen where you can browse through different buttons, access event/gacha banners/missions, current rank, AP, LP, G and Loveca Stars. You can also set a 'partner' to your homescreen, perhaps your best girl?
 
@@ -50,5 +50,48 @@ Here is All Stars homescreen where you can browse through different buttons, acc
 | 🛒 | Shop | Purchase loveca stars, items ect here |
 
 
+--------------------------------------------------------------
+
+### School Idol Tabs
+
+![](https://i.imgur.com/gw0HlPp.jpg)
 
 
+### Live Organisation
+
+![](https://i.imgur.com/PXOea2X.jpg)
+
+Here you can change and create different units for the Live mode.
+
+| | |
+|-|-|
+
+| Change Name: | Change your units name |
+
+| Live Unit [1/20]:| Shows which unit you currently are on |
+
+| Change: Change your costume for your idols |
+
+| Automatic Organization: | Either get a recommended unit, decide by rarity/attribute/group/type or get a batch of accessories for all the idols in your current unit. |
+
+| Organize All: Change all 9 members in your current unit. You can however switch to just change one at a time if you want. |
+
+| Strategy - Accessory Edit: | Equip your accessories to the members in your unit. |
+
+
+
+### Training Camp Units
+
+![](https://i.imgur.com/1BT1Ict.jpg)
+
+Here you simply arrange your teams for the Training Camp and of course change the unit names.
+
+
+
+### Special Training
+
+![](https://i.imgur.com/BJ8sLCT.jpg)
+
+In Special Training you can level up your cards, unlock special skills/voice lines/stories and raise your stats.
+
+More about this feature in the Special Training page
