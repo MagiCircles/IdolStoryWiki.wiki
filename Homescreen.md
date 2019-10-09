@@ -71,7 +71,6 @@ Here you can change and create different units for the Live mode.
 | Strategy - Accessory Edit: | Equip your accessories to the members in your unit. |
 
 
-
 ### Training Camp Units
 
 ![](https://i.imgur.com/qwBsaTd.jpg)
@@ -88,7 +87,6 @@ In Special Training you can level up your cards, unlock special skills/voice lin
 More about this feature in the Special Training page
 
 
-
 ### School Idol List
 
 ![](https://i.imgur.com/5N4FY94.jpg)
@@ -97,6 +95,6 @@ Here you can view your desired card's stat/skill/group/subunit/year and the card
 
 | | |
 |-|-|
-| ⟲ | Switch | Change between the unidolized and idolized ver (if you have unlocked the cards awakened form) |
+| ⟲ | Switch | Change between the unidolized and idolized ver. if you have unlocked the cards awakened form |
 | ★ | Favorite | Set your desired partner between any of the idols |
 | 🔍 | Magnifying Glass | See the card in a much larger size|
