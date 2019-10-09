@@ -65,17 +65,11 @@ Here you can change and create different units for the Live mode.
 
 | | |
 |-|-|
-
 | Change Name: | Change your units name |
-
 | Live Unit [1/20]:| Shows which unit you currently are on |
-
-| Change: Change your costume for your idols |
-
+| Change: | Change your costume for your idols |
 | Automatic Organization: | Either get a recommended unit, decide by rarity/attribute/group/type or get a batch of accessories for all the idols in your current unit. |
-
-| Organize All: Change all 9 members in your current unit. You can however switch to just change one at a time if you want. |
-
+| Organize All: | Change all 9 members in your current unit. You can however switch to just change one at a time if you want. |
 | Strategy - Accessory Edit: | Equip your accessories to the members in your unit. |
 
 
