@@ -95,6 +95,6 @@ Here you can view your desired card's stat/skill/group/subunit/year and the card
 
 | | |
 |-|-|
-| ⟲ | Switch | Change between the unidolized and idolized ver. if you have unlocked the cards awakened form |
-| ★ | Favorite | Set your desired partner between any of the idols |
-| 🔍 | Magnifying Glass | See the card in a much larger size|
+| Switch | Change between the unidolized and idolized ver. if you have unlocked the cards awakened form |
+| Favorite | Set your desired partner between any of the idols |
+| Magnifying Glass | See the card in a much larger size|
