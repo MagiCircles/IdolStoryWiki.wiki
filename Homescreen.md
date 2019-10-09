@@ -3,9 +3,7 @@
 SIFAS [Homescreen]
 ===
 
-
-
-![](https://i.imgur.com/qBb9pVe.jpg)
+![](https://i.imgur.com/gl9pdta.jpg)
 
 Here is All Stars homescreen where you can browse through different buttons, access event/gacha banners/missions, current rank, AP, LP, G and Loveca Stars. You can also set a 'partner' to your homescreen, perhaps your best girl?
 
@@ -54,12 +52,12 @@ Here is All Stars homescreen where you can browse through different buttons, acc
 
 ### School Idol Tabs
 
-![](https://i.imgur.com/gw0HlPp.jpg)
+![](https://i.imgur.com/xm7vltq.jpg)
 
 
 ### Live Organisation
 
-![](https://i.imgur.com/PXOea2X.jpg)
+![](https://i.imgur.com/crKdcLQ.jpg)
 
 Here you can change and create different units for the Live mode.
 
@@ -76,16 +74,29 @@ Here you can change and create different units for the Live mode.
 
 ### Training Camp Units
 
-![](https://i.imgur.com/1BT1Ict.jpg)
+![](https://i.imgur.com/qwBsaTd.jpg)
 
 Here you simply arrange your teams for the Training Camp and of course change the unit names.
 
 
-
 ### Special Training
 
-![](https://i.imgur.com/BJ8sLCT.jpg)
+![](https://i.imgur.com/YmZlTQH.jpg)
 
 In Special Training you can level up your cards, unlock special skills/voice lines/stories and raise your stats.
 
 More about this feature in the Special Training page
+
+
+
+### School Idol List
+
+![](https://i.imgur.com/5N4FY94.jpg)
+
+Here you can view your desired card's stat/skill/group/subunit/year and the cards current level and break through node.
+
+| | |
+|-|-|
+| ⟲ | Switch | Change between the unidolized and idolized ver (if you have unlocked the cards awakened form) |
+| ★ | Favorite | Set your desired partner between any of the idols |
+| 🔍 | Magnifying Glass | See the card in a much larger size|
