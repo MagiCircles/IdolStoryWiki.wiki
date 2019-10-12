@@ -1,8 +1,8 @@
 # 🌼🎀Idol Story Activity & Comment Policy🎀🌼
 
-To maintain Idol Story as an all-inclusive and friendly place for Love Live! fans, we ask that you abide by these rules when posting Activities and comments. These rules are both for user guidance and for staff to use in their moderation of Activities and comment. In the case that an offense falls into multiple categories, the incident will fall under whichever category has a more severe punishment.
+To maintain Idol Story as an all-inclusive, friendly and safe place for Love Live! fans, we ask that you abide by these rules when posting Activities and comments. These rules are both for user guidance and for staff to use in their moderation of Activities and comments. In the case that an offense falls into multiple categories, the incident will fall under whichever category has a more severe punishment.
 
-In short, **we ask you not post pornographic images, threaten or display violence in any matter, use excessive explicit language, communicate about illegal drug usage or display any personal information that would incriminate you.**
+In short, **we ask you not post pornographic (and other NSFW) photos and text, threaten or display violence in any matter, use excessive explicit language, communicate about illegal drug usage or display any personal information that would incriminate you.**
 
 ## Rudeness & Harassment
 
@@ -18,13 +18,13 @@ Rudeness will be warned, and offending users will be expected to apologize. Hara
 - Any attempts to put another user down will be considered harassment, and immediate disciplinary action will be taken. Staff members reserve the right to delete posts and accounts, as well as apply any other applicable punishments towards such users without warning when it comes to harassment.
 - All of the above applies to mods as well. Disrespecting or harassing us will be treated just like it would with any other user, and you will be punished accordingly. Conversely, these rules also apply to the mods themselves. Please report such behaviour through the report system.
 - Racism, hate speech, and other such actions are inexcusable, and the user will have their accounts removed until a resolution is reached.
-- If you witness any bullying or users threatening real-harm, report the behaviour ASAP and send a DM on Twitter so that we can take action quickly.
+- If you witness any bullying or users threatening real-harm, report the behaviour ASAP and send a direct message on Twitter so that we can take action quickly.
 
 ## "Discourse" Posting
 
 We will consider "discourse posting" as a part of harassment/rudeness at varying degrees. The term “discourse” will be defined as:
 
-- Intentionally posting memes/images/text to upset a significant or particular part of the fanbase.
+- Intentionally posting memes/images/text to upset a significant or particular part of the fanbase and/or individual site users.
 - Harmful "unpopular opinion" posts. (Example: "Unpopular Opinion but Honoka is a sh*tty character!" -- No basis or intelligible discussion)
 - Discussion that leads to no conclusion and ends up in hate-posts toward characters or individual users because of said discussion.
 - Debate on sexual intention/sexualization of characters in official art, fan works, etc.
@@ -34,9 +34,21 @@ We will consider "discourse posting" as a part of harassment/rudeness at varying
 The term “spam” will be defined as:
 - Excessive copypasta, emoting, advertising, and random lines of text.
 - Repetitive text without any real content/context.
+- Posts which include unreasonable usage of text font edits (i.e: a whole post using large text just to be seen).
 - Repetitive image posting with no context.
 
-In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offences will be applicable to account restriction.
+In general, offenders will at first be warned and staff will delete any activity with spam without discrimination. Further offenses will be applicable to account restriction.
+
+## Advertising & Promoting
+
+Besides promoting and sharing posts related to Love Live! from social media, advertising and promoting groups, organizations, and unsolicited offers is prohibited. 
+
+This includes, but is not limited to:
+- Links to Facebook groups
+- Links to Discord servers
+- Unsolicited offers and proposals (asking users to click an outgoing link for your gain and the like)
+
+Any post that is seen to be advertising a group/organization not authorized or partnered with Idol Story to gain attention and traction will be deleted followed by a warning. Making similar posts several times, commenting your advertisement under posts/profiles, bumping the post through liking or editing and the like will be eligible for account restriction. Please report any shady outgoing links you believe we should check out.
 
 ## Regarding Artwork
 
