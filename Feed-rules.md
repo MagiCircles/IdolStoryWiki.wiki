@@ -52,7 +52,7 @@ Any post that is seen to be advertising a group/organization not authorized or p
 
 ## Regarding Artwork
 
-All artwork not made by yourself **MUST** be correctly sourced to the original artist. We have a **Zero Tolerance** policy for unsourced and stolen artwork. If you use official *Love Live!* images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own artwork, be sure to link all information about exchanging money or goods **off of the site**.
+All artwork not made by yourself **MUST** be correctly sourced to the original artist. We have a **Zero Tolerance** policy for unsourced and stolen artwork. If you use official *Love Live!* images, however, the credit is not necessary as it is pulled from official depots. If you want to advertise commissions for your own artwork, be sure to link all information about exchanging money or goods **off of the site**. This also applies to handmade content and cosplay. Do NOT post cosplay that isn’t yours unless authorized. 
 
 ## Transactions
 
