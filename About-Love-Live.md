@@ -20,7 +20,7 @@ Love Live! made another mobile debut with Love Live! School Idol Festival: All S
 
 ![Love Live! School Idol Festival ~after school ACTIVITY~ (SIFAC), Arcade, 2016](https://i.imgur.com/qUhwhxE.jpg)
 
-In December 2016, Love Live! School Idol Festival ~after school ACTIVITY~ (SIFAC) was released in arcade stores in Japan and was developed by Square Enix. Similarly to SIF, the game features nine icons the players must press on the machine but more than two icons can appear at once, often forcing players to use their palms to press across buttons. AC and SIF have had multiple cross-campaigns, allowing players to play beatmaps from each game on the other (EG Snow Halation) and SIF has received card art featured in AC, including Zodiac and Starlight Sailor.
+In December 2016, Love Live! School Idol Festival \~after school ACTIVITY~ (SIFAC) was released in arcade stores in Japan and was developed by Square Enix. Similarly to SIF, the game features nine icons the players must press on the machine but more than two icons can appear at once, often forcing players to use their palms to press across buttons. AC and SIF have had multiple cross-campaigns, allowing players to play beatmaps from each game on the other (EG Snow Halation) and SIF has received card art featured in AC, including Zodiac and Starlight Sailor.
 
 ![Love Live! Anime and Love Live! Sunshine!! Anime](https://i.imgur.com/XxeMXv2.png)
 
