@@ -1,3 +1,5 @@
+**UNDER CONSTRUCTION**
+
 ![Love Live! idols and voice actresses, 2010](https://i.imgur.com/O0LCh5p.jpg)
 
 **Love Live! School Idol Project** was launched in **August 2010** as a co-production of Dengeki G's Magazine, the music label **Lantis**, and the animation studio **Sunrise**. The franchise originally started with the debut of the group **μ’s**, consisting of Honoka Kosaka, Kotori Minami, Umi Sonoda, Rin Hoshizora, Hanayo Koizumi, Maki Nishikino, Eli Ayase, Nozomi Tojo and Nico Yazawa. Later additions came with **Aqours** in April 2015 and **Nijigasaki** high school club revealed in 2017, implemented in September 2019. As a series, numerous music CDs and music videos have been released, also including four anime seasons, two radio shows, the manga School Idol Diary, two films, and four games.
@@ -20,8 +22,7 @@ Four years later in March 2017, **Perfect Dream Project** (PDP) was officially a
 
 Love Live! made another mobile debut with **Love Live! School Idol Festival: All Stars!** (SIFAS or sometimes called LLAS) on September 26th 2019 in Japan. SIFAS differentiates from its predecessor in that it focuses primarily on an "RPG" aspect rather than the rhythm aspect, although it is still present. The game maintains the nine member formation with strategy and team building being necessary to clear the song, in addition to skill. The girls of Nijigasaki made their official debut into the Love Live! series, although they had already released solo albums prior, but also features μ’s and Aqours. Although still in its early stages, many features and amendments are being added in order to make it "the greatest, best idol game" ever.
 
-![Love Live! School Idol Festival ~after school ACTIVITY~ (SIFAC), Arcade, 2016](https://i.imgur.com/qUhwhxE.jpg)
-
+![Love Live! School Idol Festival ~after school ACTIVITY~ (SIFAC), Arcade, 2016]
 In December 2016, **Love Live! School Idol Festival \~after school ACTIVITY~** (SIFAC) was released in arcade stores in Japan and was developed by **Square Enix**. Similarly to SIF, the game features nine icons the players must press on the machine but more than two icons can appear at once, often forcing players to use their palms to press across buttons. AC and SIF have had multiple cross-campaigns, allowing players to play beatmaps from each game on the other (EG Snow Halation) and SIF has received card art featured in AC, including Zodiac and Starlight Sailor.
 
 ![Love Live! Anime and Love Live! Sunshine!! Anime](https://i.imgur.com/XxeMXv2.png)
