@@ -3,17 +3,17 @@
 In-Game Items
 ===
 
-Here will all the in-game items lie. So if you're unsure of what an item does then drop by this page to find out!
+If you're unsure of what an item does then drop by this page to find out!
 
 ### ~ **General Items** ~
 
-![](https://i.imgur.com/S8SVT6M.png) **Loveca Stars** = The games new currency.
+![](https://i.imgur.com/S8SVT6M.png) **Star Gems** = Used to Scout idols, refill LP and AP, etc.
 
-![](https://i.imgur.com/GVUmJWi.png) **Gold** = Another new currency that you can upgrade items, cards ect and get after live shows.
+![](https://i.imgur.com/GVUmJWi.png) **Gold** = Another currency that you can upgrade items, cards, etc and you can earn after completing the live shows.
 
-![](https://i.imgur.com/Yep1siL.png)**AP** (Activity Points) = These 3 training shoes shows how many AP you have left and you can replenish them by either paying for it or wait a certain amount of time.
+![](https://i.imgur.com/Yep1siL.png)**AP** (Activity Points) = These 3 training shoes show how many AP you have left. You can replenish them with AP tickets, pay with loveca stars, or wait a certain amount of time. (one day will refill twice, at 12:00 PM and 12:00 AM of Japan Standard Time)
 
-![](https://i.imgur.com/ho13IWz.png) **Training Camp Ticket** = These are tickets to the Training Camp that you can use to do more training to obtain more items ect.
+![](https://i.imgur.com/ho13IWz.png) **Training Ticket** = These are tickets that can be used in Training Camp to replenish your AP. They allow you to do more training to obtain more items and insight skills.
 
 
 
@@ -23,8 +23,8 @@ Here will all the in-game items lie. So if you're unsure of what an item does th
 ## ~ Rarity & Attributes~
 
 ![](https://i.imgur.com/gD2EKc3.png) Rare
-![](https://i.imgur.com/MYzoH0q.png) SuperRare
-![](https://i.imgur.com/HBk3VGC.png) UltraRare
+![](https://i.imgur.com/MYzoH0q.png) Super Rare
+![](https://i.imgur.com/HBk3VGC.png) Ultra Rare
 
 ![](https://i.imgur.com/0UTmK1p.png) Cool
 ![](https://i.imgur.com/I2FGMg8.png) Smile 
@@ -43,7 +43,7 @@ Here will all the in-game items lie. So if you're unsure of what an item does th
 
 ### ~ **Accessory Items** ~
 
-Here are the items you can obtain and equip to your cards to further boost their stats and skills in the Training Camp Subunit arrangement.
+Here are the items you can obtain and equip to your cards to further boost their stats and skills in your teams. Accessories apply to the entire equipped strategy, not just the girl you equip it to.
 
 ![](https://i.imgur.com/1OyJoGo.jpg)**Wristband** (Pink) =
 
