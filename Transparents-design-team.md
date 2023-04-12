@@ -7,7 +7,7 @@
 2. Ask for the Designer role in the appropriate Discord channel;
 3. You're done! Please wait for your role to be assigned and for further instructions.
 
-#### ℹ️ I made a transparent. Can it be used for the website?
+## ℹ️ I made a transparent. Can it be used for the website?
 
 Our team values the enthusiasm but we also value team work. All renders are done in batches and assigned to our designers so everyone gets a chance to make one.
 
