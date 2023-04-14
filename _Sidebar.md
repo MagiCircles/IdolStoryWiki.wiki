@@ -15,5 +15,8 @@
     - [[Special Training]]
     - [[Training camp]]
 
+## SIF2 MIRACLE LIVE
 
+- [[About SIF2 MIRACLE LIVE]]
+- [How to install SIF2 MIRACLE LIVE?](/help/Install%20Japanese%20apps/)
 
