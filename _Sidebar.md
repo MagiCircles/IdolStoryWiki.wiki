@@ -7,7 +7,7 @@
 - [[About All Stars]]
 - [How to install All Stars?](/help/Install%20Japanese%20apps/)
 - [[All Stars gameplay]]
-    - [[Homescreen]]
+    - [[SIFAS Homescreen]]
     - [[Items]]
     - [[Lives]]
     - [[Stories]]
