@@ -7,13 +7,13 @@
 - [[About All Stars]]
 - [How to install All Stars?](/help/Install%20Japanese%20apps/)
 - [[All Stars Gameplay]]
-    - [[AS - Homescreen]]
-    - [[AS - Items]]
-    - [[AS - Lives]]
-    - [[AS - Stories]]
-    - [[AS - Episodes]]
-    - [[AS - Special Training]]
-    - [[AS - Training camp]]
+    - [[AS: Homescreen]]
+    - [[AS: Items]]
+    - [[AS: Lives]]
+    - [[AS: Stories]]
+    - [[AS: Episodes]]
+    - [[AS: Special Training]]
+    - [[AS: Training camp]]
 
 ## SIF2 MIRACLE LIVE
 
