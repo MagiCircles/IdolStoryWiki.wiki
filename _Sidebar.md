@@ -19,7 +19,7 @@
 
 - [[About SIF2 MIRACLE LIVE]]
 - [How to install SIF2 MIRACLE LIVE?](/help/Install%20Japanese%20apps/)
-- [[SIF2 Gameplay]]
+- [[[SIF2 MIRACLE LIVE Gameplay](https://github.com/MagiCircles/IdolStoryWiki/wiki/SIF2-MIRACLE-LIVE-Gameplay)]]
     - [[SIF2: Homescreen]]
     - [[SIF2: Items]]
     - [[SIF2: Lives]]
