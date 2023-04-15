@@ -2,7 +2,7 @@
 
 The homescreen will be the first thing you see when you enter the game, and is the hub for accessing the different screens; Story, Lives, etc… You can set up to 4 cards to be your homescreen background! If you set an UR card, it will be animated.
 
-### Buttons/text
+### Buttons & Text
 On the top left of your screen, you will find your player rank, a progress bar showing how much XP is remaining for your next level, and your partner, which can be different from your card background.
 
 ### Top Right
@@ -13,6 +13,7 @@ On the top left of your screen, you will find your player rank, a progress bar s
 | **Love Gems** | This shows your current Player Rank and how much more you will have until the next level |
 | **G (Gold)** | Currency which can be used to level up or idolize members |
 | **Menu** | Shows extra options, such as seeing your profile or adjusting settings |
+
 
 ### Bottom Row
 
@@ -27,6 +28,7 @@ On the top left of your screen, you will find your player rank, a progress bar s
 | **Event** | Takes you to the event that's currently ongoing |
 | **Live** | Shows you all the songs that you can play |
 
+
 ### Right Side
 
 | | |
@@ -34,6 +36,7 @@ On the top left of your screen, you will find your player rank, a progress bar s
 | **Notifications** | Coming soon |
 | **Present Box** | Collect any presents, items, and other rewards waiting for you |
 | **Calendar** | Coming soon |
+
 
 ### Left Side
 
