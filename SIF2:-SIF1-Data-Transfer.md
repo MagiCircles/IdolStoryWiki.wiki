@@ -10,7 +10,7 @@ Unfortunately players from the EU / EEA areas were excluded from this feature, a
 
 The period to retrieve an exclusive User ID and Transfer Password was February 2nd, 21:00 JST - March 31st, 16:00 JST (2023).
 
-How to Transfer Game Data from SIF1 -> SIF2
+How to Transfer Game Data from SIF1 → SIF2
 
 ![](https://i.imgur.com/4NlHPvP.jpg)
 
