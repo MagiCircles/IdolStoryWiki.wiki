@@ -33,4 +33,4 @@ This process can only be done ONCE.
 
 And you're finished! The Memorial Album here in SIF2 looks very similar to that of SIF1, so browsing it should be just as simple.
 Lastly, you can find the Titles you had in SIF1 within the game!
-For completing this transfer, players can get x1 - x10 Scouting tickets.
+For completing this transfer, players can get x1 - x10 Scout 10 Tickets depending on their game progress (to be determined if by rank, number of cards within the SIF1 album, etc).
