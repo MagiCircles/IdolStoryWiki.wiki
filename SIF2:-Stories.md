@@ -12,8 +12,17 @@ This is where the story begins!
 While on the homescreen, click the blue button with a book icon located on the bottom row.
 This will bring you to the Story screen.
 
+![](https://i.imgur.com/pxIyZKe.jpg)
+
 ---
 
-### Tutorial
+### Story Mode
 
 If you’re just starting out, you’ll be able to choose a group, and their members will present themselves to you, the MC (Main Character). After this, you can choose a member to show you around in the story! Afterward, the game will take you to a free Scout 10 Scouting screen, where you’ll get the Initial UR of the member that you chose.
+
+![](https://i.imgur.com/6MhhoQW.jpg)
+
+After finishing the story tutorial, you’ll be able to follow the story of all 4 groups at once, with additional animated side stories, which will grant you 100 gems each.
+
+![](https://i.imgur.com/gxnpayJ.jpg)
+![](https://i.imgur.com/U0YNk7d.jpg)
