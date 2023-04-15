@@ -18,22 +18,22 @@ On the top left of your screen, you will find your player rank, a progress bar s
 
 | | |
 |-|-|
-| **Home** | Displays how much LP you have remaining |
-| **Story** | This shows your current Player Rank and how much more you will have until the next level |
-| **Chat** | Currency which can be used to level up or idolize members |
-| **Member** | Shows extra options, such as seeing your profile or adjusting settings |
-| **News** | Displays how much LP you have remaining |
-| **Shop** | This shows your current Player Rank and how much more you will have until the next level |
-| **Event** | Currency which can be used to level up or idolize members |
-| **Live** | Shows extra options, such as seeing your profile or adjusting settings |
+| **Home** | Takes you back to the homescreen |
+| **Story** | Access the stories, where members interact with each other |
+| **Chat** | A new feature in that lets you talk with an idol and their entire idol group |
+| **Member** | Takes you to the member screen, where you can check all of your cards |
+| **News** | Shows any recent news from the game |
+| **Shop** | Place where you can buy packs, Love Gems, and other items |
+| **Event** | Takes you to the event that's currently ongoing |
+| **Live** | Shows you all the songs that you can play |
 
 ### Right Side
 
 | | |
 |-|-|
-| **Notifications** | Displays how much LP you have remaining |
-| **Present Box** | This shows your current Player Rank and how much more you will have until the next level |
-| **Calendar** | Currency which can be used to level up or idolize members |
+| **Notifications** | Coming soon |
+| **Present Box** | Collect any presents, items, and other rewards waiting for you |
+| **Calendar** | Coming soon |
 
 ### Left Side
 
