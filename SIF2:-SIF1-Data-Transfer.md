@@ -6,7 +6,7 @@ This process had to be done within SIF1, specifically using the Game Data Transf
 (SIF tutorial pic)
 
 A player would have correctly enabled Game Data Transfer if they received a screen similar to the last one in the tutorial.
-* Unfortunately players from the EU / EEA areas were excluded from this feature, along with other players excluded from seeing the Game Data Transfer button at all despite not residing within the EU / EEA.
+Unfortunately players from the EU / EEA areas were excluded from this feature, along with other players excluded from seeing the Game Data Transfer button at all despite not residing within the EU / EEA.
 
 The period to retrieve an exclusive User ID and Transfer Password was February 2nd, 21:00 JST - March 31st, 16:00 JST (2023).
 
@@ -23,8 +23,8 @@ The next step is to find and tap the Memorial Album, as seen in the photo with a
 ![](https://i.imgur.com/DdZWLyi.jpg)
 
 Players can enter the User ID and Transfer Password they received back in SIF1 in the dedicated entry fields.
-* This can only be done one time.
-* Beware of the letter O and number 0 , as well as the letter I and number 1, as they appear very similarly.
+This can only be done one time.
+Beware of the letter O and number 0 , as well as the letter I and number 1, as they appear very similarly.
 
 (Zura's pic of the album)
 
