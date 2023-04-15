@@ -22,7 +22,7 @@
 - [[SIF2 MIRACLE LIVE Gameplay]]
     - [[SIF2: Homescreen]]
     - [[SIF2: Gameplay]]
-    - [[SIF2: Dailies]]
+    - [[SIF2: Dailies & Goals]]
     - [[SIF2: Settings]]
     - [[SIF2: Items]]
     - [[SIF2: Stories]]
