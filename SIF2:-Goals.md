@@ -1,1 +1,64 @@
-Coming soon!
+(pic of tl'd homescreen pointing to the goals & beginner bingo)
+
+## Clearing Goals = Luxurious Rewards!
+There will be a variety of Goals to clear within the game!
+Here we'll go over some basic examples of what types of Goals you will encounter in the game, as well as what kind of rewards you can get if you clear them!
+
+(pic of daily goals)
+
+### Daily Goals
+These Goals reset daily at (midnight) 0:00 JST.
+
+| | |
+| - | - | 
+| **Reward** | **Requirement** |
+| **x30,000 Gold** | Log in once |
+| **x100 Love Gems** | Clear all daily Goals |
+| **x5 Lesson Note (Large)** | Clear x1 Live sung by any μ’s members |
+| **x5 Skill Books (Small)** | Clear x1 Live sung by any Aqours members |
+| **x1 Skip Ticket** | Clear x1 Live sung by any Nijigasaki members |
+| **x24 Penlights** | Clear x1 Live sung by any Liella! members |
+
+(photo of main goals)
+
+### Main Goals
+Similar to SIF1 and SIFAS, these goals you will clear as you progress through the game!
+Take your time clearing them all~
+
+| | |
+| - | - | 
+| **Item Rewards** | **Requirement** |
+| **x100,000 Gold** | Earn a total of x500,000 Gold |
+| **x10 Love Gems** | Log in for 4 days |
+| **x50 Penlights** | Clear x30 Lives |
+| **x20 Love Gems** | Reach Player Rank 10 |
+| **x50,000 Gold** | Raise x1 member to Lv. 20 or higher |
+| **x1 Skill Book (Large)** | Collect x30 members |
+| **x100,000 Gold** | Earn a total of 1,000,000 Gold |
+
+| | |
+| - | - | 
+| **Title Rewards** | **Requirement** |
+| **[Idol's Name] Fan** | Reach 1500 Bond with an idol (39 idols total) |
+| **Full Combo!** | Achieve FULL COMBO in a Live |
+| **Rhythm Skills Pro** | Achieve ALL PERFECT in a Live |
+| **Rhythm Skills Master** | Achieve ALL PERFECT on a MASTER difficulty Live |
+| **Good Chatter** | Read x50 types of Chats |
+| **Full Combo!×100** | Achieve FULL COMBO in a Live x100 times |
+| **Full Combo!×200** | Achieve FULL COMBO in a Live x200 times |
+| **Full Combo!×300** | Achieve FULL COMBO in a Live x300 times |
+| **Full Combo!×400** | Achieve FULL COMBO in a Live x400 times |
+| **Full Combo!×500** | Achieve FULL COMBO in a Live x500 times |
+
+(pic of miracle pass goals)
+
+### MIRACLE Pass
+Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
+
+| | |
+| - | - | 
+| **Reward** | **Requirement** |
+| **x50 Love Gems each** | Clear a Live x1 - x10 times |
+| **x100 Love Gems each** | Clear a Live x12, x14, x16, x18, x20 times |
+| **x100 Love Gems each** | Clear a Live x25, x30, x35, x40 times |
+| **x100 Love Gems** | Clear a Live x50 times |
