@@ -19,6 +19,8 @@ These Goals reset daily at (midnight) 0:00 JST.
 | **x1 Skip Ticket** | Clear x1 Live sung by any Nijigasaki members |
 | **x24 Penlights** | Clear x1 Live sung by any Liella! members |
 
+---
+
 (photo of main goals)
 
 ### Main Goals
@@ -50,6 +52,8 @@ Take your time clearing them all~
 | **Full Combo!×400** | Achieve FULL COMBO in a Live x400 times |
 | **Full Combo!×500** | Achieve FULL COMBO in a Live x500 times |
 
+---
+
 (pic of miracle pass goals)
 
 ### MIRACLE Pass
@@ -62,3 +66,7 @@ Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
 | **x100 Love Gems each** | Clear a Live x12, x14, x16, x18, x20 times |
 | **x100 Love Gems each** | Clear a Live x25, x30, x35, x40 times |
 | **x100 Love Gems** | Clear a Live x50 times |
+
+---
+
+Bingo time
