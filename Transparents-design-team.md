@@ -2,9 +2,9 @@
 
 ### Here's how in 3 simple steps!
 
-1. Message us on Instagram or Twitter that you'd like to join the team!
+1. Message us on [Instagram](https://instagram.com/idoldotst) or [Twitter](https://twitter.com/idoldotst) that you'd like to join the team!
     We will give you details about what being a Circles Designer is and our staff Discord;
-2. Ask for the Designer role in the appropriate Discord channel;
+2. Ask for the Designer role in the appropriate [Discord](https://discord.gg/fmc6fef) channel;
 3. You're done! Please wait for your role to be assigned and for further instructions.
 
 ## ℹ️ I made a transparent. Can it be used for the website?
