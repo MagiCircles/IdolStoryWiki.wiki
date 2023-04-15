@@ -24,3 +24,4 @@
     - [[SIF2: Items]]
     - [[SIF2: Lives]]
     - [[SIF2: Stories]]
+    - [[SIF2: Chat]]
