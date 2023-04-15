@@ -7,6 +7,6 @@ All the groups in the Love Live! franchise appear here in the form of songs, suc
 # Install SIF2 ⬇
 
 ## [**🇯🇵 Install the Japanese version of the game**](https://idol.st/help/Install%20Japanese%20apps/)
-## **🇪🇺 A global version of the game has been announced for a 2023 release.**
+## **A global version of the game has been announced for a 2023 release.**
 
 ![](https://i.imgur.com/wCNwYEX.jpg)
