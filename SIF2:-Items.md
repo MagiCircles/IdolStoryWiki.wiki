@@ -18,3 +18,4 @@
 | **LP Candy** | Used to restore LP, amount varies by Small, Medium and Large |
 | **Gold** | Used to level up or idolize members |
 | **Memorial Pieces** | Used to exchange for playable SIF cards |
+| **Scouting Pts** | Gathering enough can "spark" a card  |
