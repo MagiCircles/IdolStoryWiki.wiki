@@ -3,7 +3,7 @@ The in-game progress that would be able to transfer over into SIF2 includes the 
 
 This process had to be done within SIF1, specifically using the Game Data Transfer banner and following the steps as seen here:
 
-(SIF tutorial pic)
+![](https://imgur.com/h1Gs2uN.jpg)
 
 A player would have correctly enabled Game Data Transfer if they received a screen similar to the last one in the tutorial.
 Unfortunately players from the EU / EEA areas were excluded from this feature, along with other players excluded from seeing the Game Data Transfer button at all despite not residing within the EU / EEA.
@@ -27,9 +27,9 @@ Keep in mind that SIF1 Transfer Passwords only work for the corresponding SIF2 v
 Beware of the letter O and number 0 , as well as the letter I and number 1, as they appear very similarly.
 This process can only be done ONCE.
 
-(Zura's pic of the album)
+![](https://imgur.com/aK4wZqq.png)
 
-(Title pic, need someone to grab)
+![](https://imgur.com/myrA3Jo.png)
 
 And you're finished! The Memorial Album here in SIF2 looks very similar to that of SIF1, so browsing it should be just as simple.
 Lastly, you can find the Titles you had in SIF1 within the game!
