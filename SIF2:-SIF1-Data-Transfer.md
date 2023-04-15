@@ -23,8 +23,9 @@ The next step is to find and tap the Memorial Album, as seen in the photo with a
 ![](https://i.imgur.com/DdZWLyi.jpg)
 
 Players can enter the User ID and Transfer Password they received back in SIF1 in the dedicated entry fields.
-This can only be done one time.
+Keep in mind that SIF1 Transfer Passwords only work for the corresponding SIF2 version (JP to JP , GL to GL).
 Beware of the letter O and number 0 , as well as the letter I and number 1, as they appear very similarly.
+This process can only be done ONCE.
 
 (Zura's pic of the album)
 
