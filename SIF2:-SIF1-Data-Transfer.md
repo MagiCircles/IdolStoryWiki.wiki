@@ -31,5 +31,5 @@ Beware of the letter O and number 0 , as well as the letter I and number 1, as t
 (Title pic, need someone to grab)
 
 And you're finished! The Memorial Album here in SIF2 looks very similar to that of SIF1, so browsing it should be just as simple.
-Lastly, you can find the Titles you had in SIF2 within the game!
+Lastly, you can find the Titles you had in SIF1 within the game!
 For completing this transfer, players can get x1 - x3 Scouting tickets.
