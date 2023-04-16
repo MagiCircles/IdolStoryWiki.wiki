@@ -92,3 +92,20 @@ BONUSES:
 | Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
 | **Edit Live Show Settings** | **Reach 10 Bond Points with a member** | **Change Homescreen Background** |
 | Reward: x16 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
+
+### BINGO CARD 2
+Goals (with their corresponding rewards) are displayed the way they appear within the game.
+You need to clear this card before you can advance to Bingo Card 3~
+
+BONUSES:
+- 1, 2, 3 Line Reward: x50 Love Gems each
+- Bingo Card clear: x500 Love Gems
+
+|  |  |  |
+| :----: | :----: | :----: |
+| **Log in twice** | **Clear x10 Lives** | **Play a Recommended Song** |
+| Reward: x500,000 Gold | Reward: x500,000 Gold | Reward: x200 Penlights  | 
+| **Raise a member's Skill Level** | **Reach 20 Bond Points with a member** | **Change a team's members 5 times** |
+| Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
+| **Play a Live with 2x LP multiplier** | **Raise 3 members to Level 20** | **Pull in the daily Item Scouting twice** |
+| Reward: x17 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
