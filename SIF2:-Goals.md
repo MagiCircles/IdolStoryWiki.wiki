@@ -105,7 +105,7 @@ BONUSES:
 
 |  |  |  |
 | :----: | :----: | :----: |
-| **Log in twice** | **Clear x10 Lives** | **Play a Recommended Song** |
+| **Log in twice** | **Clear x10 Lives** | **Play a Recommended Song List** |
 | Reward: x500,000 Gold | Reward: x500,000 Gold | Reward: x200 Penlights  | 
 | **Raise a member's Skill Level** | **Reach 20 Bond Points with a member** | **Change a team's members 5 times** |
 | Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
