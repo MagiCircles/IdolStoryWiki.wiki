@@ -88,7 +88,7 @@ BONUSES:
 
 |  |  |  |
 | :----: | :----: | :----: |
-| **Log in once** | **Clear a Live** | **Play a Recommended Song** |
+| **Log in once** | **Clear a Live** | **Play a Random Song (Green button on the bottom of the Live screen)** |
 | Reward: x500,000 Gold | Reward: x30 LP Candy | Reward: x200 Penlights  | 
 | **Pull in the daily Item Scouting** | **Raise a team's Smile, Pure or Cool points above 27500** | **Raise a member's level** |
 | Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
@@ -107,7 +107,7 @@ BONUSES:
 
 |  |  |  |
 | :----: | :----: | :----: |
-| **Log in twice** | **Clear x10 Lives** | **Play a Recommended Song List** |
+| **Log in twice** | **Clear x10 Lives** | **Play a Recommended Song List (Blue button on the bottom of the Live screen)** |
 | Reward: x500,000 Gold | Reward: x500,000 Gold | Reward: x200 Penlights  | 
 | **Raise a member's Skill Level** | **Reach 20 Bond Points with a member** | **Change a team's members 5 times** |
 | Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
