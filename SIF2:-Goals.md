@@ -76,9 +76,9 @@ There's lots of rewards to be earned, so you want to clear all 3 bingo cards!
 
 (pic of bingo 1)
 
-### BINGO 1
-Goals are listed from left to right, top to bottom.
-You need to clear this one before you can advance to Bingo 2~
+### BINGO CARD 1
+Goals (with their corresponding rewards) are displayed the way they appear within the game.
+You need to clear this card before you can advance to Bingo Card 2~
 
 BONUSES:
 - 1, 2, 3 Line Reward: x50 Love Gems each
