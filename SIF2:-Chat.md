@@ -1,6 +1,6 @@
 You can access the **chat** screen in the main menu, by clicking the green text bubble on the bottom.
 
-![](https://i.imgur.com/NVnZ4aE.jpg)
+![](https://i.imgur.com/SxNp4Og.jpeg)
 
 This will take you to a screen with all the groups on the left, and on top you’ll have the option to choose whether to talk to a single member, or the whole group.
 
