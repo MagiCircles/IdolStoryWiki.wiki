@@ -69,5 +69,6 @@ If you pull a card you already have, you will be given Penlights (duplicate card
 ![](https://i.imgur.com/5kkDVPq.jpeg)
 
 With each scout you will be given **Scouting Points**! You can use these to exchange for featured members within the same banner.
+❗ These points will be converted to Skill Books (Medium) after the banner goes away, so be careful!
 
 ![](https://i.imgur.com/9L5Sdmt.png)
