@@ -28,7 +28,7 @@ When you click the Play button, you'll be able to choose a guest, which will hel
 
 ![](https://i.imgur.com/1sUc4Py.jpg)
 
-Each song has one of three attributes: Smile (Red), Pure (Blue) or Pure (Green). If you match your cards with the attribute of the song, displayed normally next to the title, you will get a bonus score with each tap. If you match the attribute and group of the song, you'll get even more bonus score.
+Each song has one of three attributes: Smile (Red), Cool (Blue) or Pure (Green). If you match your cards with the attribute of the song, displayed normally next to the title, you will get a bonus score with each tap. If you match the attribute and group of the song, you'll get even more bonus score.
 
 The center member will have center skills, which will activate for all members who meet the conditions.
 
