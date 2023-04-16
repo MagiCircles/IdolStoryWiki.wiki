@@ -1,3 +1,4 @@
+You can find Goals by tapping the calendar icon on the Homescreen!
 ![](https://i.imgur.com/CSEGsIe.jpeg)
 
 ## Clearing Goals = Luxurious Rewards!
@@ -71,6 +72,7 @@ Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
 
 ### Beginner's Bingo Challenges
 Players just starting the game can participate in 3 bingo-style challenges as they learn how to play!
+You can get to the Bingo Challenges by tapping the icon floating directly underneath your Player Rank on the Homescreen.
 
 ![](https://i.imgur.com/fcBThM8.jpeg)
 
