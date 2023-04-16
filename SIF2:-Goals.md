@@ -74,8 +74,6 @@ Players just starting the game can participate in 3 bingo-style challenges as th
 
 There's lots of rewards to be earned, so you want to clear all 3 bingo cards!
 
-![](https://cdn.discordapp.com/attachments/207972536393138177/1096641953975783434/IMG_9856.png)
-
 ### BINGO CARD 1
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
 You need to clear this card before you can advance to Bingo Card 2~
@@ -93,7 +91,7 @@ BONUSES:
 | **Edit Live Show Settings** | **Reach 10 Bond Points with a member** | **Change Homescreen Background** |
 | Reward: x16 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
 
-![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921457411497994/IMG_6654.png)
+![](https://cdn.discordapp.com/attachments/207972536393138177/1096641953975783434/SPOILER_IMG_9856.png)
 
 ### BINGO CARD 2
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
@@ -112,7 +110,7 @@ BONUSES:
 | **Play a Live with 2x LP multiplier** | **Raise 3 members to Level 20** | **Pull in the daily Item Scouting twice** |
 | Reward: x17 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
 
-![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921471596634293/IMG_6655.png)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921457411497994/IMG_6654.png)
 
 ### BINGO CARD 3
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
@@ -129,3 +127,5 @@ BONUSES:
 | Reward: x17 Skill Book (Medium) | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
 | **Raise 5 members to Level 30** | **Raise 3 member's Skill to Level 3** | **Follow @lovelive_SIF on Twitter** |
 | Reward: x3 Skill Book (Large) | Reward: x200 Penlights | Reward: x200 Penlights  |
+
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921471596634293/IMG_6655.png)
