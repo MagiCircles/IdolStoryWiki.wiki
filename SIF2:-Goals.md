@@ -69,4 +69,26 @@ Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
 
 ---
 
-Bingo time
+### Beginner's Bingo Challenges
+Players just starting the game can participate in 3 bingo-style challenges as they learn how to play!
+
+There's lots of rewards to be earned, so you want to clear all 3 bingo cards!
+
+(pic of bingo 1)
+
+### BINGO 1
+Goals are listed from left to right, top to bottom.
+You need to clear this one before you can advance to Bingo 2~
+
+BONUSES:
+- 1, 2, 3 Line Reward: x50 Love Gems each
+- Bingo Card clear: x500 Love Gems
+
+|  |  |  |
+| :----: | :----: | :----: |
+| **Log in once** | **Clear a Live** | **Play a Recommended Song** |
+| Reward: x500,000 Gold | Reward: x30 LP Candy | Reward: x200 Penlights  | 
+| **Pull in the daily Item Scouting** | **Raise a team's Smile, Pure or Cool points above 27500** | **Raise a member's level** |
+| Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
+| **Edit Live Show Settings** | **Reach 10 Bond Points with a member** | **Change Homescreen Background** |
+| Reward: x16 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
