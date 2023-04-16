@@ -4,7 +4,7 @@
 There will be a variety of Goals to clear within the game!
 Here we'll go over some basic examples of what types of Goals you will encounter in the game, as well as what kind of rewards you can get if you clear them!
 
-(pic of daily goals)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096922928609775697/7789B73A-0F81-44C9-BD6B-69F4EC65AF95.jpg)
 
 ### Daily Goals
 These Goals reset daily at (midnight) 0:00 JST.
@@ -21,7 +21,7 @@ These Goals reset daily at (midnight) 0:00 JST.
 
 ---
 
-(photo of main goals)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096950907792539788/IMG_6666.png)
 
 ### Main Goals
 Similar to SIF1 and SIFAS, these goals you will clear as you progress through the game!
@@ -54,7 +54,7 @@ Take your time clearing them all~
 
 ---
 
-(pic of miracle pass goals)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096950848606711889/IMG_6662.png)
 
 ### MIRACLE Pass
 Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
@@ -74,7 +74,7 @@ Players just starting the game can participate in 3 bingo-style challenges as th
 
 There's lots of rewards to be earned, so you want to clear all 3 bingo cards!
 
-(pic of bingo 1)
+![](https://cdn.discordapp.com/attachments/207972536393138177/1096641953975783434/IMG_9856.png)
 
 ### BINGO CARD 1
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
@@ -93,7 +93,7 @@ BONUSES:
 | **Edit Live Show Settings** | **Reach 10 Bond Points with a member** | **Change Homescreen Background** |
 | Reward: x16 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
 
-(pic of bingo 2)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921457411497994/IMG_6654.png)
 
 ### BINGO CARD 2
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
@@ -112,7 +112,7 @@ BONUSES:
 | **Play a Live with 2x LP multiplier** | **Raise 3 members to Level 20** | **Pull in the daily Item Scouting twice** |
 | Reward: x17 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
 
-(pic of bingo 3)
+![](https://cdn.discordapp.com/attachments/1069009389782057080/1096921471596634293/IMG_6655.png)
 
 ### BINGO CARD 3
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
