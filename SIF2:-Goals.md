@@ -93,6 +93,8 @@ BONUSES:
 | **Edit Live Show Settings** | **Reach 10 Bond Points with a member** | **Change Homescreen Background** |
 | Reward: x16 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
 
+(pic of bingo 2)
+
 ### BINGO CARD 2
 Goals (with their corresponding rewards) are displayed the way they appear within the game.
 You need to clear this card before you can advance to Bingo Card 3~
@@ -109,3 +111,21 @@ BONUSES:
 | Reward: x200 Penlights | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
 | **Play a Live with 2x LP multiplier** | **Raise 3 members to Level 20** | **Pull in the daily Item Scouting twice** |
 | Reward: x17 Skill Book (Medium) | Reward: x2 Skill Book (Large) | Reward: x200 Penlights  | 
+
+(pic of bingo 3)
+
+### BINGO CARD 3
+Goals (with their corresponding rewards) are displayed the way they appear within the game.
+
+BONUSES:
+- 1, 2, 3 Line Reward: x50 Love Gems each
+- Bingo Card clear: x500 Love Gems
+
+|  |  |  |
+| :----: | :----: | :----: |
+| **Log in x3 times** | **Clear x20 Lives** | **Raise a team's Smile, Pure or Cool points above 29000** |
+| Reward: x550,000 Gold | Reward: x550,000 Gold | Reward: x200 Penlights  | 
+| **Idolize a member** | **Reach 30 Bond Points with a member** | **Set up a Transfer Code for your account** |
+| Reward: x17 Skill Book (Medium) | Reward: x260 Lesson Note (Medium) | Reward: x48 Lesson Note (Large)  | 
+| **Raise 5 members to Level 30** | **Raise 3 member's Skill to Level 3** | **Follow @lovelive_SIF on Twitter** |
+| Reward: x3 Skill Book (Large) | Reward: x200 Penlights | Reward: x200 Penlights  |
