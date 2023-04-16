@@ -12,7 +12,7 @@ This is where the story begins!
 While on the homescreen, click the blue button with a book icon located on the bottom row.
 This will bring you to the Story screen.
 
-![](https://i.imgur.com/pxIyZKe.jpg)
+![](https://i.imgur.com/ZV2WESg.jpeg)
 
 ---
 
