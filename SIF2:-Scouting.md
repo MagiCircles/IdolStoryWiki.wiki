@@ -1,8 +1,8 @@
 ## How to get to the Scouting / Gacha screen
 
-In the main menu, there will be a red-orange button below, that will take you directly to the gacha screen.
+In the main menu, there will be a red-orange button below, that will take you directly to the Scouting screen.
 
-![](https://i.imgur.com/3tgllXT.jpeg)
+![](https://i.imgur.com/SxnRyd2.jpeg)
 
 ## Love Gems: The currency to scout
 
