@@ -1,4 +1,4 @@
-(pic of tl'd homescreen pointing to the goals & beginner bingo)
+![](https://i.imgur.com/CSEGsIe.jpeg)
 
 ## Clearing Goals = Luxurious Rewards!
 There will be a variety of Goals to clear within the game!
@@ -71,6 +71,8 @@ Purchasing the MIRACLE pass will unlock monthly Goals that reward Love Gems!
 
 ### Beginner's Bingo Challenges
 Players just starting the game can participate in 3 bingo-style challenges as they learn how to play!
+
+![](https://i.imgur.com/fcBThM8.jpeg)
 
 There's lots of rewards to be earned, so you want to clear all 3 bingo cards!
 
