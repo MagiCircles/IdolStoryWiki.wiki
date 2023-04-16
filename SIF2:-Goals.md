@@ -14,10 +14,10 @@ These Goals reset daily at (midnight) 0:00 JST.
 | **Reward** | **Requirement** |
 | **x30,000 Gold** | Log in once |
 | **x100 Love Gems** | Clear all daily Goals |
-| **x5 Lesson Note (Large)** | Clear x1 Live sung by any μ’s members |
-| **x5 Skill Books (Small)** | Clear x1 Live sung by any Aqours members |
-| **x1 Skip Ticket** | Clear x1 Live sung by any Nijigasaki members |
-| **x24 Penlights** | Clear x1 Live sung by any Liella! members |
+| **x5 Lesson Note (Large)** | Clear x1 Live from the “School idol project” category (μ’s) |
+| **x5 Skill Books (Small)** | Clear x1 Live from the "Sunshine!!" category (Aqours) |
+| **x1 Skip Ticket** | Clear x1 Live from the "NijiGaku" category (Nijigasaki) |
+| **x24 Penlights** | Clear x1 Live from the "Superstar!!" category (Liella!) |
 
 ---
 
