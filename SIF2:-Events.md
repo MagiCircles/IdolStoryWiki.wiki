@@ -1,1 +1,1 @@
-Wao new page
+Coming soon!
