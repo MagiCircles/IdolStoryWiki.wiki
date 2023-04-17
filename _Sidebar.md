@@ -22,6 +22,7 @@
 - [[SIF2 MIRACLE LIVE Gameplay]]
     - [[SIF2: Homescreen]]
     - [[SIF2: Live Gameplay]]
+    - [[SIF2: Events]]
     - [[SIF2: Cards]]
     - [[SIF2: Scouting]]
     - [[SIF2: Goals]]
