@@ -29,4 +29,4 @@
     - [[SIF2: Items]]
     - [[SIF2: Stories]]
     - [[SIF2: Chat]]
-    - [[SIF2: SIF1 Data Transfer]]
+    - [[SIF2: Data Transfer]]
