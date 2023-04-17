@@ -4,14 +4,14 @@
 # [![Stories](https://i.imgur.com/fFcT4xy.png)](/wiki/SIF2:%20Stories/)
 [SIF2: Settings](/wiki/SIF2:%20Settings/)
 
-[SIF2: Events](/wiki/SIF2:%20Events/)
+# [SIF2: Cards](/wiki/SIF2:%20Cards/)
 
-[SIF2: Chat](/wiki/SIF2:%20Chat/)
+# [SIF2: Scouting](/wiki/SIF2:%20Scouting/)
 
-[SIF2: Goals](/wiki/SIF2:%20Goals/)
+# [SIF2: Goals](/wiki/SIF2:%20Goals/)
 
-[SIF2: Data Transfer](/wiki/SIF2:%20Data%20Transfer/)
+# [SIF2: Events](/wiki/SIF2:%20Events/)
 
-[SIF2: Scouting](/wiki/SIF2:%20Scouting/)
+# [SIF2: Chat](/wiki/SIF2:%20Chat/)
 
-[SIF2: Cards](/wiki/SIF2:%20Cards/)
+# [SIF2: Data Transfer](/wiki/SIF2:%20Data%20Transfer/)
