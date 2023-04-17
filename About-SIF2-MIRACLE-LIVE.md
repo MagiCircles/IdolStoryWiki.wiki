@@ -10,3 +10,7 @@ All the groups in the Love Live! franchise appear here in the form of songs, suc
 ## **A global version of the game has been announced for a 2023 release.**
 
 ![](https://i.imgur.com/wCNwYEX.jpg)
+
+# Game Wiki
+
+## To learn the basics of the game, check out [our SIF2 MIRACLE LIVE Gameplay wiki](https://idol.st/wiki/SIF2%20MIRACLE%20LIVE%20Gameplay/)!
