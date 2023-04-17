@@ -13,4 +13,4 @@ All the groups in the Love Live! franchise appear here in the form of songs, suc
 
 # Game Wiki
 
-## To learn the basics of the game, check out [our SIF2 MIRACLE LIVE Gameplay wiki](https://idol.st/wiki/SIF2%20MIRACLE%20LIVE%20Gameplay/)!
+## To learn the basics of the game, check out the [SIF2 MIRACLE LIVE Gameplay wiki](https://idol.st/wiki/SIF2%20MIRACLE%20LIVE%20Gameplay/)!
