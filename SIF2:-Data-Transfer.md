@@ -18,7 +18,7 @@ On your homescreen, go to the menu and click on the second gray button on the bo
 
 This works on any OS! 
 
-![](https://i.imgur.com/PR5ujnn.jpeg)
+![](https://i.imgur.com/DiBjdIu.png)
 
 You will see two things: 
 
@@ -29,7 +29,7 @@ The checkmark below allows you to hide or show the password. When you're done, c
 
 ### Account linking
 
-![](https://i.imgur.com/0dYtIQh.png)
+![](https://i.imgur.com/laOzH79.png)
 
 With this, you'll be able to link your account with different apps/services:
 
@@ -47,11 +47,11 @@ Open the game and click on the three bars at the top right
 
 You will be presented with multiple options. Choose the third one at the top, this is Data Linkage.
 
-![](https://i.imgur.com/mBjdeQ8.jpeg)
+![](https://i.imgur.com/ng3N0nZ.png)
 
 From here, choose the option you've linked (Transfer ID/Account Linking) and follow the steps from there.
 
-![](https://i.imgur.com/kDVpjXp.png)
+![](https://i.imgur.com/eCGinFK.png)
 
 Congrats! You have successfully transferred your account to the other device!
 
