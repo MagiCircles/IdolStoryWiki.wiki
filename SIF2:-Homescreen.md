@@ -22,9 +22,9 @@ On the top left of your screen, you will find your player rank, a progress bar s
 | **Home**         | To access the homescreen                                              |
 | **Story**        | Access the stories, where members interact with each other            |
 | **Chat**         | A new feature that lets you talk with an idol or an entire group      |
-| **Organization** | Main screen for changing your team formation                          |
+| **Teams**        | Main screen for changing your team formation                          |
 | **Member**       | Takes you to the member screen, where you can check all of your cards |
-| **Scout**        | Where you can spend your Love Gems for new members                          |
+| **Scout**        | Where you can spend your Love Gems for new members                    |
 | **Shop**         | Place where you can buy love gems or items                            |
 | **Event**        | Takes you to the current event that’s going on                        |
 | **Live**         | Shows you all the songs which you can play                            |
