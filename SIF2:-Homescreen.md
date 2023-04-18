@@ -119,7 +119,7 @@ Only button is ascending/descending.
 
 ## Menu options
 
-![Screenshot of the menu screen on SIF2](https://i.imgur.com/rWop9Nd.jpg)
+![Screenshot of the menu screen on SIF2](https://i.imgur.com/DCfYch2.png)
 
 ### Top
 
