@@ -10,7 +10,7 @@ On your homescreen, go to the menu and click on the second gray button on the bo
 
 ![](https://i.imgur.com/e17H2CX.jpeg)
 
-![](https://i.imgur.com/OQldWAQ.jpg)
+![](https://i.imgur.com/bQhCTTl.png)
 
 ![](https://i.imgur.com/rM5yLXZ.jpeg)
 
