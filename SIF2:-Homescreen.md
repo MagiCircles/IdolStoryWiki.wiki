@@ -1,7 +1,7 @@
 The **homescreen** will be the first thing you see when you enter the game, and is the hub for accessing different game modes; Story, Lives, etc… <br>
 You can set any card to be your homescreen background. If you set an UR card, you can pick the animated version if you own it. You can also pick a transparent version of a card and set a background and effect.
 
-![Screenshot of the SIF2 Homescreen](https://i.imgur.com/CTxjR9v.jpeg)
+![Screenshot of the SIF2 Homescreen](https://i.imgur.com/0p4YvQ4.jpg)
 
 ## Buttons/Text
 On the top left of your screen, you will find your player rank, a progress bar showing how much XP is remaining for your next level, and your partner, which can be different from your card background.
@@ -47,7 +47,7 @@ On the top left of your screen, you will find your player rank, a progress bar s
 
 ## Homescreen Customization
 
-![Screenshot of the BG card select on SIF2](https://i.imgur.com/HtixCee.jpg)
+![Screenshot of the BG card select on SIF2](https://i.imgur.com/XT40N0u.png)
 
 There are four homescreen slots you can customize.
 
@@ -58,7 +58,7 @@ There are four homescreen slots you can customize.
 
 ## Preview Screen
 
-![Screenshot of SIF2 showing Karin](https://i.imgur.com/8P1VCvp.jpg)
+![Screenshot of SIF2 showing Karin](https://i.imgur.com/228mapn.jpg)
 
 ### Right side
 
@@ -77,7 +77,7 @@ There are four homescreen slots you can customize.
 
 ## Member selection (Photo)
 
-![Screenshot of the member selection screen on SIF2](https://i.imgur.com/26DjtLg.jpg)
+![Screenshot of the member selection screen on SIF2](https://i.imgur.com/P2nlQl1.png)
 
 You can toggle between **“Photo”** UR cards and regular member transparents. The purple banner indicates that the card is animated. You will not be able to pick a background or effect after returning to the top homescreen customization menu if you pick a UR. In the sidebar, you can display cards from all groups, a specific group, or “other”.
 
@@ -92,7 +92,7 @@ You can toggle between **“Photo”** UR cards and regular member transparents.
 
 ## Member selection (Transparent)
 
-![Screenshot of the member selection screen on SIF2](https://i.imgur.com/2wXbAfS.jpg)
+![Screenshot of the member selection screen on SIF2](https://i.imgur.com/iZ7Qq3X.png)
 
 In the sidebar, you can display cards from all groups, a specific group, or “other”.
 
@@ -107,12 +107,12 @@ In the sidebar, you can display cards from all groups, a specific group, or “o
 
 ## Background selection
 
-![Screenshot of the background selection screen on SIF2](https://i.imgur.com/uke3mJy.jpg)
+![Screenshot of the background selection screen on SIF2](https://i.imgur.com/5ZMfvy7.png)
 
 In the sidebar, you can display all backgrounds, indoor backgrounds, outdoor backgrounds, or “other.”
 Only button is ascending/descending.
 
-![Screenshot of the effect selection screen on SIF2](https://i.imgur.com/2Vh7SJr.jpg)
+![Screenshot of the effect selection screen on SIF2](https://i.imgur.com/rqUzC4P.png)
 
 In the sidebar, you can display all effects, natural effects, artificial effects, or “other.”
 Only button is ascending/descending.
