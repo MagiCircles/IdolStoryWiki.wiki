@@ -6,7 +6,7 @@ These event Goals reset daily at (midnight) 0:00 JST.
 | **Reward** | **Requirement** |
 | **x25,000 Gold** | Earn 100 Event Points |
 | **x4 Lesson Notes (L)** | Earn 1000 Event Points |
-| **x5 Skill Book (M)** | Earn 5000 Event Points |
+| **x3 Skill Book (M)** | Earn 5000 Event Points |
 | **x30 Love Gems** | Earn 10,000 Event Points |
 | **x10,000 Gold** | Clear「MIRACLE NEW STORY」x1 time |
 | **x20,000 Gold** | Clear「MIRACLE NEW STORY」x3 times |
