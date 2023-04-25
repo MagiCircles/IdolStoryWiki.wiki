@@ -34,3 +34,4 @@
 
 ## Link! Like! Love Live!
 - [[About Link! Like! Love Live!]]
+- [How to install Link! Like! Love Live!?](/help/Install%20Japanese%20apps/)
