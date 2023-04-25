@@ -31,3 +31,6 @@
     - [[SIF2: Stories]]
     - [[SIF2: Chat]]
     - [[SIF2: Data Transfer]]
+
+## Link! Like! Love Live!
+- [[About Link! Like! Love Live!]]
