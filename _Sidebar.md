@@ -40,3 +40,5 @@
     - [[Link! Like!: Fes x LIVE]]
     - [[Link! Like!: With x MEETS]]
     - [[Link! Like!: Stories]]
+    - [[Link! Like!: Profile]]
+    - [[Link! Like!: Settings]]
