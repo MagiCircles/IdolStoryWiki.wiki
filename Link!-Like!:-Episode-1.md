@@ -4,20 +4,18 @@ _Kaho dreams of a blossoming high school life.
 She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
 But when she meets Kozue from the School Idol Club…_
 
-(image here?)
-
 ***
 
-(image here?)
+![](https://i.imgur.com/r6RqErx.png)
 
 ## ～ Part 1 ～
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 I’m Hinoshita Kaho, and starting today, I’ll be a first-year at Hasunosora Girls’ High School! 
 I left my hometown and came to the big city of Kanazawa! My new story will begin this spring!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 I’ll be living in a dormitory, so my mom and dad won’t be there!  No one’ll be watching over me or telling me what to do! 
 Nothing will get in the way of my dream!
@@ -29,7 +27,7 @@ I’ll be able to blossom here!
 Sayaka:
 Um, do I know you?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Nope! Oh, but we’re both first-years, right? 
 Look, see? I’m also going to Hasunosora! It’s nice to meet you!
@@ -37,7 +35,7 @@ Look, see? I’m also going to Hasunosora! It’s nice to meet you!
 Sayaka:
 Y-you sure talk a lot…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Yup! I feel so free right now! 
 For the longest time, I’ve been cooped up at home… but now, I’m finally free!
@@ -46,11 +44,11 @@ Sayaka:
 Right… 
 Anyway, if you’ll excuse me…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Hey, wait! Where are you going!?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Huh!? Come on, we should talk some more~! 
 We ended up sitting next to each other on the same bus, after all! This must be fate!
@@ -58,7 +56,7 @@ We ended up sitting next to each other on the same bus, after all! This must be 
 Sayaka:
 I wouldn’t call that ‘fate’…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Hey, what’s your name?
 
@@ -66,14 +64,14 @@ Sayaka:
 …Murano Sayaka… 
 Um, Hinoshita-san.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 You can call me Kaho, Sayaka-chan! ♡
 
 Sayaka:
 …Kaho-san. Can I tell you something?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Okay.
 
@@ -81,14 +79,14 @@ Sayaka:
 I’m sorry, but I don’t really plan on making friends at school…
 I doubt you would have any fun if you associate yourself with me…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Oh, okay! Um… do you have trouble making friends…?
 
 Sayaka:
 That’s not what I mean!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Don’t worry about it! You’re really cute, so I’m sure you’ll be able to make lots of friends in no time, Sayaka-chan!
 Oh, by the way, do you know much about Kanazawa Station, Sayaka-chan? 
@@ -99,21 +97,21 @@ Sayaka:
 I thought I was too harsh when I rejected you earlier, but seriously, don’t you talk too much!?
 Weren’t you cooped up at home for a while!?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 If you’re this energetic, you must be having a lot of fun, right, Sayaka-chan?
 
 Sayaka:
 Excuse me! Would someone care to switch seats with me!?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Ahhh, the weather’s so nice today~.
 
 Sayaka:
 …haa… It’s usually cloudy in Kanazawa, so this is quite unusual.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 You know, having a bus take us there from the station is such a private school thing! I’ve been looking forward to going to school here for a long time~.
 
@@ -121,7 +119,7 @@ Sayaka:
 I see… It is a pretty famous school for the arts, after all. 
 Do you also have experience in that, Hinoshita-san?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Hm? Not really?
 
@@ -129,7 +127,7 @@ Sayaka:
 Not really, huh… So that means you passed the entrance exam, then. 
 Wait, isn’t that pretty amazing?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 I reeeaaally studied hard for it! I haven’t even seen what the main school building looks like! 
 I figured it’d be more exciting that way!
@@ -137,7 +135,7 @@ I figured it’d be more exciting that way!
 Sayaka:
 Um, why go to all this trouble to go to Hasunosora?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 So my mom, right? Ah, my parents are really overprotective.
 But because Hasunosora is a boarding school, she said I could leave home to go there! 
@@ -146,18 +144,18 @@ I’m finally, finally free!
 Sayaka:
 Uh… Free, huh…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 And that’s why I’m sure my dreams will finally come true at Hasunosora! 
 I have a big dream. I want to blossom…!
 
 —
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 T-this is Hasunosora…!?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Wow, there’s a pancake castle, and there’s a crepe shop I saw on TV, too! 
 Oh, Sayaka-chan, there’s a really nice place over there!
@@ -165,27 +163,27 @@ Oh, Sayaka-chan, there’s a really nice place over there!
 Sayaka:
 The people walking here look like celebrities… S-so these are high school students…!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Kanazawa’s incredible! Wow… Wow!
 
 —
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Wow… Oh, all-you-can-eat French toast…
 
 Sayaka:
 Kaho-san, we’re here. Kaho-san?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Hwa–? Huh, did I fall asleep!? 
 Sorry, and thanks, Sayaka-chan. Thank… you?
 
 —
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 So, um… did we miss our stop and end up in the middle of nowhere?
 
@@ -195,28 +193,33 @@ No.
 Sayaka:
 This right here… is Hasunosora Girls’ High School.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Wha… Why is it in the mountains!?
 
 —
 
 **Dorm Mother:**
+<br/>
 Thus, surrounded by such lush nature, you will learn strict discipline and a firm sense of tradition.
 
-Dorm Mother:
+**Dorm Mother:**
+<br/>
 Am I clear? To repeat, discipline and tradition. Should one of these be lacking, it would reflect poorly on you as a Hasunosora girl.
 
-Dorm Mother:
+**Dorm Mother:**
+<br/>
 We also kindly ask that you strictly adhere to the dormitory curfew. The mountain paths are completely unlit at night, so they are very dangerous.
 
-Dorm Mother:
+**Dorm Mother:**
+<br/>
 A bus to Kanazawa Station will come once per weekend. Please take this time to purchase any items you may need.
 
-Dorm Mother:
+**Dorm Mother:**
+<br/>
 However, you will need to submit a request to leave the school and obtain official permission in advance. You are not allowed to leave freely. Please keep this in mind.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Why~!?
 
@@ -228,37 +231,37 @@ Sayaka:
 Sayaka:
 Wait, huh!?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 ……
 
 Sayaka: 
 Um… Kaho-san? You’re Kaho-san, right?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Oh…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Hi, Sayaka-chan… So we ended up in the same class… Yay… Ahaha…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Haha… haaa…
 
 Sayaka:
 W-what’s gotten into you? What happened to all that energy from yesterday…?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Sayaka-chan, haven’t you heard that man cannot live by bread alone…? People can’t live without hope…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 …I was sure that I would definitely blossom here at this school, but it’s just been rules, rules, and more rules… At this rate, I’ll wilt…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Oh, by the way, I’m sorry, Sayaka-chan… I was so forceful and rude even though we hadn’t met before… 
 I’ll stop bothering you from now on, so… Sorry…
@@ -267,7 +270,7 @@ Sayaka:
 Ugh, alright! That’s enough about that! I’m sorry, okay!? 
 Look, um, today after school, they’re hosting a club fair!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Clubs, huh… Do you think that if I found something, hope would flow into this prison of a school?
 
@@ -275,14 +278,14 @@ Sayaka:
 I don’t know about that. But, nothing will change unless you actually do something about it!
 Look, I’ll even go with you!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Huh… you will? Are you sure!?
 
 Sayaka: 
 Even just looking at you while you’re like this is so annoying!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 I see… You’re so nice, Sayaka-chan… You’re healing my broken heart… Oh, I’m gonna cry…
 
@@ -291,7 +294,7 @@ What is up with you!? Geez...
 
 —
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 We’ve gone around the school, but there really isn’t anything here…
 It feels like… like all this place has is the forest and the mountains. The only thing that comes to mind when I think of it is the road up the mountain.
@@ -302,11 +305,11 @@ There’s a school store on-campus, and it looks like you can get everything you
 Sayaka:
 So um, did you really enroll at Hasunosora without knowing anything about it?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 … When I was a little girl, I was really frail. So my family would always worry about me.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Oh, I was fine by the time I went to grade school! But even so, my mom would still worry about me. 
 She’d drop me off and pick me up from school, every day. I had a strict curfew. 
@@ -315,29 +318,29 @@ I couldn’t really play with my friends. It’s just, I really, really don’t 
 Sayaka:
 Were you a sheltered child, Kaho-san?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Oh, no, nothing like that!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 It’s just that…I negotiated with my parents for so long…! 
 And finally, I found the way to enroll here at Hasunosora!
 I planned to give up once and for all if I didn’t get in, to just listen to them and stop bothering them. 
 But, I did it! I managed to pass! And yet… and yet!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 For a long time, I’ve wanted to blossom.
 
 Sayaka:
 You mentioned that earlier…
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Yeah.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 While you’re walking down the street, you can’t help but look at the flowers, right? 
 I was always so jealous of them. Seeing my friends do whatever they wanted looked so beautiful to me. 
@@ -346,7 +349,7 @@ I thought that, if I could live freely, the way I want to live, I could blossom 
 Sayaka:
 So you came to this school for a change of scenery?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Yeah. I wanted to leave the house, and get to do what I want to do, and finally spend time having fun…
 …But here, everything is this school. There isn’t anything but the school. I don’t want more of the same, just spending every day studying…
@@ -358,7 +361,7 @@ Sayaka:
 You know, I… I also came to this school for many reasons, just like you. 
 So I understand how you feel about not being able to do what you want to do, at least a little.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Really…? You too, Sayaka-chan…?
 
@@ -366,18 +369,18 @@ Sayaka:
 Yes. I also came to Hasunosora to change myself. 
 So… I hope you find something fun here, Kaho-san.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Sayaka-chan… You’re right. Thank you.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Just like you said, I can’t just sit here and wait for change.
 
 Sayaka:
 Kaho-san?
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Yeah, I think I get it now! 
 If I want a change of scenery, then I’ve gotta make the first move! That’s what you mean, right!?
@@ -385,7 +388,7 @@ If I want a change of scenery, then I’ve gotta make the first move! That’s w
 Sayaka:
 S-sure, I guess.
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 Alright! I’m gonna do something amazing! 
 Thanks, Sayaka-chan! We might’ve only known each other for a short time, but I hope we can continue to be friends!
@@ -400,6 +403,7 @@ Sayaka:
 Hm? Is that…?
 
 **Tsuzuri:**
+<br/>
 ~~♪
 
 Sayaka:
@@ -407,15 +411,15 @@ Sayaka:
 
 —
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 That’s right, I don’t have to behave and wait patiently. I have my own path and a bright future ahead of me!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 So to get there, first I have to… 
 Run away from this school!
 
-**Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
 <br/>
 I’ll be free! Let’s do it~!
