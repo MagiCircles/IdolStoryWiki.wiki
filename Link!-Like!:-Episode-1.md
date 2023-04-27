@@ -8,7 +8,7 @@ But when she meets Kozue from the School Idol Club…_
 
 ![](https://i.imgur.com/r6RqErx.png)
 
-<img src="https://i.imgur.com/RAmDkxi.png" width="32" height="32"> **Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I’m Hinoshita Kaho, and starting today, I’ll be a first-year at Hasunosora Girls’ High School! 
 I left my hometown and came to the big city of Kanazawa! My new story will begin this spring!
@@ -23,7 +23,7 @@ I’ll be able to blossom here!
 <br/>
 …Huh?
 
-<img src="https://i.imgur.com/oVqBx9F.png" width="32" height="32"> **Sayaka:**
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Um, do I know you?
 
