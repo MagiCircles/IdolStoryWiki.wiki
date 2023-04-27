@@ -39,6 +39,6 @@
     - [[Link! Like!: School Idol Stage]]
     - [[Link! Like!: Fes x LIVE]]
     - [[Link! Like!: With x MEETS]]
-    - [[Link! Like!: Episode 1 (Part 1)]]
+    - [[Link! Like!: Story]]
     - [[Link! Like!: Profile]]
     - [[Link! Like!: Settings]]
