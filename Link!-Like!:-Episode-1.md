@@ -13,13 +13,13 @@ But when she meets Kozue from the School Idol Club…_
 I’m Hinoshita Kaho, and starting today, I’ll be a first-year at Hasunosora Girls’ High School! 
 I left my hometown and came to the big city of Kanazawa! My new story will begin this spring!
 
-<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="25" height="25"> **Kaho:**
 <br/>
 I’ll be living in a dormitory, so my mom and dad won’t be there!  No one’ll be watching over me or telling me what to do! 
 Nothing will get in the way of my dream!
 I’ll be able to blossom here!
 
-<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<img src="https://i.imgur.com/oVqBx9F.png" width="25" height="25"> **Sayaka:**
 <br/>
 …Huh?
 
