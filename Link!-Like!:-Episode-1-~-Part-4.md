@@ -23,13 +23,15 @@ But when she meets Kozue from the School Idol Club…_
 –Part 4–
 [link]
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Ah, Kaho-san. Good luck with your manager work.
 
 Kaho:
 You too, Sayaka-chan! Good luck with practice!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Right.
 
 —
@@ -275,43 +277,50 @@ That’s why I’ve dealt with this for this long…
 Kaho:
 Oh, hi… Yeah, it’s me.
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 Oh, Kaho-chan! How are you? Have you been doing well over there?
 
 Kaho:
 I’m fine, what do you want?
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 I was just thinking that I wanted to hear your voice. And ask if you were doing well.
 
 Kaho:
 You don’t have to call me just for that. You’re so overprotective…
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 I don’t think this is like that.
 
 Kaho:
 Besides! Hasunosora is completely different!
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 Huh, is it?
 
 Kaho:
 You said that the school was right by the train station, with a brand new school building where you could study whatever you wanted! 
 But that’s not what this is at all! This is just a prison where you can’t do anything!
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 I didn’t say any of that though… 
 I only told you stories of the time when I went to school there.
 
 Kaho:
 Huh!? So… I just made up all of those things myself…!?
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 Kaho-chan… Hasunosora’s a good school. 
 I’m sure you’ll find something you want to do there.
 
-Kaho’s Mother:
+**Kaho’s Mother:**
+<br/>
 So, have you made any friends there yet?
 
 Kaho:
