@@ -10,31 +10,30 @@ But when she meets Kozue from the School Idol Club…_
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>												   
-Oh? Was that a scream…?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
-Ahhhhhh!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
-…!
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
 <br/>
-And starting today,
 
 –Part 3–
 [link]
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …I have to do this! Excuse me~!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Good afternoon! I’ve come here with a proposal! 
 I request that the number of weekly shuttle buses to Kanazawa Station be increased, so that the students can more freely leave the school! If possible, I want one everyday!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh? For what purpose…!? Because that would definitely be more fun!
 
 Ena:
@@ -43,13 +42,15 @@ So I heard you were kicked out of the student council room?
 Biwako:
 Your request was too unreasonable, Kaho-chan…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 But it would be fun…
 
 Shiina:
 Hey now, it’s alright. There’s fun things to do here at Hasunosora too.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Like what?
 
 Ena:
@@ -61,7 +62,8 @@ Homework.
 Shiina:
 Independent study…I guess.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Those are all the same thing! 
 Maaaan! I wanted to go buy sweets after class, or go sing at karaoke on the way back from school, or go window shopping with friends!
 
@@ -74,35 +76,41 @@ But we’re in the mountains…
 Shiina:
 I’ve already given up on that. I’m just gonna live my life and not expect anything better.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 That’s it! 
 
 Shiina:
 Huh…? You’re giving up?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 No, not that! I agree, it would be nice if those options were nearby!
 
 —
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Done…!
 
 Ena:
 You’re done with what, exactly?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Hehehehe… I figured, we just need to invite them over here!
 
 Biwako:
 I-invite…?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah! 
 I’m gonna invite a bunch of stores around the school and have them build a big shopping mall nearby! 
 If a bunch of students say it’ll be convenient, I’m sure the people in charge’ll give us the OK! After all, we’ve got hundreds of students here!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Or not?
 
 Ena:
@@ -114,7 +122,8 @@ Yeah! If that happens, I’m sure that we’d have a lot more fun! Probably!
 Shiina:
 I mean, even if they started construction right now, there’s no way they could finish a shopping mall in three years…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 So that’s a no, then…
 
 Ena:
@@ -123,25 +132,32 @@ Seeing Kaho-chan concentrate really hard like this is kinda fun.
 Biwako:
 I kinda get that.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Hm… I really wanted to go to this school…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 It’s a wonderful school, isn’t it?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 K-Kozue-senpai! W-what brings you here!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Good afternoon, Hinoshita-san. I know this is sudden, but regarding the assistance I requested the other day, would today work for you?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I-I can do today.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Very good. Alright, everyone, I’ll be borrowing Hinoshita-san for a while.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 See ya!
 
 Ena:
@@ -160,131 +176,167 @@ What’s Kaho-chan doing with her, I wonder…
 
 —
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san, I apologize for interrupting your conversation with your friends.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ah, it’s fine, don’t worry about it. 
 How do I… you’re kinda helping me get away from things.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh? Is there something troubling you?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh!? W-well… Um, actually…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 The thing is… One of the girls in my class is thinking of withdrawing– 
 Er, well, it looks like she is.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh, really? What makes you think so?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Um… well, it seems like her expectations when she enrolled turned out to be far from what the school is actually like. And I heard she’s been looking at pamphlets for other schools…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 To be fair, this school can be quite a strict environment for a girl your age to spend three years in.
 I can understand how your classmate is feeling.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Y-yeah, right…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I wonder what kind of school this girl was looking to attend.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 “What kind of school”, huh… I think, “what kind of experience was she looking for”, would be a better question.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Something like, really colorful, shining days, surrounded by friends, and spending time having fun…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 And Hasunosora wouldn’t fit what this girl wants, hm?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 In that case, how does this sound? Why don’t you try making this school fun for her, Hinoshita-san?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh, make this school fun for her!? T-there’s no way!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 What’s wrong? 
 I think that it might surprise you how much your feelings of love can convey to other people.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 My feelings of love… I mean… It is true that your live show was really fun, but…
 
 —
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 And… there. Oh, go ahead and put those down around there.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 What are you gonna be using these for?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 We’re preparing those for the stage for our next performance.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh, school idols have to think that far ahead!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Of course. 
 We don’t just think of our singing and dancing, but of everything around us. 
 For example, we might want to invite new students into the club.
 Although there may be many people who come to watch our shows, surprisingly, there are few students willing to take that first step.
 
-Kozue: 
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/> 
 Your friend, Murano Sayaka-san, did well leaping in. 
 All that’s left is to see how well she works with Tsuzuri… 
 Ah, just talking to myself.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I agree, Sayaka-chan was amazing back then.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Do you feel as if she’s a step ahead of you?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 N-no, I don’t… think so, probably…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, my apologies. I seem to have said something strange. 
 Anyway, next week we’re planning to hold a live show at the school welcoming party, and I’m more excited about it than usual. 
 Since you’re helping me with it, Hinoshita-san, I want to make this a big, big success!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I-It’s not that big a deal. 
 It’s just because you’re in the middle of starting something new.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Maybe, but I’m still happy. I want to show something really nice to you.
 And of course, to that girl you mentioned earlier.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Of course. Um, I want to help you, as much as I can!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I appreciate the help. It’s almost like you’re the School Idol Club’s manager~.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Then that’s what I’ll be!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, in that case, for the time being, we’ll be in your care.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Yeah!
 
 —
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Senpai’s blossomed beautifully… So I…!
 
 —
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ah… 
 I still don’t know how to feel about the iron bars over the dorm windows, but at least the bath feels really nice…
 
@@ -294,34 +346,39 @@ I agree… Though, I’m still not quite used to this…
 Sayaka: 
 So I heard you’ve become the School Idol Club’s manager?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, yeah. Well, it’s only until next week, since I hear there’s a big live show then. 
 What do you think of the School Idol Club, Sayaka-chan?
 
 Sayaka:
 I’ve been very satisfied. It’s been a big source of motivation for me every day since I joined.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, nice, Sayaka-chan!
 
 Sayaka:
 But, well… I actually wasn’t planning on joining any clubs.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, really? You seemed really interested when we looked at all the clubs the other day.
 
 Sayaka:
 W-well, I was trying to cheer you up…
 So I decided I should act that way…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I see. Sorry for making you worry about me…
 
 Sayaka:
 No, it’s fine. I’m glad you seem happier now. 
 Besides, I had a wonderful encounter because of that.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 With Tsuzuri-senpai, right?
 
 Sayaka:
@@ -336,19 +393,22 @@ Sayaka:
 I’ve been a figure skater since I was young.
 Because I’ve lived in a similar world of artistic expression, I really understand how incredible Yugiri-senpai is.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Um, figure skating is that sport where you have to dance while sliding around, right?
 
 Sayaka:
 Yes. That being said…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I wanna hear more about you, Sayaka-chan.
 
 Sayaka:
 …I don’t think it’s a very interesting story though.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I think it’s always fun listening to stories from friends! 
 Ah, when I say fun, I don’t mean like I’m laughing at you!
 
@@ -356,7 +416,8 @@ Sayaka:
 It’s alright, Kaho-san, I get it. 
 Whenever I talk to you, I get roped into your conversations.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I don’t think it’s like that, though…
 
 Sayaka:
@@ -368,7 +429,8 @@ Sayaka:
 I’ve always been a figure skater, but I feel like I’ve hit a wall in my progress. 
 I’m not sure how I can improve right now.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Improve…
 
 Sayaka:
@@ -379,7 +441,8 @@ I thought that since Hasunosora was a famous school for the arts, maybe…
 I could find something that would lead me in the right direction here.
 …And that’s when I met her.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 By her, you must mean…?
 
 Sayaka:
@@ -388,14 +451,16 @@ It was even more incredible.
 That’s why I decided to join the School Idol Club.
 To get closer to that ideal… To rise higher than the me from yesterday, even if only by a little.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I see… That’s amazing, Sayaka-chan.
 
 Sayaka:
 Without you, I wouldn’t have met Yugiri-senpai. 
 Fate sure works in mysterious ways.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh!? So then it’s all because of me!
 
 Sayaka:
@@ -405,19 +470,22 @@ Sayaka:
 Kaho-san, you said this before, right?
 That you wanted to “blossom” at this school.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, yeah. I did. That’s why I…
 
 Sayaka:
 Then, can’t you do that as a school idol?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh…?
 
 Sayaka:
 Don’t you think that if you became a school idol, surely fun days would be ahead of you?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I… But, I… I’ve never been a school idol… 
 I don’t even know a thing about them…
 
@@ -426,10 +494,12 @@ I’m the same as you. Even just thinking about singing in front of a crowd make
 But even so, I think that it would really suit you.
 That might be a bit presumptuous of me, though…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Sorry, Sayaka-chan.
 
 Sayaka:
@@ -437,13 +507,15 @@ Oh, no, I should be the one saying that!
 I only assumed you’d have fun, so I invited you without considering how you feel. 
 I just thought that… maybe doing it together would be more fun.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ahaha… Thanks, Sayaka-chan.
 I’m also very glad that we’ve become friends.
 
 Sayaka:
 I’m glad to hear that.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 … 
 Really though, thank you for inviting me.
