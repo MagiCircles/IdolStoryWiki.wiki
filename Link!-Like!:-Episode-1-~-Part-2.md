@@ -8,10 +8,12 @@ But when she meets Kozue from the School Idol Club…_
 
 ![](https://i.imgur.com/3UdNptH.png)
 
-Kozue: 													   
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>												   
 Oh? Was that a scream…?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ahhhhhh!
 
 Kozue:
@@ -197,7 +199,8 @@ The School Idol Club…?
 
 —
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Hm, did you come to watch the performance as well, Kaho-san?
 
 Kaho:
@@ -251,13 +254,15 @@ How was that?
 Kaho:
 Oh, Kozue-senpai… Um, that was, that was incredible…
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 I’m glad you had fun.
 
 Kaho:
 Ah, um…
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 I’m Yugiri Tsuzuri. I’m a second-year in the School Idol Club, just like Kozu. 
 By the way, my favorite subject is math. I like clear-cut answers.
 
