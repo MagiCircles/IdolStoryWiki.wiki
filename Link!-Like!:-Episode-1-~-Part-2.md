@@ -233,14 +233,16 @@ Hm, did you come to watch the performance as well, Kaho-san?
 <br/>
 Ah, Sayaka-chan. Actually, Senpai invited me here.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 I see. While I was looking through the clubs, one of our upperclassmen called out to me.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Oh, okay.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Ah, it looks like the performance is about to start!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -251,7 +253,8 @@ Ah, it looks like the performance is about to start!
 <br/>
 Amazing…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 She looks so pretty, right, Kaho-san?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -268,10 +271,12 @@ Coming up next, Yugiri Tsuzuri, another school idol, will take the stage! We hop
 
 —
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Oh… she’s so incredible…! 
 So this is a school idol…!
 
@@ -313,14 +318,16 @@ But, she’s wonderful at performing on stage.
 <br/>
 Ah, yes. I saw tha–...
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Excuse me…!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Ah!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Thank you for inviting me, Yugiri-senpai! Your performance was really pretty…!
 
 Tsuzuri:
@@ -329,7 +336,8 @@ Thanks. Your compliments make me happy. I didn’t think you would be this impre
 Tsuzuri:
 …So, did you consider what we talked about before?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Yes, I… 
 I would like to receive your guidance, Yugiri-senpai. Please, allow me to join the School Idol Club!!
 
@@ -341,7 +349,8 @@ Huh…
 <br/>
 Huh!? You’re joining, Sayaka-chan!?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Yes, Kaho-san. I’ve made my decision. 
 Like I said before, I came to this school to try and change myself, so I have to try new things.
 
@@ -349,19 +358,22 @@ Like I said before, I came to this school to try and change myself, so I have to
 <br/>
 And that means joining the School Idol Club…?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Yes!
 
 Tsuzuri:
 So that means…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Ah!
 
 Tsuzuri:
 Welcome to the club, Saya. Let’s work hard to be school idols.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Y-yes! I look forward to working with you.
 
 Kozue:
@@ -377,7 +389,8 @@ Anyway, Hinoshita-san. The two of us perform as the School Idol Club.
 Tsuzuri:
 And starting today, we have three members. That makes me happy. patpatpatpat…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 H-hey, Yugiri-senpai… T-this is a little embarrassing…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
