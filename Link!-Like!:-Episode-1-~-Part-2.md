@@ -330,10 +330,12 @@ Ah!
 <br/>
 Thank you for inviting me, Yugiri-senpai! Your performance was really pretty…!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Thanks. Your compliments make me happy. I didn’t think you would be this impressed, though.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 …So, did you consider what we talked about before?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -362,14 +364,16 @@ And that means joining the School Idol Club…?
 <br/>
 Yes!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 So that means…
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Ah!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Welcome to the club, Saya. Let’s work hard to be school idols.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -379,14 +383,16 @@ Y-yes! I look forward to working with you.
 Kozue:
 Hmhm, good job, Tsuzuri. I wonder if you’ll feel more like an upperclassman with a first-year under your wing.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 I hope so.
 
 Kozue:
 This was about you, right? Hmph. 
 Anyway, Hinoshita-san. The two of us perform as the School Idol Club.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 And starting today, we have three members. That makes me happy. patpatpatpat…
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
