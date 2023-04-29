@@ -2,9 +2,11 @@
 
 ***
 
-##### _Kaho dreams of a blossoming high school life._
-##### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
-##### _But, when she meets Kozue from the School Idol Club…_
+#### _Kaho dreams of a blossoming high school life._
+#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
+#### _But, when she meets Kozue from the School Idol Club…_
+
+###### Translation: Luna | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
 
 ***
 
