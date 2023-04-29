@@ -2,13 +2,13 @@
 
 ***
 
-_Kaho dreams of a blossoming high school life.
-She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
-But when she meets Kozue from the School Idol Club…_
+##### _Kaho dreams of a blossoming high school life._
+##### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
+##### _But, when she meets Kozue from the School Idol Club…_
 
 ***
 
-![](https://i.imgur.com/r6RqErx.png)
+# <div align="center">[![E1](https://cdn.discordapp.com/attachments/960031286167212103/1101777979178242129/story-thumb-0101.png)](https://www.youtube.com/embed/dFrbBRm_Ghw)</div>
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
