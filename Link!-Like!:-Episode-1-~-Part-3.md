@@ -9,7 +9,7 @@
 
 ***
 
-# <div align="center">[![E1P2](https://i.imgur.com/OecOh11.png)](https://youtu.be/JzX8W439iJA)</div>
+# <div align="center">[![E1P3](https://i.imgur.com/3VzVLQ8.png)](https://youtu.be/JzX8W439iJA)</div>
 
 ### <div align="center">Click the video to watch Episode 1 ~ Part 3 with English subtitles!</div>
 
