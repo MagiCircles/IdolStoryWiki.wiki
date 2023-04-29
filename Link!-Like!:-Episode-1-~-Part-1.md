@@ -1,5 +1,7 @@
 # **Episode 1: I Want to Blossom!**
 
+***
+
 _Kaho dreams of a blossoming high school life.
 She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
 But when she meets Kozue from the School Idol Club…_
@@ -163,7 +165,7 @@ Uh… Free, huh…
 And that’s why I’m sure my dreams will finally come true at Hasunosora! 
 I have a big dream. I want to blossom…!
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -182,7 +184,7 @@ The people walking here look like celebrities… S-so these are high school stud
 <br/>
 Kanazawa’s incredible! Wow… Wow!
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -197,7 +199,7 @@ Kaho-san, we’re here. Kaho-san?
 Hwa–? Huh, did I fall asleep!? 
 Sorry, and thanks, Sayaka-chan. Thank… you?
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -215,7 +217,7 @@ This right here… is Hasunosora Girls’ High School.
 <br/>
 Wha… Why is it in the mountains!?
 
-—
+***
 
 **Dorm Mother:**
 <br/>
@@ -241,7 +243,7 @@ However, you will need to submit a request to leave the school and obtain offici
 <br/>
 Why~!?
 
-—
+***
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
@@ -318,7 +320,7 @@ I see… You’re so nice, Sayaka-chan… You’re healing my broken heart… Oh
 <br/>
 What is up with you!? Geez...
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -449,7 +451,7 @@ Hm? Is that…?
 <br/>
 …School Idol Club?
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
