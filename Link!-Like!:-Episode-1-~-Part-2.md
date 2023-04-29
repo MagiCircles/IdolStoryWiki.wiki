@@ -15,8 +15,6 @@
 
 ***
 
-![](https://i.imgur.com/3UdNptH.png)
-
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>												   
 Oh? Was that a scream…?
