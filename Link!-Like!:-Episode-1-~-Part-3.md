@@ -6,6 +6,9 @@ But when she meets Kozue from the School Idol Club…_
 
 ***
 
+***
+
+
 ![](https://i.imgur.com/NCcfrFW.png)
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -82,7 +85,7 @@ Huh…? You’re giving up?
 <br/>
 No, not that! I agree, it would be nice if those options were nearby!
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -166,7 +169,7 @@ See ya!
 <br/>
 Oh, okay. See you.
 
-#
+***
 
 **Biwako:**
 <br/>
@@ -180,7 +183,7 @@ I… think so.
 <br/>
 What’s Kaho-chan doing with her, I wonder…
 
-#
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
@@ -254,7 +257,7 @@ I think that it might surprise you how much your feelings of love can convey to 
 <br/>
 My feelings of love… I mean… It is true that your live show was really fun, but…
 
-#
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
@@ -333,13 +336,13 @@ Hmhm, in that case, for the time being, we’ll be in your care.
 <br/>
 …Yeah!
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Senpai’s blossomed beautifully… So I…!
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -442,7 +445,7 @@ I don’t think it’s like that, though…
 <br/>
 It is too. Ever since we first met.
 
-#
+***
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
