@@ -9,6 +9,8 @@
 
 ***
 
+[](https://youtube.com/watch?v=D3wiB9-lPHg)
+
 # <div align="center">[![E1P5](https://i.imgur.com/MTQvt90.png)](https://youtu.be/D3wiB9-lPHg)</div>
 
 ### <div align="center">Click the video to watch Episode 1 ~ Part 5 with English subtitles!</div>
