@@ -1,5 +1,7 @@
 # **Episode 1: I Want to Blossom!**
 
+***
+
 _Kaho dreams of a blossoming high school life.
 She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
 But when she meets Kozue from the School Idol Club…_
@@ -60,7 +62,7 @@ I can take you to the nurse’s office, so can you hold on for just a moment?
 W-wha–!? 
 I-I’ll be alright! I’ll be up in no time! So please, let me down–!
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	
@@ -115,7 +117,7 @@ But in all seriousness, you shouldn’t go into the mountains anymore from now o
 <br/>
 Oh, uh, o-okay… I’m sorry…
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	
@@ -152,7 +154,7 @@ I appreciate and accept your assistance.
 <br/>
 Okay!
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	 
@@ -180,7 +182,7 @@ Please, have a seat. Would you like some tea as thanks for your help?
 <br/>
 Sure! Thank you very much!
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	
@@ -198,7 +200,7 @@ I must hear your reason. Otherwise, I would feel responsible if you tried to do 
 <br/>
 Uhhh… well, the thing is…
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	
@@ -249,7 +251,7 @@ This is…
 <br/>
 The School Idol Club…?
 
-—
+***
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
@@ -296,7 +298,7 @@ I didn’t know this world existed…
 Thanks for coming today, everyone! 
 Coming up next, Yugiri Tsuzuri, another school idol, will take the stage! We hope you enjoy the performance until the end!
 
-—
+***
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
@@ -311,7 +313,7 @@ So this is a school idol…!
 <br/>
 …
 
-—
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>	
@@ -469,7 +471,7 @@ Um!
 Y-your performance… was really great. 
 That’s all I wanted to say! Okay, bye!
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
