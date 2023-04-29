@@ -16,7 +16,7 @@
 ***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
-<br/>									   
+<br/>
 Oh? Was that a scream…?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
