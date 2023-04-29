@@ -10,6 +10,11 @@
 
 # <div align="center">[![E1](https://cdn.discordapp.com/attachments/960031286167212103/1101777979178242129/story-thumb-0101.png)](https://www.youtube.com/embed/dFrbBRm_Ghw)</div>
 
+### <div align="center">Click the video to watch Episode 1 ~ Part 1 with English subtitles!</div>
+
+
+***
+
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I’m Hinoshita Kaho, and starting today, I’ll be a first-year at Hasunosora Girls’ High School! 
