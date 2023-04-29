@@ -600,27 +600,52 @@ Let’s blossom together!
 
 ***
 
-[Dream Believers]
-Together with you, I want to see our dreams that will never fade! I believe!
+**♪「Dream Believers」♪**
+<br/>
 
-I want to chase after the light
-That descended upon my heart, more and more!
-This is the beginning of new days for me, so
-I’ll jump into this new world with everything I’ve got!
+_Together with you, I want to see our dreams that will never fade!_
+<br/>
+_I believe!_
+<br/>
 
-(Sky, my sky)
-Let’s reach out to that sun in the future
-(Sky, my sky)
-Through our desires to shine,
-Our dreams are growing and growing!
-Let’s continue to make our hopes come true!
+_I want to chase after the light_
+<br/>
+_That descended upon my heart, more and more!_
+<br/>
+_This is the beginning of new days for me, so_
+<br/>
+_I’ll jump into this new world with everything I’ve got!_
+<br/>
 
-Let’s go!
-No matter what we do, it’ll be fun!
-Working on the present is fun!
-Even if the road ahead is bumpy, it’ll be alright!
-Let’s go!
-When we decide what we’ll do,
-And embrace the present,
-We’ll make our dreams come true, and connect through our joy!
-Dream Believers, I believe!
+_(Sky, my sky)_
+<br/>
+_Let’s reach out to that sun in the future_
+<br/>
+_(Sky, my sky)_
+<br/>
+_Through our desires to shine,_
+<br/>
+_Our dreams are growing and growing!_
+<br/>
+_Let’s continue to make our hopes come true!_
+<br/>
+
+_Let’s go!_
+<br/>
+_No matter what we do, it’ll be fun!_
+<br/>
+_Working on the present is fun!_
+<br/>
+_Even if the road ahead is bumpy, it’ll be alright!_
+<br/>
+
+_Let’s go!_
+<br/>
+_When we decide what we’ll do,_
+<br/>
+_And embrace the present,_
+<br/>
+_We’ll make our dreams come true, and connect through our joy!_
+<br/>
+_Dream Believers, I believe!_
+<br/>
