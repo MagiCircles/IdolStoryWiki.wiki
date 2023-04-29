@@ -1,10 +1,10 @@
 # **Episode 1: I Want to Blossom!**
 
+***
+
 _Kaho dreams of a blossoming high school life.
 She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
 But when she meets Kozue from the School Idol Club…_
-
-***
 
 ***
 
