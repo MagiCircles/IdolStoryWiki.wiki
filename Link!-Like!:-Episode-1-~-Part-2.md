@@ -16,7 +16,7 @@
 ***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
-<br/>												   
+<br/>											   
 Oh? Was that a scream…?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -24,7 +24,7 @@ Oh? Was that a scream…?
 Ahhhhhh!
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
-<br/>	
+<br/>
 Oh!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -32,7 +32,7 @@ Oh!
 Help, please! There’s a scary monster chasing me!
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
-<br/>	
+<br/>
 Are you talking about that?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
