@@ -6,6 +6,8 @@ But when she meets Kozue from the School Idol Club…_
 
 ***
 
+***
+
 ![](https://i.imgur.com/lC92SuR.png)
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -20,7 +22,7 @@ You too, Sayaka-chan! Good luck with practice!
 <br/>
 Right.
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -98,14 +100,13 @@ You can’t just say that like that… Alright, fine, I get it…
 <br/>
 Thank you.
 
-#
-
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
 ~♪♪♪~
 
-#
+***
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
@@ -158,7 +159,7 @@ W-well… I-I guess so…
 <br/>
 Hmhm, in that case… It seems I’ll just have to work harder on it.
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -202,7 +203,7 @@ Basically, we shouldn’t rush, but we do need to be quick.
 <br/>
 But… but then my whole day will be gone before I even know it!
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -289,7 +290,7 @@ Hey, weren’t you laughing at me just now!?
 T-that was different. I was just having fun. 
 Look, let’s just start!
 
-#
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
