@@ -2,14 +2,18 @@
 
 ***
 
-_Kaho dreams of a blossoming high school life.
-She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined.
-But when she meets Kozue from the School Idol Club…_
+#### _Kaho dreams of a blossoming high school life._
+#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
+#### _But, when she meets Kozue from the School Idol Club…_
+##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
 
 ***
 
+# <div align="center">[![E1P2](https://i.imgur.com/OecOh11.png)](https://youtu.be/JzX8W439iJA)</div>
 
-![](https://i.imgur.com/NCcfrFW.png)
+### <div align="center">Click the video to watch Episode 1 ~ Part 3 with English subtitles!</div>
+
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
