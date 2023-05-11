@@ -41,3 +41,32 @@ Ends April 29th, 13:59 JST.
 | **x30 Love Gems** | Achieve a score of 50,000+ for「MIRACLE NEW STORY」on NORMAL difficulty or above|
 | **x30 Love Gems** | Achieve a score of 200,000+ for「MIRACLE NEW STORY」on HARD difficulty or above|
 | **x30 Love Gems** | Achieve a score of 300,000+ for「MIRACLE NEW STORY」on EXPERT difficulty|
+
+
+***
+
+### Daily Free Tour Event Goals
+These event Goals reset daily at (midnight) 0:00 JST.
+
+| | |
+| - | - | 
+| **Reward** | **Requirement** |
+| **x25,000 Gold** | Earn 100 Event Points |
+| **x1 Temporary Skip Ticket** | Earn 4000 Event Points |
+| **x2 Temporary LP Candy (S)** | Earn 8000 Event Points |
+
+### Free Your Event Duration Goals
+Ends May 14th, 13:59 JST.
+
+| | |
+| - | - | 
+| **Reward** | **Requirement** |
+| **x2 Temporary LP Candy (S)** | Achieve a Full Combo for a live on NORMAL difficulty or above |
+| **x3 Temporary LP Candy (S)** | Achieve x3 Full Combo for lives on NORMAL difficulty or above |
+| **x5 Temporary LP Candy (S)** | Achieve x5 Full Combo for lives on NORMAL difficulty or above |
+| **x2 Temporary Skip Ticket** | Clear a live with a score of 50,000+ |
+| **x3 Temporary Skip Ticket** | Clear a live with a score of 100,000+ |
+| **x5 Temporary Skip Ticket** | Clear a live with a score of 150,000+ |
+| **x2 Temporary LP Candy (S)** | Play a live using the Random Song Selection button |
+| **x3 Temporary LP Candy (S)** | Play x5 lives using the Random Song Selection button |
+| **x5 Temporary LP Candy (S)** | Play x10 lives using the Random Song Selection button |
