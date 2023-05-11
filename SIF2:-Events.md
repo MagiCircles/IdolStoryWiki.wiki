@@ -55,7 +55,7 @@ These event Goals reset daily at (midnight) 0:00 JST.
 | **x1 Temporary Skip Ticket** | Earn 4000 Event Points |
 | **x2 Temporary LP Candy (S)** | Earn 8000 Event Points |
 
-### Free Your Event Duration Goals
+### Free Tour Event Duration Goals
 Ends May 14th, 13:59 JST.
 
 | | |
