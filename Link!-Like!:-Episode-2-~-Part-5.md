@@ -9,7 +9,7 @@
 
 ***
 
-# <div align="center">[![E1P2](https://i.imgur.com/OecOh11.png)](https://youtu.be/QIaLo_LTe2s)</div>
+# <div align="center">[![E2P5](https://i.imgur.com/9HW5KJa.png)](https://youtu.be/QIaLo_LTe2s)</div>
 
 ### <div align="center">Click the video to watch Episode 2 ~ Part 5 with English subtitles!</div>
 
