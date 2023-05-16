@@ -15,15 +15,16 @@
 
 ***
 
-<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
-Oh?
-
-Kaho:
 ♪ La-la-la-laaa~ La-la-la-laaa~♪
+<br/>
 ♪ Good morning to a wonderful morning~♪
+<br/>
 ♪ And good morning to you too, pretty flowers~! ♪
+<br/>
 ♪ Ah~, it’s the start of another wonderful day~♪
+<br/>
 
 Kaho:
 Morning, everyone~!
