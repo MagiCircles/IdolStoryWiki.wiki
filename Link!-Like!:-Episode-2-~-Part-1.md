@@ -2,7 +2,7 @@
 ***
 #### _Having taken her first step as a school idol following her first live performance with Kozue, Kaho, at Sayaka’s recommendation, tries out content creation on the SIC app._
 ***
-##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
+##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [zura](https://idol.st/user/8044/zura/) & [Eagles](https://idol.st/user/6361/Eagles/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
 # <div align="center">[![E2P1](https://i.imgur.com/VzxnxJL.png)](https://youtu.be/QIaLo_LTe2s)</div>
@@ -78,14 +78,16 @@ Starting today, I, Hinoshita Kaho, will be formally joining the School Idol Club
 <br/>
 As club president, I, Otomune Kozue, would like to welcome you to the club, Hinoshita-san.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Welcome, Kaho. Ah~, you must be glad, Kozu.
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
 What do you mean by that, Tsuzuri?
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Hm? I mean, every single day you would always talk about how you wanted Kaho to join the club…
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
@@ -131,14 +133,16 @@ In that case, I think I might have a selfish request to make, Kozue-senpai…
 <br/>
 It’s alright. I don’t mind having to look after you.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Why are you looking at me?
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
 You know what they say: the more troublesome someone is, the cuter they are.
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 I see. So am I cute?
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
