@@ -12,10 +12,10 @@ Scene transition: ***
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
 <br/>
 
-<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Rurino:**
+<img src="https://i.imgur.com/9PHQmVJ.png" width="30" height="30"> **Rurino:**
 <br/>
 
-<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Megumi:**
+<img src="https://i.imgur.com/7e0Oo79.png" width="30" height="30"> **Megumi:**
 <br/>
 
 **Ena:**
