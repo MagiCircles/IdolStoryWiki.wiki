@@ -1,12 +1,8 @@
 # **Episode 2: From No Good to Number One?!**
-
 ***
-
 #### _Having taken her first step as a school idol following her first live performance with Kozue, Kaho, at Sayaka’s recommendation, tries out content creation on the SIC app._
-<br/>
-
+***
 ##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
-
 ***
 
 # <div align="center">[![E2P1](https://i.imgur.com/VzxnxJL.png)](https://youtu.be/QIaLo_LTe2s)</div>
@@ -26,7 +22,8 @@
 ♪ Ah~, it’s the start of another wonderful day~♪
 <br/>
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Morning, everyone~!
 
 Sayaka:
@@ -35,26 +32,30 @@ G-good morning.
 Sayaka:
 By the way, your performance was really nice, Kaho-san.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh? You think so, Sayaka-chan?
 
 Sayaka:
 Of course, I really mean it. I’m glad we can be school idols together, Kaho-san.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah, me too!
 After all, you’re the first friend I made at this school, Sayaka-chan. Ehehe~.
 
 Sayaka:
 W-what’s so funny?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Nothing. See, back in middle school, I had a really strict curfew. I had to go home right away after school and didn’t have any close friends. So I’m really happy now.
 
 Sayaka:
 Ah!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Let’s be school idols forever, Sayaka-chan! For the rest of our lives!
 
 Sayaka:
@@ -62,7 +63,8 @@ Isn’t that a little extreme!?
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 To make it official…
 Starting today, I, Hinoshita Kaho, will be formally joining the School Idol Club! I’m looking forward to being a part of the club!
 
@@ -86,13 +88,15 @@ Sayaka:
 I’m Murano Sayaka.
 I have yet to participate in a live show, so I may have to ask Kaho-san about things like the proper mindset to have for them.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 The trick is… to have fun, Sayaka-chan!
 
 Kozue:
 Oh, well said. You have a dazzling smile, Hinoshita-san.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ehehe, I might still be a sprout, but I’m going to blossom soon!
 And soon after that, I’m going to make everyone in this school blossom into smiles!
 
@@ -101,10 +105,12 @@ I agree. However, even if making this school fun is important to you…
 More than anything, you should be having fun.
 Therefore, I would like you to start by discovering things you enjoy.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Things I enjoy…!!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 U-understood! I love fun things, so I’ll do my best!
 Oh, but I…
 In that case, I think I might have a selfish request to make, Kozue-senpai…
@@ -124,19 +130,22 @@ I see. So am I cute?
 Kozue:
 Anyway, please feel free to ask us anything, Hinoshita-san. If it helps you blossom, no request is too much.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Kozue-senpai~!
 
 Kozue:
 Oh, my!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Okay, then I’ve decided what I want to do! I want to perform! I want to perform a whole bunch!
 
 Kozue:
 Oh, is that what you enjoy?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah! That performance the other day felt so nice!
 And everyone watching my performance was smiling so brightly!
 It was like looking at a garden of flowers in full bloom!
@@ -144,36 +153,42 @@ It was like looking at a garden of flowers in full bloom!
 Kozue:
 Right, then let’s do it. School idols are meant to perform, after all.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah! Let’s go all out and bring smiles to this school!
 
 Kozue:
 Okay, let’s decide on a date and time so we can reserve the courtyard.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Where should I ask?
 
 Kozue:
 First of all, you have to go to the staff room to handle the necessary procedures.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Alright! I’ll be heading off then!
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I’m back!
 
 Kozue:
 Oh, that was quick. So? Were you able to reserve the courtyard?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah!
 
 Kozue:
 Well done. Now then, until the day of the performance, we should practice as much as we can.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Getting the whole courtyard wasn’t possible, though, so I reserved the outer perimeter of it for a whole week!
 That way, starting tomorrow, we can perform everyday!
 
@@ -183,33 +198,39 @@ Kozue:
 Kozue:
 …You want to perform for that long?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah!
 
 Kozue:
 Why a whole week, though?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 That’s obvious! Because it would be fun!
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Thanks, everyone!
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I can see all your smiles from up here!
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I love Hasunosora!
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 School idols are the best!
 
 ***
@@ -220,7 +241,8 @@ When she said she wanted to “perform a whole bunch”, she meant it literally,
 Kozue:
 But for someone who was considering withdrawing from this school, finding something like this to be passionate about is a good thing.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Anyway, it feels really nice to sing as loud as I can~!
 
 Kozue:
