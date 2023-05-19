@@ -1,20 +1,12 @@
-# **Episode 2: I Want to Blossom!**
-
+# **Episode 2: From No Good to Number One?!**
+***
+#### _Having taken her first step as a school idol following her first live performance with Kozue, Kaho, at Sayaka’s recommendation, tries out content creation on the SIC app._
+***
+##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
-#### _Kaho dreams of a blossoming high school life._
-#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
-#### _But, when she meets Kozue from the School Idol Club…_
-##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
-
-***
-
-# <div align="center">[![E2P4](https://i.imgur.com/1N6PRfZ.png)](https://youtu.be/QIaLo_LTe2s)</div>
+# <div align="center">[![E2P4](https://i.imgur.com/VzxnxJL.png)](https://youtu.be/QIaLo_LTe2s)</div>
 
 ### <div align="center">Click the video to watch Episode 2 ~ Part 4 with English subtitles!</div>
 
 ***
-
-<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
-<br/>
-Oh?
