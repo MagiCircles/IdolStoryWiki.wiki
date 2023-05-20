@@ -26,3 +26,9 @@ Scene transition: ***
 
 **Shiina:**
 <br/>
+
+**Minori:**
+<br/>
+
+**Futaba:**
+<br/>
