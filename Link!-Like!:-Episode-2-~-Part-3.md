@@ -11,32 +11,37 @@
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 So you’ve decided to upload your practice sessions, Sayaka-chan?
 
 Sayaka:
 Yes… I am still somewhat embarrassed about it, though… I have a feeling it’ll be easier than performing in front of other people, at least…
 I’ll do my best to perform while Yugiri-senpai’s watching me.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh… Wait, why are we being taught separately? Wouldn’t it be better if Kozue-senpai and Tsuzuri-senpai taught us together?
 
 Sayaka:
 They told me it’s because of “tradition.”
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Tradition?
 
 Sayaka:
 Yes. Throughout the history of Hasunosora’s School Idol Club, members have been separated into subunits, and through friendly competition, each subunit’s members can improve together.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I had no idea! Then does that mean we can’t perform together!?
 
 Sayaka:
 I wonder. That may be the case, though.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Aw… I was really looking forward to being school idols together with you, Sayaka-chan…
 
 Sayaka:
@@ -44,47 +49,56 @@ To me… I think as long as we’re walking along the same path, we’re still t
 I wonder what kind of performance you’ll show everyone next, having improved under a different experienced club member.
 Even the thought of it is exciting.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Sayaka-chan…
 
 Sayaka:
 I had so much fun at you and Otomune-senpai’s performance.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 You’re right! Nicely put, Sayaka-chan!
 
 Sayaka:
 Oh, I’m sorry. I think… I might have said something a little embarrassing…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 No, not at all!
 All right! In that case, I’m gonna make sure you have tons of fun, Sayaka-chan!
 
 Sayaka:
 Then I, too, will work hard to ensure you’ll continue having fun, Kaho-san.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 It’s an infinite loop of happiness!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Alright, that’s it for today’s video! Sayaka-chan is so cool, right everyone?
 We hope you’ll continue supporting the Hasunosora School Idol Club!
 
 Sayaka:
 You were recording all that!?
 
-—
+***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I thought I’d be more nervous livestreaming my performances… But, being able to perform for more people is really exciting…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 And Kozue-senpai said I might even be really good at this… ehehe…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 My feelings are reaching out to everyone, little by little… I’m so glad I became a school idol…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Is Mom calling again? Yes, hello…
 
 Futaba:
@@ -99,7 +113,8 @@ Well… I just wanted to hear your voice, Sis.
 Minori:
 Minori’s here too!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Have you two been behaving while I’ve been gone? Have you been helping out around the house?
 
 Futaba:
@@ -108,17 +123,20 @@ We have! I’ve been cleaning the bathtub every day!
 Minori:
 I’ve made sure to take care of the flowers.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, very good!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 So you’ve been doing a lot, huh? I see, I see~.
 
 Futaba:
 Of course we have!
 I-I was just thinking you must really miss us, Sis! That’s why we called!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Thanks, Futaba, Minori. Your sister’s actually started something new! I’ve gotten to wear cute outfits, and sing, and dance!
 
 Futaba:
@@ -127,7 +145,8 @@ Sis, that’s just like–!
 Minori:
 That’s just like a school idol.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, you two know about them? That’s right, I became a school idol!
 
 Futaba:
@@ -136,13 +155,15 @@ You!?
 Minori:
 That’s so cool, Sis…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ehehe…
 
 Minori:
 Hey, Sis… To be honest, since you’ve been gone, I’ve missed you.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Minori…
 
 Minori:
@@ -151,7 +172,8 @@ But, it sounds like you’re having fun, so I’m happy for you. You too, right,
 Futaba:
 Y-yeah… It was really surprising to hear you became a school idol, but I think it suits you!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ahaha, you think so?
 
 Futaba:
@@ -160,15 +182,17 @@ Is there a way I can watch you perform?
 Minori:
 Me too, I wanna watch.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, right, so there’s this app called School Idol Connect...
 
-—
+***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Futaba, Minori. Sis will blossom so big that you’ll be able to see it all the way in Nagano, okay?
 
-—
+***
 
 Kozue:
 Hm…
