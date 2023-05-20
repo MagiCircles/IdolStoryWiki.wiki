@@ -5,7 +5,7 @@
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E2P2](https://i.imgur.com/VzxnxJL.png)](https://youtu.be/QIaLo_LTe2s)</div>
+# <div align="center">[![E2P2](https://i.imgur.com/gbLDGPK.png)](https://youtu.be/QIaLo_LTe2s)</div>
 
 ### <div align="center">Click the video to watch Episode 2 ~ Part 2 with English subtitles!</div>
 
@@ -300,7 +300,8 @@ I haven’t tried uploading a video of myself yet, though. It seems somewhat dif
 <br/>
 No need to worry. It actually isn’t that difficult. Right, so, Hinoshita-san, why don’t you try taking a video on the app?
 
-Kaho and Sayaka:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Kaho & Sayaka:**
+<br/>
 Huh!?
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
