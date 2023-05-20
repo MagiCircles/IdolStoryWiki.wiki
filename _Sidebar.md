@@ -35,9 +35,12 @@
 - [[About Link! Like! Love Live!]]
 - [How to install Link! Like! Love Live!?](/help/Install%20Japanese%20apps/)
     - [[Link! Like!: Homescreen]]
+    - [[Link! Like!: Story]]
     - [[Link! Like!: School Idol Stage]]
+    - [[Link! Like!: Cards]]
+    - [[Link! Like!: Scouting]]
+    - [[Link! Like!: Goals]]
     - [[Link! Like!: Fes x LIVE]]
     - [[Link! Like!: With x MEETS]]
-    - [[Link! Like!: Story]]
     - [[Link! Like!: Profile]]
     - [[Link! Like!: Settings]]
