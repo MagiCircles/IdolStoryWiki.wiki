@@ -15,7 +15,8 @@
 <br/>
 Today’s performance was super fun, too~!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Excellent work, Hinoshita-san.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -23,7 +24,8 @@ Excellent work, Hinoshita-san.
 Thanks for coming, Senpai!
 I really appreciate you coming to watch every day!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Don’t mention it. I really enjoy live shows too.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -36,7 +38,8 @@ I feel unstoppable!
 <br/>
 I only planned to go for a week, but maybe I should go for a month… No, maybe I should go for all three years…!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I-I’m not sure that’s such a good idea…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -44,7 +47,8 @@ I-I’m not sure that’s such a good idea…
 Oh, by the way, I heard from Sayaka-chan that Hasunosora’s School Idol Club is pretty unusual.
 So the club members are divided into subunits, huh?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh, right, yes.
 Because Hasunosora is a prestigious school for the arts, before school idols were a concept, the club used to operate as a performing arts club.
 It’s a traditional club with a long history.
@@ -57,7 +61,8 @@ Oh, really!? I had no idea…!
 <br/>
 Um… so if the club is divided into subunits, that means that you and I are in the same one, right?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 At the moment, yes. Unless there’s someone in particular you want to be with…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -70,14 +75,16 @@ After all, it was you who taught me how incredible school idols are!
 I-it’s true that Tsuzuri-senpai is really pretty, too…
 But if I joined her subunit, I don’t think Sayaka-chan would be very happy!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, you might be right. It seems that Murano-san’s grown attached to her.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 W-wait, do you not want to be with me, Kozue-senpai…!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 No, you’re mistaken. I was the one that invited you to become a school idol in the first place, wasn’t I?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -85,7 +92,8 @@ No, you’re mistaken. I was the one that invited you to become a school idol in
 Huh!? Wait, really!?
 Did I ever tell you I wanted to become a school idol…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Ah, that’s... R-right, as a manager! I meant that I was the one who invited you to be our manager.
 …But I really wanted to invite you to become a school idol as well…
 
@@ -93,15 +101,18 @@ Ah, that’s... R-right, as a manager! I meant that I was the one who invited yo
 <br/>
 Kozue-senpai?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Nothing, it’s nothing.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 You know, I’ve always liked school idols. When I was a little girl, every time I would watch a school idol live show, I would feel my heart flutter in my chest.
 To be able to captivate the audience with just themselves…
 Its beauty made such a strong impression on me, and I was so impressed that such a form of art existed.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 When I first invited you, It might have been because I’d seen your wish to find something fun in this school and decided to get involved with it.
 But now, seeing you reminds me of myself from back then, of my earnest desire to become a school idol, and my passion for school idols.
 
@@ -109,13 +120,16 @@ But now, seeing you reminds me of myself from back then, of my earnest desire to
 <br/>
 Um, does that mean you think differently now?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Now, I…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Deciding to become what you aspire to be… means having to think of a lot more than just the fun of it.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 B-but listen, I’m sure I enjoy the process of self-improvement.
 It may often be difficult at times, but seeing myself improve makes me feel satisfied.
 
@@ -123,7 +137,8 @@ It may often be difficult at times, but seeing myself improve makes me feel sati
 <br/>
 Self-improvement, huh…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Yes. But don’t worry. This is how I like doing things, but I’m sure you have your own way.
 Your week of performances is soon coming to an end, right? Let’s decide on what we plan to do afterwards at a later date.
 
@@ -131,23 +146,26 @@ Your week of performances is soon coming to an end, right? Let’s decide on wha
 <br/>
 Alright! Then we can secure our reservation for the courtyard after that!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Y-you aren’t actually planning on performing every day for three years, are you? …Are you?
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I feel like I’m slowly starting to understand more of what makes Hasunosora a great school…!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Huh? But I thought you hated this place, Kaho-san!?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Good thing number one! The food here is so good!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 That’s true, I agree. And you can enjoy breakfast and dinner in the dorms.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -155,7 +173,8 @@ That’s true, I agree. And you can enjoy breakfast and dinner in the dorms.
 Yeah! Whether it’s seafood, or meat and produce, it’s always really tasty.
 I was really surprised when they served eggplant sōmen as a side dish, though…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Agreed.
 I was surprised to hear that it wasn’t a popular dish in other parts of the country.
 
@@ -163,7 +182,8 @@ I was surprised to hear that it wasn’t a popular dish in other parts of the co
 <br/>
 But wait, there’s more! Because the school building is so close by, I can sleep in until the last second!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 That’s more an advantage of boarding schools in general than just Hasunosora in particular…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -175,7 +195,8 @@ No one gets mad if I use my phone all the way until lights-out… plus, there’
 <br/>
 Yeah, something like that! Hey, what have you been up to on School Idol Connect, Sayaka-chan?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Oh, I’ve started uploading to it. I’ve only uploaded practice sessions, though…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -183,14 +204,16 @@ Oh, I’ve started uploading to it. I’ve only uploaded practice sessions, thou
 Huh, really?
 Oh, it’s true! And you’ve been uploading every day! Nice!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 H-hey! Why are you watching my videos here!?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Wait, you’re saying I can’t!?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 H-hnnnngh… It’s part of practicing getting used to being watched by other people… So. I. Guess. It’s. Fine…!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -203,17 +226,20 @@ People are saying you’re one of the most promising newcomers this year!?
 <br/>
 Sayaka-chan, have you been performing live without telling me…!?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 N-no! I’ve only been practicing!
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Besides… It’s not like I’m getting all this attention because of my charm or whatever… It’s probably because I’m in a subunit with Yugiri-senpai…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Wait, Sayaka-chan… are you really... this good at dancing...?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Huh? A-are you sure?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -224,7 +250,8 @@ Yeah… Your movements are so sharp. And the way you stretch out your arms and l
 <br/>
 You’re amazing, Sayaka-chan…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 I, well, I mean… I have a lot of figure skating experience, so it’s not like I’m starting from scratch.
 But there must be so many other first-years out there that are much better than me…
 
@@ -232,28 +259,32 @@ But there must be so many other first-years out there that are much better than 
 <br/>
 …I guess I haven’t really watched other people’s channels.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 You can learn a lot from them.
 Huh, Kaho-san? Why are you getting up all of a sudden?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Oh, it’s almost time for lights-out. I have to get back to my dorm room.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …Yeah.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Um… well, good night, Kaho-san.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Yeah… good night.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …Kaho-san?
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
@@ -291,19 +322,21 @@ I had no idea… I didn’t know how terrible I was…
 <br/>
 I’m… I… Ah!
 
-—
+***
 
-Futaba:
+**Futaba:**
+<br/>
 Is there a way I can watch you perform?
 
-Minori:
+**Minori:**
+<br/>
 Me too, I wanna watch.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Oh, right, so there’s this app called School Idol Connect...
 
-—
+***
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
