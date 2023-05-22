@@ -11,7 +11,8 @@
 
 ***
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 What kind of tea should I make today?
 It’s still been cold recently, so I suppose I should make one that will help warm everyone up.
 
@@ -19,24 +20,28 @@ It’s still been cold recently, so I suppose I should make one that will help w
 <br/>
 Kozue-senpaaaaai...
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Ah! W-what’s wrong!? Why are you crying, Hinoshita-san!?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I… I…!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san…?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I’ve been no good this whole time…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 U-um…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Well, I have some tea brewing that we can drink together, so for the time being, please have a seat…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -45,30 +50,38 @@ Okay…
 
 ***
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …Keep out?
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Looks like the time has come.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Oh, Yugiri-senpai. What’s going on in there?
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 There’s nothing we can do to help, so let’s just support them from a distance.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 What’s happening, I wonder…
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 If I had to say… I guess you could call it serious business.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Hm?
 
 ***
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 So if I’m understanding this correctly, after watching Murano-san’s practice videos, you became interested in watching your own performances.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -84,21 +97,24 @@ And I even proudly recommended my sisters watch the archives of my performances�
 I got all my friends to come watch my performances almost every day… I’ve pretty much performed in front of the whole school this past week…
 This whole time, I’ve been… hnnn…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I thought your performances were wonderful. I was just, well, surprised at how many you’d planned.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 But, I’m just, completely different from you… everyone else in the club is so much better than me…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 They say the grass is greener on the other side, you know. Anyone’s harshest critic will always be themselves. To be honest, there are some things I see in you I wish I had.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san.
 Whenever me, or Tsuzuri, or even Murano-san describe your performances as “charming,” we aren’t just saying that to flatter you or to be nice.
 We sincerely mean that.
@@ -107,28 +123,32 @@ We sincerely mean that.
 <br/>
 But in our performance…!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I’m sure the people following your channel feel the same way.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …But, I just... Why am I like this…? Why am I so…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 You don’t get it?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 This whole time, you’ve genuinely conveyed your enjoyment of being a school idol to everyone.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …Enjoyment…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Exactly. Those sincere emotions aren’t something just anyone has.
 Your smile, your energy, and the sheer amount of passion within you have and will reach through to the hearts of those watching you.
 And from those same people will come fond cheers of support for you.
@@ -137,10 +157,12 @@ And from those same people will come fond cheers of support for you.
 <br/>
 I guess, but…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 So you have…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 You have your own charm, and there’s no need to worry. I would tell you that, but just by looking at you, I can tell you won’t be satisfied by that response.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -151,17 +173,20 @@ You have your own charm, and there’s no need to worry. I would tell you that, 
 <br/>
 You said this yesterday, Kozue-senpai. That things would often get difficult, but you would still enjoy it.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Yes. However, that’s the way I prefer to do things.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 And that it feels satisfying to see yourself improve.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Yes, I did say that.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I like working hard to achieve my goals. Actually, no, that’s the way I think I should do things.
 I don’t have the charm that you have. As a school idol, all I can show others is the journey I’ve taken to get here.
 
@@ -169,17 +194,20 @@ I don’t have the charm that you have. As a school idol, all I can show others 
 <br/>
 Journey…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I’m sure that someone will appreciate the hard work I’ve put in. If there’s something I can be proud to show the world, it would be that.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …In other words, your determination, right…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Right. To me, that is part of what School Idol Connect is for.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Beyond just the fun of experiencing performances and events, I think that seeing the amount of hard work and dedication that we put in could bring about something in the hearts of people who watch our content.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -190,7 +218,8 @@ By seeing how determined school idols are, they’d want to work hard too…
 <br/>
 I get it. That’s why when I saw Sayaka-chan’s rehearsal video… I thought that it was so beautiful…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Hinoshita-san?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -198,7 +227,8 @@ Kozue:
 I think I get it now!
 That’s right! That’s why when I see you perform, I feel myself getting fired up…!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I’m glad you feel that way.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -215,17 +245,20 @@ I don’t just want to have fun… I want to have really, really fun performance
 <br/>
 So I can’t keep going the way I’m going now!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I see. Very well, I understand, Hinoshita-san.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 If you yourself say so, I have no reason to refuse.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Thank you very much, Senpai!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 But as I said before, my way of doing things can be very difficult. At first, you may not even have time to consider the fun of it.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -236,7 +269,8 @@ I-I hope you’ll go a little easy on me… B-But I’ll do it!
 <br/>
 I’ll blossom into a beautiful flower that isn’t swayed by rain or storms!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Yes. …Oh, my, would you look at the time?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -247,7 +281,8 @@ It’s almost time for the final day of my week of performances!
 <br/>
 Oh… but how can I perform if I’m this bad…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, there’s no other way. No one can become skilled at something right away.
 At the very least, your smile is world-class, so you can at least show that to everyone.
 
@@ -255,14 +290,16 @@ At the very least, your smile is world-class, so you can at least show that to e
 <br/>
 My smile…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Maybe only your smile.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Hey, that’s mean, Kozue-senpai! One day, everything I do will be world-class, you’ll see!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, my apologies. Now, hold your head high, and go perform.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -292,13 +329,16 @@ In the world!?
 <br/>
 Kaho-chan!?
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Incredible, Kaho-san…!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Yeah, that’s incredible.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Maybe Kaho-san really will do that. She might even end up winning Love Live!...
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
