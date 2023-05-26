@@ -424,3 +424,8 @@ Oh, phew. I can’t handle you when you’re mad, Kozu.
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
 This isn’t about you. This is about Hinoshita-san…
+
+***
+
+## <div align="center">[Go to Episode 2 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%203)</div>
+## <div align="center">[Back to Episode 2 ~ Part 1](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%201)</div>
