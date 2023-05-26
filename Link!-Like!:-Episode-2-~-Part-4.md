@@ -341,3 +341,8 @@ Oh, right, so there’s this app called School Idol Connect...
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Ahhhhhh–!!!
+
+***
+
+## <div align="center">[Go to Episode 2 ~ Part 5](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%205)</div>
+## <div align="center">[Back to Episode 2 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%203)</div>
