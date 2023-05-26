@@ -473,4 +473,4 @@ I’ll be free! Let’s do it~!
 
 ***
 
-## <div align="center">[Go to Episode 1 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%202)</div>
+### <div align="center">[Go to Episode 1 ~ Part 2](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%202)</div>
