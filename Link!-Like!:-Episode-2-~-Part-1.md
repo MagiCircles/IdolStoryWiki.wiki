@@ -279,3 +279,8 @@ Anyway, it feels really nice to sing as loud as I can~!
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
 …It is a good thing, right…?
+
+***
+
+## <div align="center">[Go to Episode 2 ~ Part 2](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%202)</div>
+## <div align="center">[Back to Episode 1 ~ Part 5](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%205)</div>
