@@ -1,12 +1,12 @@
 # **Episode 1: I Want to Blossom!**
-
 ***
-
 #### _Kaho dreams of a blossoming high school life._
-#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
-#### _But, when she meets Kozue from the School Idol Club…_
-##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
 
+#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she imagined._
+
+#### _But, when she meets Kozue from the School Idol Club…_
+***
+##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
 # <div align="center">[![E1](https://i.imgur.com/6sj7u9I.png)](https://youtu.be/FS9o_CoKWns)</div>
