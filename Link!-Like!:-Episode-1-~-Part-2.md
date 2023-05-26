@@ -1,12 +1,12 @@
 # **Episode 1: I Want to Blossom!**
-
 ***
-
 #### _Kaho dreams of a blossoming high school life._
-#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she’d imagined._
-#### _But, when she meets Kozue from the School Idol Club…_
-##### Translation: LunasTLs | Proofreaders: Zura & Eaglezs | Site & YouTube Graphics: Epikkyu
 
+#### _She enrolls in Hasunosora Girls’ High School, though it turns out to be far from the environment she imagined._
+
+#### _But, when she meets Kozue from the School Idol Club…_
+***
+##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
 # <div align="center">[![E1P2](https://i.imgur.com/OecOh11.png)](https://youtu.be/QIaLo_LTe2s)</div>
@@ -485,3 +485,8 @@ Senpai was shining so brightly up there… Compared to her, I’m just…
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 No. I have to blossom myself here. So I have to…!
+
+***
+
+## <div align="center">[Go to Episode 1 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%203)</div>
+## <div align="center">[Back to Episode 1 ~ Part 1](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%201)</div>
