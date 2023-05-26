@@ -5,7 +5,7 @@
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E2P5](https://i.imgur.com/9HW5KJa.png)](https://youtu.be/QIaLo_LTe2s)</div>
+# <div align="center">[![E2P5](https://i.imgur.com/9HW5KJa.png)](https://youtu.be/xsE1R7xEeFg)</div>
 
 ### <div align="center">Click the video to watch Episode 2 ~ Part 5 with English subtitles!</div>
 
@@ -344,3 +344,7 @@ Maybe Kaho-san really will do that. She might even end up winning Love Live!...
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Stay tuned, everyone! I’m gonna do my best!
+
+***
+
+## <div align="center">[Back to Episode 2 ~ Part 4](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%204)</div>
