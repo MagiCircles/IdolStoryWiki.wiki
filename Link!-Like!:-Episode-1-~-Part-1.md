@@ -470,3 +470,7 @@ Run away from this school!
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I’ll be free! Let’s do it~!
+
+***
+
+## <div align="center">[Go to Episode 1 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%201%20~%20Part%202)</div>
