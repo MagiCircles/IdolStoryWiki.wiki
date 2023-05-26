@@ -462,3 +462,8 @@ Yeah.
 <br/>
 …I guess she’s right. What’s most important is that she continues having fun…
 …But what can I do…?
+
+***
+
+## <div align="center">[Go to Episode 2 ~ Part 4](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%204)</div>
+## <div align="center">[Back to Episode 2 ~ Part 2](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%202)</div>
