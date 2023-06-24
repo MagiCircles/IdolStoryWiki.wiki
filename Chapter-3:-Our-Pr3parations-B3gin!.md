@@ -146,7 +146,7 @@ Aww!
  
 <img src="https://i.imgur.com/ptaHaFl.png" width="30" height="30"> **Kotori:**
 <br/>
-Giggle* Let’s make this Party a success together!
+*Giggle* Let’s make this Party a success together!
  
 **Everyone:**
 <br/>
