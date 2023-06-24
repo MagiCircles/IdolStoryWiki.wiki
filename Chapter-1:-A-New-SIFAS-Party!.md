@@ -1,6 +1,6 @@
-# <div align="center">Pic 1</div>
+# <div align="center">![P1](https://media.discordapp.net/attachments/578916211392512008/1122086647664738335/IMG_2003.png?width=1434&height=663)</div>
 
-# <div align="center">Pic 2</div>
+# <div align="center">![P2](https://media.discordapp.net/attachments/578916211392512008/1122086648155492352/IMG_2004.png?width=1434&height=663)</div>
 
 ### <div align="center">[[CLICK FOR MUSIC] Story Mode: Morning](https://www.youtube.com/watch?v=annJjjoC4NE&list=PL0cbCaPzjLmzc76N9oxyFWAytoUBLF_1f&index=50)
 </div>
@@ -15,7 +15,11 @@ Sorry for calling you over out of nowhere.
 <br/>
 It’s no trouble at all! So, what do you need?
 
-# <div align="center">Pic 3</div>
+***
+
+# <div align="center">![P3](https://cdn.discordapp.com/attachments/578916211392512008/1120326852196708372/IMG_1873.png)</div>
+
+***
 
 <img src="https://i.imgur.com/eehTmD4.png" width="30" height="30"> **Honoka:**
 <br/>
@@ -110,7 +114,11 @@ Okay! I’ll ask if You-chan can help us out.
 <br/>
 I’ll check with Kotori, then. I’m sure we’ll come up with a good idea if there are five of us!
 
-# <div align="center">Pic 4</div>
+***
+
+# <div align="center">![P4](https://cdn.discordapp.com/attachments/578916211392512008/1120328530677469326/IMG_1875.png)</div>
+
+***
 
 <img src="https://i.imgur.com/eehTmD4.png" width="30" height="30"> **Honoka:**
 <br/>
