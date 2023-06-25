@@ -1,9 +1,9 @@
+### <div align="center">[[CLICK FOR MUSIC] Story Mode: Morning](https://www.youtube.com/watch?v=annJjjoC4NE&list=PL0cbCaPzjLmzc76N9oxyFWAytoUBLF_1f&index=50)
+</div>
+
 # <div align="center">![P1](https://media.discordapp.net/attachments/578916211392512008/1122086647664738335/IMG_2003.png?width=1434&height=663)</div>
 
 # <div align="center">![P2](https://media.discordapp.net/attachments/578916211392512008/1122086648155492352/IMG_2004.png?width=1434&height=663)</div>
-
-### <div align="center">[[CLICK FOR MUSIC] Story Mode: Morning](https://www.youtube.com/watch?v=annJjjoC4NE&list=PL0cbCaPzjLmzc76N9oxyFWAytoUBLF_1f&index=50)
-</div>
 
 ***
 
