@@ -114,7 +114,7 @@ I’m glad we got them done in time. Thanks, Honoka-chan!
 <br/>
 You too, Kotori-chan! Good job!
  
-***\*crack\****
+_**\*crack\***_
 
 ***
  
