@@ -187,7 +187,7 @@ Don’t sweat it, Chika-chan! We’ll just have to make sure that today’s part
 <br/>
 I’m sure she’ll be really happy!
  
-***\*shuffle\****
+_**\*shuffle\***_
  
 <img src="https://i.imgur.com/gMC8F38.png" width="30" height="30"> **Rina:**
 <br/>
