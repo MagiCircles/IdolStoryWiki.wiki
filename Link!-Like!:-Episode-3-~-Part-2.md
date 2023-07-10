@@ -201,7 +201,8 @@ That’s because you didn’t have a strict mentor like me around.
 <br/>
 Yeah!
 
-Kaho and Kozue:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kaho & Kozue:**
+<br/>
 Ahaha.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -226,7 +227,8 @@ Why so?
 <br/>
 Hey, Mom… Could I play outside today…?
 
-Kaho’s Mother:
+**Kaho's Mother:**
+<br/>
 No, not yet. You’re still running a fever, aren’t you?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -287,14 +289,16 @@ Yeah!
 
 ***
 
-Minori:
+**Minori:**
+<br/>
 Hey, Sis, Sis! Come walk with us!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh? Why now?
 
-Futaba:
+**Futaba:**
+<br/>
 Come on. It’ll just be a little walk.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -305,10 +309,12 @@ Not you too, Futaba…
 <br/>
 Mom and Dad will probably get mad at us for going into the mountains without permission.
 
-Futaba:
+**Futaba:**
+<br/>
 Just a little more.
 
-Minori:
+**Minori:**
+<br/>
 Hurry, hurry!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -321,20 +327,24 @@ Ugh, where are we even going…?
 <br/>
 It’s a field of flowers…
 
-Futaba:
+**Futaba:**
+<br/>
 Look at this, Sis!
 
-Minori:
+**Minori:**
+<br/>
 Here!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Is this… a buttercup? Did you two grow this?
 
-Futaba:
+**Futaba:**
+<br/>
 No.
 
-Minori:
+**Minori:**
+<br/>
 I bet this one flower grew from a seed!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
