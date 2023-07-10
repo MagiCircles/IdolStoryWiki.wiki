@@ -18,6 +18,9 @@ Scene transition: ***
 <img src="https://i.imgur.com/7e0Oo79.png" width="30" height="30"> **Megumi:**
 <br/>
 
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Kaho & Sayaka:**
+<br/>
+
 **Ena:**
 <br/>
 
@@ -27,8 +30,14 @@ Scene transition: ***
 **Shiina:**
 <br/>
 
+**Kaho's Mother:**
+<br/>
+
 **Minori:**
 <br/>
 
 **Futaba:**
+<br/>
+
+**Sachi:**
 <br/>
