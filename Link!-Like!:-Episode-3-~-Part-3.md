@@ -203,7 +203,8 @@ Wow! So that’s the stage we’ll be on!
 <br/>
 There are so many school idols here! Amazing! This is amazing, Senpai!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 You’re right. But remember, you’re one of those school idols too.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -215,7 +216,8 @@ Ah!
 W-we’ll really be performing here, huh…
 I’m sure you’ll be fine, but are you sure I can really perform here!? You know there’s gonna be lots of people watching, right!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Yes. It’s a very nice location for our first performance in a long time. Quite exciting, isn’t it?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -231,24 +233,28 @@ I’m… I’m ready…!
 <br/>
 Alright, I’m doing this! You’ve already gotten an incredible outfit ready for me, after all! I’m gonna give it my all until the very end!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hmhm, yes, let’s give it our best.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh… Hinoshita-san? Is something on your leg bothering you?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh? O-oh, well, you see! I just stubbed my pinky toe on my dresser this morning! It still feels a little sore, that’s all!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Your room has a dresser...? Are you alright? Are you still able to dance?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Yeah, I’m feeling great! This’ll be a great performance!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Yes, it will.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -265,14 +271,16 @@ My movements need to be sharper… like this…
 <br/>
 I’m sure Sayaka-chan could jump higher…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san, it’s about time for us to head back inside.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 On each move, take bigger steps…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -283,7 +291,8 @@ Then I’ve gotta turn here with lots of energy…
 <br/>
 Ah!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …! Hinoshita-san!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -314,7 +323,8 @@ Ah… Um, thank you…
 
 ***
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 They’ve put all these bandages on it, but it’s just a twisted ankle.
 They told me that it’ll feel better in no time with a little rest.
 
@@ -322,14 +332,16 @@ They told me that it’ll feel better in no time with a little rest.
 <br/>
 …
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I’m sorry.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I put all that effort you put in for the performance to waste.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -337,14 +349,16 @@ I put all that effort you put in for the performance to waste.
 Why are you apologizing to me, Kozue-senpai? We were supposed to be together on stage in those traditional outfits…
 But I caused all this trouble, didn’t I…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 If only I had been able to help you more effectively, everything would’ve been fine. But because I couldn’t, I ruined it for you.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 No, you were just looking after me! So… I’m so sorry, Senpai!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 How’s your leg doing?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -357,14 +371,16 @@ About that…
 But I thought that I still needed more practice, so I just ignored it…
 I thought that as soon as we got onstage and started performing, I wouldn’t even notice it…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …I see.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 I’m sorry! I really just…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -373,7 +389,8 @@ I just didn’t want to disappoint you, Kozue-senpai…
 I still have a long way to go, and I have to get this right, so…
 I felt I had to keep practicing, so I could keep improving… I made you and Sayaka-chan worry so much about me…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 It didn’t end badly this time, but if you’d taken one wrong step, you could have been seriously injured.
 You understand that, right?
 
@@ -382,7 +399,8 @@ You understand that, right?
 I’m really sorry! It’s all my fault… I screwed everything up!
 I’m sorry, Senpai… I’m so sorry!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Wait, Hinoshita-san–!
 
 ***
