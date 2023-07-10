@@ -237,7 +237,8 @@ Not this one… or this one… Oh, here. This is the most recent School Idol Not
 <br/>
 This is the training regimen Kozue-senpai put together for me… She put so much work into it… And yet, I went off on my own and…
 
-Kaho & Kozue:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kaho & Kozue:**
+<br/>
 “Mentoring a junior isn’t as easy as I’d expected. But, it has been satisfying and very fun. Seeing her improve little by little every day has brought me such happiness as if it were my own improvement.”
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -271,28 +272,32 @@ I have to properly apologize to Senpai… and then, I have to seriously talk to 
 <br/>
 Tsuzuri-senpai!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Oh, Kaho. I heard from Saya. It sounded really hard.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Um, have you seen Kozue-senpai!? Maybe she hasn’t come back to school yet, but!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Um, sorry. Haven’t seen her.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Oh, okay… alright, thank you!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Oh. If you don’t find Kozu in the school building, I have a hunch as to where she might be.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh? Where?
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 The warehouse.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -322,7 +327,8 @@ Wait… where’s the exit…!?
 <br/>
 H-help! Is there anyone here!?
 
-Sachi:
+**Sachi:**
+<br/>
 You called?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -333,7 +339,8 @@ Wah!
 <br/>
 A-are you… the fairy of this labyrinth…!?
 
-Sachi:
+**Sachi:**
+<br/>
 Oh, you’re that new school idol girl!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -341,14 +348,16 @@ Oh, you’re that new school idol girl!
 Huh? Um…
 Huh!? The student council president!?
 
-Sachi:
+**Sachi:**
+<br/>
 So what brings you here?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Why’s the student council president here…?
 
-Sachi:
+**Sachi:**
+<br/>
 Me? Oh, you know, making the rounds, sorting out all the packages, that kinda stuff.
 You know, they stuffed all of Hasunosora’s history in here, so it’s pretty big, yeah?
 Every year, we gotta go in and clean out the bones of the hundred or so first-years that get lost here.
@@ -361,14 +370,16 @@ So a hundred students get lost in the warehouse too!?
 <br/>
 I-I just got lost and couldn’t find the exit… Ah, but that’s not what I’m here for!
 
-Sachi:
+**Sachi:**
+<br/>
 Hm?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Um, have you seen Kozue-senpai– I mean, Otomune Kozue-san from the School Idol Club!? I heard she might be in here!
 
-Sachi:
+**Sachi:**
+<br/>
 Oh, Kozue-chan? Hm… Well, if she’s here, then she’d probably be…
 
 ***
