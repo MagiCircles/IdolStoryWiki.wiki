@@ -331,5 +331,5 @@ Having a junior can be quite a handful… but she is cute.
 
 ***
 
-## <div align="center">[Go to Episode 3 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%205)</div>
-## <div align="center">[Back to Episode 3 ~ Part 1](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%203)</div>
+## <div align="center">[Go to Episode 3 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%203%20~%20Part%203)</div>
+## <div align="center">[Back to Episode 3 ~ Part 1](https://idol.st/wiki/Link!%20Like!:%20Episode%203%20~%20Part%201)</div>
