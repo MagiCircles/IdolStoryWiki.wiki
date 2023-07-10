@@ -5,7 +5,7 @@
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [Epikkyu](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E3P1](https://i.imgur.com/20cxim7.png)](https://youtu.be/LoYheEJYO8M)</div>
+# <div align="center">[![E3P1](https://i.imgur.com/20cxim7.png)](https://youtu.be/fa5CDZOEaxY)</div>
 
 ### <div align="center">Click the video to watch Episode 3 ~ Part 1 with English subtitles!</div>
 
