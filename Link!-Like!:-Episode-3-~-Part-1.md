@@ -453,3 +453,4 @@ Oh… Anyway, I’ll do my best!!
 ***
 
 ## <div align="center">[Go to Episode 3 ~ Part 2](https://idol.st/wiki/Link!%20Like!:%20Episode%203%20~%20Part%202)</div>
+## <div align="center">[Back to Episode 2 ~ Part 5](https://idol.st/wiki/Link!%20Like!:%20Episode%202%20~%20Part%205)</div>
