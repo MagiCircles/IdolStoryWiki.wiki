@@ -197,17 +197,20 @@ I thought so…!
 <br/>
 Nice, we’re done with school for today!
 
-Ena:
+**Ena:**
+<br/>
 Are you going to the school idol club today, Kaho-chan?
 
-Biwako:
+**Biwako:**
+<br/>
 We can walk there together.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Sure! But on the way, let’s stop by the school store!
 
-Shiina:
+**Shiina:**
+<br/>
 The school store?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -235,13 +238,16 @@ No, ten! Just ten minutes, please! Ahhh!
 
 ***
 
-Ena:
+**Ena:**
+<br/>
 I thought Senpai was really pretty and nice, but…
 
-Biwako:
+**Biwako:**
+<br/>
 Could she actually be super strict?
 
-Shiina:
+**Shiina:**
+<br/>
 Will Kaho-chan be okay…?
 
 ***
