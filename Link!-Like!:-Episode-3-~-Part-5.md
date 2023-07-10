@@ -280,7 +280,8 @@ Yeah, Kozue-senpai!
 <br/>
 I can’t believe how many people there are…!
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Everyone’s been waiting for Kaho’s performance.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -297,7 +298,8 @@ Hello, everyone!
 <br/>
 We are one of Hasunosora’s traditional subunits…
 
-Kaho & Kozue:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kaho & Kozue:**
+<br/>
 Cerise Bouquet!
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
@@ -330,7 +332,8 @@ Ehehe… you’re making me blush…
 <br/>
 It’s because your performance was so incredible! Right, Yugiri-senpai!?
 
-Tsuzuri:
+<img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
+<br/>
 Oh, yeah… That’s right…
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
