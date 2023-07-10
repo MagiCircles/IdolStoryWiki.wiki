@@ -11,183 +11,237 @@
 
 ***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I… I let so many people down, all because I was so careless…  I should’ve known… there’s no way someone like me could blossom…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …I ruined everything…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Kaho-san?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Ah, S-Sayaka-chan…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 What are you doing out here? Shouldn’t you be preparing for your performance?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …Kaho-san?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Well, you see…
 
-—
+***
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 I see… That sounds rough…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah… It’s all my fault…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 You shouldn’t say things like that…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 You haven’t done rigorous exercise like this before, right? It’s not your fault for not recognizing your own limits…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Not my fault!? Don’t you understand this could have been much worse!?
 And because of me, Kozue-senpai…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …I know. But it wasn’t something big this time. Now you know to be more careful next time.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …But…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Kaho-san, why did you push through all that morning practice, even though you didn’t like doing it?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Because…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Because I think being a school idol is fun… But, that’s not all.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 When I was first starting to slowly improve, I was so happy.
 I felt that when I became a full-fledged school idol, I could bring smiles to everyone supporting me for sure…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 But Kozue-senpai would compliment me so much… and she’d say how much she wanted to wear those beautiful outfits with me.
 So I wanted to meet those serious expectations… I thought that since I was no good at all, I just had to keep working harder…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 Kaho-san…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 You’re so considerate, Kaho-san.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 No, I’m not. I’ve been so selfish and…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 You weren’t working so hard for your own enjoyment, but because you were thinking of Otomune-senpai, right?
 On top of that strict practice schedule, you decided to practice even more in your own time. Not everyone would do something like that.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …But in the end, I couldn’t get it right…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I caused so many problems… I’m sure Senpai hates me now…
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …It’s okay, Kaho-san. And Otomune-senpai wouldn’t hate you for something like this.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …When Otomune-senpai comes back, we can have that serious discussion then. Why don’t you rest for now?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Okay.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 I’ll walk you to your room.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …It’s alright, I know you have practice too. Thanks for hearing me out, Sayaka-chan.
 I think… I feel a little better now.
 
-Sayaka:
+<img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
+<br/>
 …Okay. Um, please don’t feel too discouraged, okay?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Yeah… Thanks, Sayaka-chan.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh… I think I left my bag in the club room…
 
-—
+***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 There it is.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Huh?
 Whoa! Just… don’t… fall…!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I-I thought I was about to fall flat on my face…
 What’s this… cardboard box…?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh, this is… This looks like that notebook I sometimes see Kozue-senpai reading from. Let me see… “School Idol Notebook”...?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Maybe it’s a… communication notebook? Or maybe a shared diary? It looks like people from way before we enrolled used this…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Could all of these be…?
 They’re all notebooks written by the school idols that came before us…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Is this supposed to be someone’s face…?
 Hehe, I think she’d be more angry than happy if she saw it.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 “I wanted to improve for Senpai, but I wasn’t good enough. It was getting frustrating, so I started doing a lot of extra practice on my own. I just didn’t want to disappoint her.”
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 “But she wasn’t happy about it. I’m so stupid. I was only thinking of myself, even though I really wanted to…”
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …The page is all smudged with tears.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 She’s just like me…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Wait, if there are this many notebooks…
 If these include the ones being used today, maybe the one Kozue-senpai’s been writing in is in here too…?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Not this one… or this one… Oh, here. This is the most recent School Idol Notebook.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Ah.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 This is the training regimen Kozue-senpai put together for me… She put so much work into it… And yet, I went off on my own and…
 
 Kaho & Kozue:
 “Mentoring a junior isn’t as easy as I’d expected. But, it has been satisfying and very fun. Seeing her improve little by little every day has brought me such happiness as if it were my own improvement.”
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 This is Kozue-senpai’s…
 
 Kozue:
@@ -200,79 +254,95 @@ Kozue:
 Kozue:
 “I think I would do anything for her.”
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I… If I run away now, everything will really go to waste. I can’t let that happen.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I have to properly apologize to Senpai… and then, I have to seriously talk to her!
 
-—
+***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Tsuzuri-senpai!
 
 Tsuzuri:
 Oh, Kaho. I heard from Saya. It sounded really hard.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Um, have you seen Kozue-senpai!? Maybe she hasn’t come back to school yet, but!
 
 Tsuzuri:
 Um, sorry. Haven’t seen her.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Oh, okay… alright, thank you!
 
 Tsuzuri:
 Oh. If you don’t find Kozu in the school building, I have a hunch as to where she might be.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh? Where?
 
 Tsuzuri:
 The warehouse.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 …Warehouse?
 
-—
+***
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 W-w-what is this place!?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Why is there a place like this at Hasunosora!? Is this a giant maze!? Where are you, Kozue-senpai!?
 Ah, another dead end! I’ll just go back to where I was… Wait, have I been here before!? Where am I!?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I-I guess I should go back to the entrance and see if I can’t ask someone for help…
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Wait… where’s the exit…!?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 H-help! Is there anyone here!?
 
 Sachi:
 You called?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Wah!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 A-are you… the fairy of this labyrinth…!?
 
 Sachi:
 Oh, you’re that new school idol girl!
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Huh? Um…
 Huh!? The student council president!?
 
 Sachi:
 So what brings you here?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Why’s the student council president here…?
 
 Sachi:
@@ -280,16 +350,19 @@ Me? Oh, you know, making the rounds, sorting out all the packages, that kinda st
 You know, they stuffed all of Hasunosora’s history in here, so it’s pretty big, yeah?
 Every year, we gotta go in and clean out the bones of the hundred or so first-years that get lost here.
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 So a hundred students get lost in the warehouse too!?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 I-I just got lost and couldn’t find the exit… Ah, but that’s not what I’m here for!
 
 Sachi:
 Hm?
 
-Kaho:
+<img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
+<br/>
 Um, have you seen Kozue-senpai– I mean, Otomune Kozue-san from the School Idol Club!? I heard she might be in here!
 
 Sachi:
