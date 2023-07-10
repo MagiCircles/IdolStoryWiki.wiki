@@ -31,7 +31,8 @@ There’s no way… ah.
 <br/>
 Wait, this is…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 That’s a picture from when Hasunosora won “Love Live!”.
 A reflection of the moment our predecessors stood atop the school idol world.
 
@@ -39,31 +40,36 @@ A reflection of the moment our predecessors stood atop the school idol world.
 <br/>
 Kozue-senpai…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Tsuzuri told me that you might be coming here. In any case, well done finding this place on your own.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Oh, well, I actually had someone guide me here…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 That notebook…
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh? Oh, sorry. I found it in the club room and brought it here without even noticing…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 It’s somewhat embarrassing, but… Oh, well. It is for everyone in the School Idol Club, after all.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Whenever I’m confused as to where to go, or when I can’t seem to sort out my thoughts, I look through that notebook. Just holding it feels a little reassuring, in a way.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Reassuring…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 When I’m at a loss for how to improve, for example.
 It helps me understand how the school idols that came before us, and that I aspire to be like, also had those same struggles and worked hard to overcome them.
 
@@ -71,11 +77,13 @@ It helps me understand how the school idols that came before us, and that I aspi
 <br/>
 …You worry about that too, Kozue-senpai?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 All the time!
 That’s why I hold my head high and stay positive, so I can set a good example for my juniors.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Since I’ve received so many lessons from previous school idols, I do my best to pass those lessons on to those who will come after me.
 That way, those future students might even aspire to be like me.
 
@@ -89,7 +97,8 @@ There was so much vulnerability shared, and so much mutual encouragement… It k
 I recklessly went way over what you planned for my training, Senpai.
 So please, scold me, so I won’t forget this lesson!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Hinoshita-san…?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -103,24 +112,28 @@ That’s such a terrible thing to do, isn’t it?
 So please, Senpai. I want to continue being in the same subunit with you!
 I need you to scold me!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Alright.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I understand. Hinoshita-san, what you did was very unwise. If you were to get seriously hurt, it would make me very sad. Never do that again.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 …Yeah.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Now then, I think it’s my turn. I need you to scold me as well.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Huh?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I forced this performance onto you, which is why you felt you had to be so reckless.
 I should have been more open to listening to your concerns, and we should have thoroughly discussed them.
 
@@ -128,7 +141,8 @@ I should have been more open to listening to your concerns, and we should have t
 <br/>
 But that’s not something I can get mad at you for…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 You’ve made mistakes, but I haven’t been the perfect mentor for you, either.
 Perhaps we should walk together from here on, hand in hand.
 
@@ -136,26 +150,32 @@ Perhaps we should walk together from here on, hand in hand.
 <br/>
 Ah…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 So if it’s okay with you, Hinoshita-san…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Even if I might be a clumsy, stubborn, and inflexible senior… I hope we could once again be school idols together.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I hope to wear those outfits with you.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 But I don’t deserve to…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Please, Kaho-san.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Please join my subunit once more.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I want to stand beside you and watch over your hard work.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -167,7 +187,8 @@ I should be the one asking you!
 I’ve only just started morning practice, and I have no stamina, and I’m still an inexperienced singer and dancer!
 But I want to be a school idol with you, Senpai!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Ah!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -179,17 +200,20 @@ But now that I am a school idol, I want to blossom with you, Kozue-senpai. So, p
 <br/>
 Please let us be school idols together!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Kaho-san.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Yes, of course. And… Thank you.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Senpai…!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Let’s blossom beautifully onstage.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -202,14 +226,16 @@ Yeah!
 <br/>
 Is your ankle okay, Senpai…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 I’m not putting too much pressure on it, so it should be fine.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Really…?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 The nurse told me that I need to rest for a few days, but afterwards, I should be able to return to practice.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -220,24 +246,28 @@ I’m… really glad about that.
 <br/>
 Oh, by the way, a really pretty girl called me to your room earlier! Is she a classmate of yours?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Yes, she is.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 But we’ll have to sign up for a new event and readjust our schedules. We’ve practiced so much, after all.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 There’s no need to worry about that.
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh, really?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Yeah. I just want to perform, even if it’s not at a big event. I’d be happy just performing with you, as long as our performance is good and memorable!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 …Alright. Let’s have a wonderful performance, Kaho-san.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -263,13 +293,15 @@ Because she practiced so hard every day!
 <br/>
 Hello, everyone!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 We are one of Hasunosora’s traditional subunits…
 
 Kaho & Kozue:
 Cerise Bouquet!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Thank you all for coming today, everyone. It would be our pleasure if you enjoyed our performance.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -301,17 +333,20 @@ It’s because your performance was so incredible! Right, Yugiri-senpai!?
 Tsuzuri:
 Oh, yeah… That’s right…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Really nice job, Kaho-san! I’m so happy your hard work is being recognized!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 O-oh, Kozue-senpai! Ehehe! Yeah~!
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 By the way…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Why didn’t you come to today’s morning practice?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
@@ -322,21 +357,24 @@ Huh…!?
 <br/>
 I-I mean, since we put on that amazing performance and made everyone happy, I thought I could reward myself by really sleeping in for today…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 Oh, I see.
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 Ehehe…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 But since we’ve put on such a fantastic performance, our next one will have to surpass it, right?
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
 <br/>
 W-wait! Just how high are we gonna be aiming here!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 After all, wasn’t it you that told everyone that we would continue to entertain everyone who supports us, Kaho-san?
 I’ll just have to add what I planned for this morning to our after-school training session, then.
 
@@ -345,7 +383,8 @@ I’ll just have to add what I planned for this morning to our after-school trai
 Huh!? I-isn’t that just overworking me!?
 You said that taking breaks is very important, didn’t you, Kozue-senpai!? Didn’t you!?
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 True, I would have said this was too much for you last week. However, at this point, I believe your stamina has increased enough that this amount of work should be acceptable.
 Oh, I suppose I should put more into tomorrow’s training regimen, then…
 
