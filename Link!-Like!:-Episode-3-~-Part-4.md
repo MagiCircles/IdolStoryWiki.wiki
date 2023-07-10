@@ -244,14 +244,17 @@ Kaho & Kozue:
 <br/>
 This is Kozue-senpai’s…
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 “If possible, I’d like her to continue being a school idol. There may be a lot of difficulty and pain ahead of her, though.
 But as soon as she gets through it, I’m sure that even more fun than she’s having now will be awaiting her.”
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 “Seeing her work so earnestly makes me feel motivated too. I think this is the first time I’ve felt this way. I had no idea that our juniors could be this cute, either.”
 
-Kozue:
+<img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
+<br/>
 “I think I would do anything for her.”
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> **Kaho:**
