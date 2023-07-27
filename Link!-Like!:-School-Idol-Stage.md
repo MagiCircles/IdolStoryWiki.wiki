@@ -1,20 +1,18 @@
-# School Idol Stage
-
 ## Main Menu
 ![](https://i.imgur.com/Wf4ixqX.png)
 
 | Section                                                            | Description                                                                                                             |
 |--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| **[Quest Live](llll-school-idol-stage.md#Quest Live)**             | The game's main challenge. Season-based stages of increasing difficulty. Gain materials to level up your cards' skills. |
-| **[Daily Live](llll-school-idol-stage.md#Daily Live)**             | Daily stages that grant materials to idolize and level up your cards. Not all stages are available for play at once.    |
+| **[Quest Live](#quest-live)**             | The game's main challenge. Season-based stages of increasing difficulty. Gain materials to level up your cards' skills. |
+| **[Daily Live](#daily-live)**             | Daily stages that grant materials to idolize and level up your cards. Not all stages are available for play at once.    |
 | **Grade Live**                                                     | Not implemented yet.                                                                                                    |
 | **Learning Live**                                                  | Not implemented yet.                                                                                                    |
-| **[Dream Live](llll-school-idol-stage.md#Dream Live)**             | Unlock DR rarity cards after reaching a certain threshold with each girl individually.                                  |
-| **[Live Grand Prix](llll-school-idol-stage.md#Live Grand Prix)**   | Not always available. Compete individually or as a Circle to gain various rewards.                                      |
-| **[Training](llll-school-idol-stage.md#Training)** (Orange Button) | Raise your cards' level, idolize them and Limit Break them. You can also level up your cards' skills.                   |
-| **[Formation](llll-school-idol-stage.md#Formation)** (Pink Button) | Edit your decks, and preview their stats and Special Appeal for every song available.                                   |
+| **[Dream Live](#dream-live)**             | Unlock DR rarity cards after reaching a certain threshold with each girl individually.                                  |
+| **[Live Grand Prix](#live-grand-prix)**   | Not always available. Compete individually or as a Circle to gain various rewards.                                      |
+| **[Training](#training)** (Orange Button) | Raise your cards' level, idolize them and Limit Break them. You can also level up your cards' skills.                   |
+| **[Formation](#formation)** (Pink Button) | Edit your decks, and preview their stats and Special Appeal for every song available.                                   |
 
-## Quest Live
+## <a name="quest-live"></a>Quest Live
 
 ![](https://i.imgur.com/57dy6YI.png)
 
@@ -36,7 +34,7 @@ After clearing a Live, you can receive the following rewards:
 
 
 
-## Daily Live
+## <a name="daily-live"></a>Daily Live
 
 **Daily Lives** are where you can obtain card idolization materials.
 You get 3 Daily Live plays per day (reset at 04:00 JST) but you can refill up to an extra 3 by using SIsCa (40 SIsCa for 1 refill, 120 for an extra 3 plays).
@@ -91,7 +89,7 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 ![](https://i.imgur.com/WfwnrKH.png)
 
 
-## Live Grand Prix
+## <a name="live-grand-prix"></a>Live Grand Prix
 
 **Live Grand Prix** is a competition where you participate as a Circle, or individually, in some instances. The main goal is to accumulate the highest total LOVE across 3 stages, which you can only play once a day.
 
@@ -144,8 +142,8 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 | 10001 - 15000 | - Event UR<br>- Event SR<br>- 500 SIsCa                                                 |
 | 15001+        | - Event SR<br>- 300 SIsCa                                                               |
 
-## Training
+## <a name="training"></a>Training
 _See: Training_
 
-## Formation
+## <a name="formation"></a>Formation
 _See: Formation_
