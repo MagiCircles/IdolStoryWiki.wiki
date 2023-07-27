@@ -1,4 +1,4 @@
-## Main Menu
+# Main Menu
 ![](https://i.imgur.com/Wf4ixqX.png)
 
 | Section                                                            | Description                                                                                                             |
@@ -12,18 +12,21 @@
 | **[Training](#training)** (Orange Button) | Raise your cards' level, idolize them and Limit Break them. You can also level up your cards' skills.                   |
 | **[Formation](#formation)** (Pink Button) | Edit your decks, and preview their stats and Special Appeal for every song available.                                   |
 
-## <a name="quest-live"></a>Quest Live
+<br/>
+
+## Quest Live<a name="quest-live"></a>
 
 ![](https://i.imgur.com/57dy6YI.png)
 
-In the **Quest Live** section, a series of season-themed Areas will be available for you to select, each Area has stages of increasing difficulty, and these stages are where materials to level up card skills will drop.
-To unlock an Area, you will need to clear all 15 stages in the previous Area.
+In the **Quest Live** section, a series of season-themed Areas will be available for you to select, each Area has stages of increasing difficulty, and these stages are where materials to level up card skills will drop. To unlock an Area, you will need to clear all 15 stages in the previous Area.
 
 ![](https://i.imgur.com/QA0l6gc.png)
 
 Here is where you can spend your Play Points, each stage will cost **10** Pts. to play, which you can refill using SIsCa.
-<br/>Once you enter a new Area, each stage will be unlocked by clearing the previous Live with **1★**, failing to do so will cause you to fail the Live, and you will not receive any rewards.
-<br/>Failing or quitting a Live will refund you with **9** of the **10** Play Pts. used.
+
+Once you enter a new Area, each stage will be unlocked by clearing the previous Live with **1★**, failing to do so will cause you to fail the Live, and you will not receive any rewards.
+
+Failing or quitting a Live will refund you with **9** of the **10** Play Pts. used.
 
 After clearing a Live, you can receive the following rewards:
 
@@ -31,14 +34,14 @@ After clearing a Live, you can receive the following rewards:
 |-------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | - 100 SIsCa _(first time clear)_<br/>- 100 SIcCa _(**3★** clear)_ | - Skill Books _(Basic, Medium, Advanced)_<br/>- Gem Pieces _(R1 - R4)_<br/>- Charms _(R3 - R4)_<br/>- 1000 Style Pts. _(always granted)_ |
 
+<br/>
 
-
-
-## <a name="daily-live"></a>Daily Live
+## Daily Live<a name="daily-live"></a>
 
 **Daily Lives** are where you can obtain card idolization materials.
 You get 3 Daily Live plays per day (reset at 04:00 JST) but you can refill up to an extra 3 by using SIsCa (40 SIsCa for 1 refill, 120 for an extra 3 plays).
-<br/>Daily Lives change their availability depending on the day of the week as follows:
+
+Daily Lives change their availability depending on the day of the week as follows:
 
 | Live Type          | Availability                         |
 |--------------------|--------------------------------------|
@@ -51,11 +54,13 @@ You get 3 Daily Live plays per day (reset at 04:00 JST) but you can refill up to
 ![](https://i.imgur.com/v3ciHm2.png)
 
 The first 4 Live Types will grant you medals required to **Idolize** your cards, while the fifth stage is used to gather Style Pts. (card EXP), necessary to **Level Up** your cards.
-<br/>Each type of Live has five difficulties, which you can unlock by clearing the previous level.
+
+Each type of Live has five difficulties, which you can unlock by clearing the previous level.
 
 ![](https://i.imgur.com/RRLbUKf.png)
 
 While they have the same base rewards as Quest Lives, the type of items they drop changes according to the type of Live, and the difficulty you play affects the amount and tier of the materials.
+
 The average rewards you can get from all Medal Quests are the following:
 
 | Stage Level | T1 Medals | T2 Medals | T3 Medals | Style Pts. |
@@ -80,7 +85,9 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 
 ![](https://i.imgur.com/NVF36Zq.png)
 
-## Dream Live
+<br/>
+
+## Dream Live<a name="dream-live"></a>
 **Dream Lives** are the section where you can unlock DR rarity cards for every girl after reaching a certain threshold in two categories:
 1. Gather 300 **ユメノカケラ** _(“Yume no Kakera” - lit. “Dream Fragments”, which can obtained from **Live Grand Prix** as a reward)_
 2. Reach Fan Level 100 with a specific Idol
@@ -88,8 +95,9 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 ![](https://i.imgur.com/66u5zQ2.png)
 ![](https://i.imgur.com/WfwnrKH.png)
 
+<br/>
 
-## <a name="live-grand-prix"></a>Live Grand Prix
+## Live Grand Prix<a name="live-grand-prix"></a>
 
 **Live Grand Prix** is a competition where you participate as a Circle, or individually, in some instances. The main goal is to accumulate the highest total LOVE across 3 stages, which you can only play once a day.
 
@@ -98,6 +106,7 @@ The amount of LOVE you get is affected by Season Fan Lv. and 解放 Lv. (corresp
 Circle-wide LGP are held at the end of every season, while individual LGP might happen arbitrarily in a month.
 
 You can infinitely practice a stage using the green “リハーサル (Rehearsal)” button.
+
 ![](https://i.imgur.com/wBcOkLe.png)
 
 The moment you start a Live attempt to submit a score, you can only Retry or Retire **ONCE**. If you choose to Retry, you will restart the same attempt with the same opening hand. If you Retire, you will quit the attempt and you'll be able to start another with a different opening hand.
@@ -114,6 +123,7 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 | **Circle LGP**     | 100 SIsCa        | 100 SIsCa    |
 | **Individual LGP** | 50 SIsCa         | 50 SIsCa     |
 
+
 ### Circle Live Grand Prix Rewards
 | Rank        | Rewards                                                                                                                                      |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------|
@@ -127,6 +137,7 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 | 1001 - 1500 | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 30 Dream Fragments                          |
 | 1501 - 2000 | - Fes×LIVE C Rank Ticket<br>- Event SR<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                |
 | 2001+       | - Fes×LIVE D Rank Ticket<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                              |
+
 
 ### Individual Live Grand Prix Rewards
 | Rank          | Rewards                                                                                 |
@@ -142,8 +153,12 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 | 10001 - 15000 | - Event UR<br>- Event SR<br>- 500 SIsCa                                                 |
 | 15001+        | - Event SR<br>- 300 SIsCa                                                               |
 
-## <a name="training"></a>Training
+<br/>
+
+## Training<a name="training"></a>
 _See: Training_
 
-## <a name="formation"></a>Formation
+<br/>
+
+## Formation<a name="formation"></a>
 _See: Formation_
