@@ -1,1 +1,151 @@
-Coming soon!
+# School Idol Stage
+
+## Main Menu
+![](https://i.imgur.com/Wf4ixqX.png)
+
+| Section                                                            | Description                                                                                                             |
+|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
+| **[Quest Live](llll-school-idol-stage.md#Quest Live)**             | The game's main challenge. Season-based stages of increasing difficulty. Gain materials to level up your cards' skills. |
+| **[Daily Live](llll-school-idol-stage.md#Daily Live)**             | Daily stages that grant materials to idolize and level up your cards. Not all stages are available for play at once.    |
+| **Grade Live**                                                     | Not implemented yet.                                                                                                    |
+| **Learning Live**                                                  | Not implemented yet.                                                                                                    |
+| **[Dream Live](llll-school-idol-stage.md#Dream Live)**             | Unlock DR rarity cards after reaching a certain threshold with each girl individually.                                  |
+| **[Live Grand Prix](llll-school-idol-stage.md#Live Grand Prix)**   | Not always available. Compete individually or as a Circle to gain various rewards.                                      |
+| **[Training](llll-school-idol-stage.md#Training)** (Orange Button) | Raise your cards' level, idolize them and Limit Break them. You can also level up your cards' skills.                   |
+| **[Formation](llll-school-idol-stage.md#Formation)** (Pink Button) | Edit your decks, and preview their stats and Special Appeal for every song available.                                   |
+
+## Quest Live
+
+![](https://i.imgur.com/57dy6YI.png)
+
+In the **Quest Live** section, a series of season-themed Areas will be available for you to select, each Area has stages of increasing difficulty, and these stages are where materials to level up card skills will drop.
+To unlock an Area, you will need to clear all 15 stages in the previous Area.
+
+![](https://i.imgur.com/QA0l6gc.png)
+
+Here is where you can spend your Play Points, each stage will cost **10** Pts. to play, which you can refill using SIsCa.
+<br/>Once you enter a new Area, each stage will be unlocked by clearing the previous Live with **1★**, failing to do so will cause you to fail the Live, and you will not receive any rewards.
+<br/>Failing or quitting a Live will refund you with **9** of the **10** Play Pts. used.
+
+After clearing a Live, you can receive the following rewards:
+
+| Once per stage                                                    | Materials (drop rates change for every stage)                                                                                            |
+|-------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| - 100 SIsCa _(first time clear)_<br/>- 100 SIcCa _(**3★** clear)_ | - Skill Books _(Basic, Medium, Advanced)_<br/>- Gem Pieces _(R1 - R4)_<br/>- Charms _(R3 - R4)_<br/>- 1000 Style Pts. _(always granted)_ |
+
+
+
+
+## Daily Live
+
+**Daily Lives** are where you can obtain card idolization materials.
+You get 3 Daily Live plays per day (reset at 04:00 JST) but you can refill up to an extra 3 by using SIsCa (40 SIsCa for 1 refill, 120 for an extra 3 plays).
+<br/>Daily Lives change their availability depending on the day of the week as follows:
+
+| Live Type          | Availability                         |
+|--------------------|--------------------------------------|
+| Performer Stage    | Sunday, Monday, Tuesday, Friday      |
+| Moodmaker Stage    | Sunday, Tuesday, Wednesday, Saturday |
+| Cheerleader Stage  | Sunday, Monday, Wednesday, Thursday  |
+| Trickster Stage    | Sunday, Thursday, Friday, Saturday   |
+| Style Points Stage | **Available every day**              |
+
+![](https://i.imgur.com/v3ciHm2.png)
+
+The first 4 Live Types will grant you medals required to **Idolize** your cards, while the fifth stage is used to gather Style Pts. (card EXP), necessary to **Level Up** your cards.
+<br/>Each type of Live has five difficulties, which you can unlock by clearing the previous level.
+
+![](https://i.imgur.com/RRLbUKf.png)
+
+While they have the same base rewards as Quest Lives, the type of items they drop changes according to the type of Live, and the difficulty you play affects the amount and tier of the materials.
+The average rewards you can get from all Medal Quests are the following:
+
+| Stage Level | T1 Medals | T2 Medals | T3 Medals | Style Pts. |
+|-------------|-----------|-----------|-----------|------------|
+| Rank 1      | ~4        | ~2        | 0         | 500        |
+| Rank 2      | ~7        | ~4        | ~1        | 500        |
+| Rank 3      | ~16       | ~8        | ~2        | 500        |
+| Rank 4      | ~24       | ~12       | ~4        | 500        |
+| Rank 5      | ~27       | ~15       | ~5        | 500        |
+
+While the amount of Style Pts. you can get from the corresponding Lives is the next:
+
+| Stage Level | Style Pts. |
+|-------------|------------|
+| Rank 1      | 6,000      |
+| Rank 2      | 12,500     |
+| Rank 3      | 24,000     |
+| Rank 4      | 35,000     |
+| Rank 5      | 40,000     |
+
+Lastly, when playing a Daily Live, you're free to pick any song you want (as long as you have it unlocked) for any type and difficulty, so if you want to clear the most advanced stages, we recommend you play the song you score the best at!
+
+![](https://i.imgur.com/NVF36Zq.png)
+
+## Dream Live
+**Dream Lives** are the section where you can unlock DR rarity cards for every girl after reaching a certain threshold in two categories:
+1. Gather 300 **ユメノカケラ** _(“Yume no Kakera” - lit. “Dream Fragments”, which can obtained from **Live Grand Prix** as a reward)_
+2. Reach Fan Level 100 with a specific Idol
+
+![](https://i.imgur.com/66u5zQ2.png)
+![](https://i.imgur.com/WfwnrKH.png)
+
+
+## Live Grand Prix
+
+**Live Grand Prix** is a competition where you participate as a Circle, or individually, in some instances. The main goal is to accumulate the highest total LOVE across 3 stages, which you can only play once a day.
+
+The amount of LOVE you get is affected by Season Fan Lv. and 解放 Lv. (corresponding to the amount of Limit Breaks on the cards in your deck), which both act as a multiplier to your score once you successfully finish a Live.
+
+Circle-wide LGP are held at the end of every season, while individual LGP might happen arbitrarily in a month.
+
+You can infinitely practice a stage using the green “リハーサル (Rehearsal)” button.
+![](https://i.imgur.com/wBcOkLe.png)
+
+The moment you start a Live attempt to submit a score, you can only Retry or Retire **ONCE**. If you choose to Retry, you will restart the same attempt with the same opening hand. If you Retire, you will quit the attempt and you'll be able to start another with a different opening hand.
+
+Once on your second attempt, you will NOT be able to Retry nor Retire, so you will have to take that attempt or risk getting 0 score.
+
+Should you choose to forfeit or force close the app in your last attempt, you'll automatically register with 0 score.
+
+**Live Grand Prix** offer a wide variety of rewards, which are given either after the event ends, or as part of the Fes×LIVE rewards corresponding to that season.
+
+### Live Completion Rewards
+|                    | First Time Clear | **3★** clear |
+|--------------------|------------------|--------------|
+| **Circle LGP**     | 100 SIsCa        | 100 SIsCa    |
+| **Individual LGP** | 50 SIsCa         | 50 SIsCa     |
+
+### Circle Live Grand Prix Rewards
+| Rank        | Rewards                                                                                                                                      |
+|-------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 - 10      | - Fes×LIVE S Rank Ticket<br>- Event UR + 300 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 5,000 SIsCa<br>- 100 Dream Fragments |
+| 11 - 30     | - Fes×LIVE S Rank Ticket<br>- Event UR + 200 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 3,000 SIsCa<br>- 90 Dream Fragments  |
+| 31 - 100    | - Fes×LIVE S Rank Ticket<br>- Event UR + 150 Limit Break Pts.<br>- Event SR + 150 Limit Break Pts.<br>- 2,000 SIsCa<br>- 80 Dream Fragments  |
+| 101 - 200   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 2,000 SIsCa<br>- 70 Dream Fragments  |
+| 201 - 300   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 60 Dream Fragments  |
+| 301 - 500   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 50 Dream Fragments  |
+| 501 - 1000  | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 40 Dream Fragments                          |
+| 1001 - 1500 | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 30 Dream Fragments                          |
+| 1501 - 2000 | - Fes×LIVE C Rank Ticket<br>- Event SR<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                |
+| 2001+       | - Fes×LIVE D Rank Ticket<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                              |
+
+### Individual Live Grand Prix Rewards
+| Rank          | Rewards                                                                                 |
+|---------------|-----------------------------------------------------------------------------------------|
+| 1 - 200       | - Event UR + 300 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 2,000 SIsCa |
+| 201 - 500     | - Event UR + 200 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 1,500 SIsCa |
+| 501 - 1000    | - Event UR + 200 Limit Break Pts.<br>- Event SR + 150 Limit Break Pts.<br>- 1,500 SIsCa |
+| 1001 - 2000   | - Event UR + 150 Limit Break Pts.<br>- Event SR + 150 Limit Break Pts.<br>- 1,000 SIsCa |
+| 2001 - 3000   | - Event UR + 150 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,000 SIsCa |
+| 3001 - 5000   | - Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,000 SIsCa |
+| 5001 - 7000   | - Event UR + 100 Limit Break Pts.<br>- Event SR + 50 Limit Break Pts.<br>- 500 SIsCa    |
+| 7001 - 10000  | - Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 500 SIsCa                           |
+| 10001 - 15000 | - Event UR<br>- Event SR<br>- 500 SIsCa                                                 |
+| 15001+        | - Event SR<br>- 300 SIsCa                                                               |
+
+## Training
+_See: Training_
+
+## Formation
+_See: Formation_
