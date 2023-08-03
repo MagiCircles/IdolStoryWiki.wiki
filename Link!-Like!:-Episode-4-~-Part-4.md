@@ -531,7 +531,7 @@ I'll keep trying, so… Let's be school idols.
 
 ***
 
-<div align="center"><p>🍢  **TL Note:** _Akamaki_ is a type of fish cake with red and white spiral patterns inside. Kanazawa-style wheat gluten, or _ofu_, is a large chunk of dough with a spongy and chewy texture when cooked. 🍢</p><img src="https://i.imgur.com/Sq2fQXY.jpg"></div>
+<div align="center"><p>🍢 **Translator's Note:** _Akamaki_ is a type of fish cake with red and white spiral patterns inside. Kanazawa-style wheat gluten, or _ofu_, is a large chunk of dough with a spongy and chewy texture when cooked. 🍢</p><img src="https://i.imgur.com/Sq2fQXY.jpg"></div>
 
 ***
 
