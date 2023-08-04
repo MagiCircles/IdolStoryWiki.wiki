@@ -5,3 +5,5 @@
 # <div align="center">[![E2](https://i.imgur.com/hwH47iH.png)](/wiki/Link!%20Like!:%20Episode%202/)</div>
 
 # <div align="center">[![E3](https://i.imgur.com/hxrSv0m.png)](/wiki/Link!%20Like!:%20Episode%203/)</div>
+
+# <div align="center">[![E4](https://i.imgur.com/djI7cen.png)](/wiki/Link!%20Like!:%20Episode%204/)</div>
