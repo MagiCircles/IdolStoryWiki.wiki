@@ -14,6 +14,8 @@
 
 <br/>
 
+***
+
 ## Quest Live<a name="quest-live"></a>
 
 ![](https://i.imgur.com/57dy6YI.png)
@@ -35,6 +37,8 @@ After clearing a Live, you can receive the following rewards:
 | - 100 SIsCa _(first time clear)_<br/>- 100 SIcCa _(**3★** clear)_ | - Skill Books _(Basic, Medium, Advanced)_<br/>- Gem Pieces _(R1 - R4)_<br/>- Charms _(R3 - R4)_<br/>- 1000 Style Pts. _(always granted)_ |
 
 <br/>
+
+***
 
 ## Daily Live<a name="daily-live"></a>
 
@@ -87,9 +91,11 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 
 <br/>
 
+***
+
 ## Dream Live<a name="dream-live"></a>
 **Dream Lives** are the section where you can unlock DR rarity cards for every girl after reaching a certain threshold in two categories:
-1. Gather 300 **ユメノカケラ** _(“Yume no Kakera” - lit. “Dream Fragments”, which can obtained from **Live Grand Prix** as a reward)_
+1. Gather 300 **ユメノカケラ** _(“Yume no Kakera” - lit. “Dream Shards”, which can obtained from **Live Grand Prix** as a reward)_
 2. Reach Fan Level 100 with a specific Idol
 
 ![](https://i.imgur.com/66u5zQ2.png)
@@ -97,15 +103,17 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 
 <br/>
 
+***
+
 ## Live Grand Prix<a name="live-grand-prix"></a>
 
-**Live Grand Prix** is a competition where you participate as a Circle, or individually, in some instances. The main goal is to accumulate the highest total LOVE across 3 stages, which you can only play once a day.
+**Live Grand Prix** is a competition where you participate as a Circle, or individually, in some cases. The main goal is to accumulate the highest total LOVE (live score) across 3 stages.
 
-The amount of LOVE you get is affected by Season Fan Lv. and 解放 Lv. (corresponding to the amount of Limit Breaks on the cards in your deck), which both act as a multiplier to your score once you successfully finish a Live.
+The amount of LOVE you get is affected by Season Fan Lv. and 解放 Lv. (corresponding to the amount of Limit Breaks on the cards in your deck), which both act as a multiplier to your score once you successfully finish a Live. The multiplier also changes according to the members that sing in the song you're playing *(e.g. a DOLLCHESTRA song's score will only be affected by Sayaka and Tsuzuri's multipliers)*.
 
 Circle-wide LGP are held at the end of every season, while individual LGP might happen arbitrarily in a month.
 
-You can infinitely practice a stage using the green “リハーサル (Rehearsal)” button.
+**You can only play each of these stages once a day**, but you can infinitely practice a stage using the green “リハーサル (Rehearsal)” button.
 
 ![](https://i.imgur.com/wBcOkLe.png)
 
@@ -127,16 +135,16 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 ### Circle Live Grand Prix Rewards
 | Rank        | Rewards                                                                                                                                      |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 - 10      | - Fes×LIVE S Rank Ticket<br>- Event UR + 300 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 5,000 SIsCa<br>- 100 Dream Fragments |
-| 11 - 30     | - Fes×LIVE S Rank Ticket<br>- Event UR + 200 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 3,000 SIsCa<br>- 90 Dream Fragments  |
-| 31 - 100    | - Fes×LIVE S Rank Ticket<br>- Event UR + 150 Limit Break Pts.<br>- Event SR + 150 Limit Break Pts.<br>- 2,000 SIsCa<br>- 80 Dream Fragments  |
-| 101 - 200   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 2,000 SIsCa<br>- 70 Dream Fragments  |
-| 201 - 300   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 60 Dream Fragments  |
-| 301 - 500   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 50 Dream Fragments  |
-| 501 - 1000  | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 40 Dream Fragments                          |
-| 1001 - 1500 | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 30 Dream Fragments                          |
-| 1501 - 2000 | - Fes×LIVE C Rank Ticket<br>- Event SR<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                |
-| 2001+       | - Fes×LIVE D Rank Ticket<br>- 500 SIsCa<br>- 30 Dream Fragments                                                                              |
+| 1 - 10      | - Fes×LIVE S Rank Ticket<br>- Event UR + 300 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 5,000 SIsCa<br>- 100 Dream Shards |
+| 11 - 30     | - Fes×LIVE S Rank Ticket<br>- Event UR + 200 Limit Break Pts.<br>- Event SR + 200 Limit Break Pts.<br>- 3,000 SIsCa<br>- 90 Dream Shards  |
+| 31 - 100    | - Fes×LIVE S Rank Ticket<br>- Event UR + 150 Limit Break Pts.<br>- Event SR + 150 Limit Break Pts.<br>- 2,000 SIsCa<br>- 80 Dream Shards  |
+| 101 - 200   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 2,000 SIsCa<br>- 70 Dream Shards  |
+| 201 - 300   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 60 Dream Shards  |
+| 301 - 500   | - Fes×LIVE A Rank Ticket<br>- Event UR + 100 Limit Break Pts.<br>- Event SR + 100 Limit Break Pts.<br>- 1,500 SIsCa<br>- 50 Dream Shards  |
+| 501 - 1000  | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 40 Dream Shards                          |
+| 1001 - 1500 | - Fes×LIVE B Rank Ticket<br>- Event UR<br>- Event SR + 50 Limit Break Pts.<br>- 1,000 SIsCa<br>- 30 Dream Shards                          |
+| 1501 - 2000 | - Fes×LIVE C Rank Ticket<br>- Event SR<br>- 500 SIsCa<br>- 30 Dream Shards                                                                |
+| 2001+       | - Fes×LIVE D Rank Ticket<br>- 500 SIsCa<br>- 30 Dream Shards                                                                              |
 
 
 ### Individual Live Grand Prix Rewards
@@ -155,10 +163,14 @@ Should you choose to forfeit or force close the app in your last attempt, you'll
 
 <br/>
 
+***
+
 ## Training<a name="training"></a>
 _See: Training_
 
 <br/>
+
+***
 
 ## Formation<a name="formation"></a>
 _See: Formation_
