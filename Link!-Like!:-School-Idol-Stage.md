@@ -1,12 +1,12 @@
 # Main Menu
-![](https://i.imgur.com/Wf4ixqX.png)
+![](https://i.imgur.com/BIo7ZQW.png)
 
 | Section                                                            | Description                                                                                                             |
 |--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
 | **[Quest Live](#quest-live)**             | The game's main challenge. Season-based stages of increasing difficulty. Gain materials to level up your cards' skills. |
 | **[Daily Live](#daily-live)**             | Daily stages that grant materials to idolize and level up your cards. Not all stages are available for play at once.    |
 | **Grade Live**                                                     | Not implemented yet.                                                                                                    |
-| **Learning Live**                                                  | Not implemented yet.                                                                                                    |
+| **[Learning Live](#learning-live)**                                                  | Increase you Mastery Level in an Idol's center songs to gain bonus effects when you play lives.                                                                                                   |
 | **[Dream Live](#dream-live)**             | Unlock DR rarity cards after reaching a certain threshold with each girl individually.                                  |
 | **[Live Grand Prix](#live-grand-prix)**   | Not always available. Compete individually or as a Circle to gain various rewards.                                      |
 | **[Training](#training)** (Orange Button) | Raise your cards' level, idolize them and Limit Break them. You can also level up your cards' skills.                   |
@@ -88,6 +88,51 @@ While the amount of Style Pts. you can get from the corresponding Lives is the n
 Lastly, when playing a Daily Live, you're free to pick any song you want (as long as you have it unlocked) for any type and difficulty, so if you want to clear the most advanced stages, we recommend you play the song you score the best at!
 
 ![](https://i.imgur.com/NVF36Zq.png)
+
+<br/>
+
+***
+
+## Learning Live<a name="learning-live"></a>
+
+In the **Learning Live** section, you can select songs to raise their Mastery Level. Mastery Levels are individual to each song, up to a maximum of Lv.30. When you reach the maximum level, you will also gain a Sticker for that song.
+
+After clearing a song and filling the Mastery gauge, your Mastery Lv. will increase, and as your Mastery Lv. on
+a song increases, its center Idol will gain Mastery Bonuses such as a LOVE Gain bonus based on the total Mastery
+Level of their center songs, as well as Bonus Skills when reaching Mastery Lv.10/20/30 on each song. Both types of 
+bonuses only apply per Idol when playing their center songs.
+
+_For example, if you unlock the **Voltage Gain** bonus in a song where Kaho is the center (e.g. *Preserved Roses*), 
+this buff will activate in ALL songs where Kaho is the center (e.g. *Dream Believers*, *Fortune Movie*, etc.)._
+
+Which Bonus Skill an Idol unlocks [is specific to each song](asd), and there are 4 different types:
+- **Voltage Gain** after acquiring a certain amount of Voltage
+- **Mental Recovery** after losing a certain amount of Mental
+- **Heart Generation** increased during Live Shows
+- **LOVE Gain** increased when you collect Hearts in Live Shows
+When unlocking a new Bonus Skill, if the center Idol has already learned it, its Skill Level will be increased instead. And as the Skill Level increases, the strength of the skill will increase, as well as the conditions for them to activate will be lowered.
+
+Most songs will start at Mastery Lv.1, but there are also songs which you'll have to unlock the same way you'd raise it, though at a slower rate.
+
+![](https://i.imgur.com/PmR4hOy.png)
+
+Playing Learning Lives costs **5** Play Pts. instead of the usual **10**, and there are 4 ranks for Learning 
+Lives.
+
+![](https://i.imgur.com/CixY9Hu.png)
+
+To unlock Rank 2 and onwards, you have to completely clear the previous stage's goal, as there are no **1★**, **2★** 
+and **3★** goals. As the Live Rank increases, your Mastery Gauge will fill faster, and the required LOVE to clear 
+the stage will also increase:
+
+| Live Rank | Unlocked Mastery (Lv.1 onwards) | Locked Songs  | LOVE Required to Clear |
+|-----------|---------------------------------|---------------|------------------------|
+| Rank 1    | 7%                              | 3%            | 2,500,000              |
+| Rank 2    | 15%                             | 6%            | 10,000,000             |
+| Rank 3    | 25%                             | 10%           | 20,000,000             |
+| Rank 4    | 37%                             | 15%           | 45,000,000             |
+
+_**Note:** As your Mastery Lv. for a song increases, these rewards will gradually be reduced._
 
 <br/>
 
