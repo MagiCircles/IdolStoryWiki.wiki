@@ -97,7 +97,9 @@ Lastly, when playing a Daily Live, you're free to pick any song you want (as lon
 
 In the **Learning Live** section, you can select songs to raise their Mastery Level. Mastery Levels are individual to each song, up to a maximum of Lv.30. When you reach the maximum level, you will also gain a Sticker for that song.
 
-After clearing a song and filling the Mastery gauge, your Mastery Lv. will increase. As your Mastery Lv. on a song increases, its center Idol will gain Mastery Bonuses. These include a LOVE Gain bonus based on the total Mastery Level of their center songs, as well as Bonus Skills when reaching Mastery Lv.10/20/30 on each song. Both types of bonuses only apply per Idol when playing their center songs.
+After clearing a song and filling the Mastery gauge, your Mastery Lv. will increase. As your Mastery Lv. on a song increases, its center Idol will gain Mastery Bonuses.
+
+These include a LOVE Gain bonus based on the total Mastery Level of their center songs, as well as Bonus Skills when reaching Mastery Lv.10/20/30 on each song. Both types of bonuses only apply per Idol when playing their center songs.
 
 _For example, if you unlock the **Voltage Gain** bonus in a song where Kaho is the center (e.g. *Preserved Roses*), 
 this buff will activate in ALL songs where Kaho is the center (e.g. *Dream Believers*, *Fortune Movie*, etc.)._
@@ -111,14 +113,13 @@ Which Bonus Skill an Idol unlocks [is specific to each song](https://twitter.com
 - **Heart Generation** increased during Live Shows
 - **LOVE Gain** increased when you collect Hearts in Live Shows
 
-When unlocking a new Bonus Skill, if the center Idol has already learned it, its Skill Level will be increased instead. And as the Skill Level increases, the strength of the skill will increase, as well as the conditions for them to activate will be lowered.
+When unlocking a new Bonus Skill, if the center Idol has already learned it, its Skill Level will be increased instead. As the Skill Level increases, the strength of the skill will increase, and the conditions for them to activate will be lowered as well.
 
-Most songs will be unlocked and at Mastery Lv.1 from the get-go, but some songs can only be unlocked through Learning Live (unlike song covers, which can be unlocked with Music Pts.); you can only gain Mastery Lv. on songs you've unlocked.
+Most songs will be unlocked with Mastery Lv.1 from the get-go, but some songs can only be unlocked through Learning Live _(unlike song covers, which can be unlocked with Music Pts.)_; you can only gain Mastery Lv. on songs you've unlocked.
 
 ![](https://i.imgur.com/PmR4hOy.png)
 
-Playing Learning Lives costs **5** Play Pts. instead of the usual **10**, and there are 4 ranks for Learning 
-Lives.
+Playing Learning Lives costs **5** Play Pts. instead of the usual **10**, and there are 4 ranks for Learning Lives. Failing to Clear or Retiring from a Live will refund **4** Play Pts.
 
 ![](https://i.imgur.com/CixY9Hu.png)
 
