@@ -99,7 +99,8 @@ In the **Learning Live** section, you can select songs to raise their Mastery Le
 
 After clearing a song and filling the Mastery gauge, your Mastery Lv. will increase. As your Mastery Lv. on a song increases, its center Idol will gain Mastery Bonuses. These include a LOVE Gain bonus based on the total Mastery Level of their center songs, as well as Bonus Skills when reaching Mastery Lv.10/20/30 on each song. Both types of bonuses only apply per Idol when playing their center songs.
 
-To identify a song's center Idol while on the Music List menu, look for "センター" (Center) followed by the Idol's icon highlighted in pink.
+![](https://i.imgur.com/wk1x87T.png)
+To identify a song's center Idol while on the Music List menu, look for **“センター (Center)”** followed by the Idol's icon highlighted in pink.
 
 _For example, if you unlock the **Voltage Gain** bonus in a song where Kaho is the center (e.g. *Preserved Roses*), 
 this buff will activate in ALL songs where Kaho is the center (e.g. *Dream Believers*, *Fortune Movie*, etc.)._
