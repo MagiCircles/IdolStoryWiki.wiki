@@ -99,13 +99,13 @@ In the **Learning Live** section, you can select songs to raise their Mastery Le
 
 After clearing a song and filling the Mastery gauge, your Mastery Lv. will increase. As your Mastery Lv. on a song increases, its center Idol will gain Mastery Bonuses. These include a LOVE Gain bonus based on the total Mastery Level of their center songs, as well as Bonus Skills when reaching Mastery Lv.10/20/30 on each song. Both types of bonuses only apply per Idol when playing their center songs.
 
-![](https://i.imgur.com/wk1x87T.png)
-To identify a song's center Idol while on the Music List menu, look for **“センター (Center)”** followed by the Idol's icon highlighted in pink.
-
 _For example, if you unlock the **Voltage Gain** bonus in a song where Kaho is the center (e.g. *Preserved Roses*), 
 this buff will activate in ALL songs where Kaho is the center (e.g. *Dream Believers*, *Fortune Movie*, etc.)._
 
-Which Bonus Skill an Idol unlocks [is specific to each song](asd), and there are 4 different types:
+![](https://i.imgur.com/wk1x87T.png)
+To identify a song's center Idol while on the Music List menu, look for **“センター (Center)”** followed by the Idol's icon highlighted in pink.
+
+Which Bonus Skill an Idol unlocks [is specific to each song](https://twitter.com/swsrtech/status/1691328950088441856), and there are 4 different types:
 - **Voltage Gain** after acquiring a certain amount of Voltage
 - **Mental Recovery** after losing a certain amount of Mental
 - **Heart Generation** increased during Live Shows
@@ -123,7 +123,7 @@ Lives.
 ![](https://i.imgur.com/CixY9Hu.png)
 
 To unlock Rank 2 and onwards, you have to completely clear the previous stage's goal, as there are no **1★**, **2★** 
-and **3★** goals. As the Live Rank increases, your Mastery Gauge will fill faster, and the required LOVE to clear 
+and **3★** goals. As the Live Rank increases, your Mastery gauge will fill faster, and the required LOVE to clear 
 the stage will also increase:
 
 | Live Rank | Unlocked Mastery (Lv.1 onwards) | Locked Songs  | LOVE Required to Clear |
