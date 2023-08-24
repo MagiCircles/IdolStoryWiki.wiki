@@ -20,8 +20,9 @@
 
 ***
 
-![](https://i.imgur.com/koBBsQe.png)
-###### <div align="center">Card Details Menu</div>
+###### ![](https://i.imgur.com/koBBsQe.png) <div align="center">Card Details menu.</div>
+
+***
 
 ## Top-Right Buttons
 
@@ -31,17 +32,21 @@ Unlocked once the second Idolization is completed. Repeats the voice line that p
 
 ### Level Up/Idolize
 
-This button is **Level Up** when the card's level is not at its maximum, you can use this to raise the experience using **Style Pts.** gained after Live Shows.
+![](https://i.imgur.com/EFpykQj.png)
 
-When the level is at its maximum, then this button is for **Idolization**, where you can use **Medals** gained from Daily Lives.
+This button is "強化 (Level Up)" when the card's level is not at its maximum, you can use this to raise the experience using **Style Pts.** gained after Live Shows. When the level is at its maximum, then this button is for "特訓 (Idolize)", where you can use **Medals** gained from [Daily Lives](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live).
 
-Idolizing a card can both raise the level and reduce the AP cost of the Special Skill twice, while changing the card's art once, for the first Idolization.
+Idolizing a card will both raise the level and reduce the AP cost of the Special Skill twice, while changing the card's art once, for the first Idolization.
+
+###### ![](https://i.imgur.com/AA8gDR0.png) <div align="center">To the left, the **Level Up** menu; to the right, the **Idolization** menu.</div>
 
 ### Limit Break
 
-This button allows you to Limit Break a card using X gained by scouting duplicates of this card or by buying them in the Shop using Petal Coins.
+This button allows you to Limit Break a card using "解放Pt. (Limit Break Pts.)" gained by scouting duplicates of this card or by buying them in the Shop using "ペタルコイン (Petal Coins). R cards require 25 Limit Break Pts. per Limit Break, SR cards require 50, and UR cards require 100.
 
 Limit Breaking raises the level cap for the card's Special Skill and Active Skill by 1 (up to 4 times, Lv. 14). It also increases a bonus multiplier used in Live Grand Prix when the card is present in your deck.
+
+###### ![](https://i.imgur.com/qplUmGy.png) <div align="center">**Limit Break** menu for a SR card.</div>
 
 ***
 
@@ -51,7 +56,7 @@ Limit Breaking raises the level cap for the card's Special Skill and Active Skil
 
 ##### Similar to SIF and SIF2 attributes.
 
-Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` when the Song Attribute matches _(for example, a card with 10,000 points in Smile, will have 15,000 points in a Smile song instead)_.
+Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` in songs with a matching Attribute _(for example, a card with 10,000 points in Smile, will have 15,000 points in a Smile song instead)_.
 
 These basic parameters affect the amount of base LOVE you gain when you play Live Shows, so try matching as many cards in your deck as you want.
 
@@ -72,6 +77,8 @@ BP affects the amount at which Hearts are generated in a Live Show.
 ##### Similar to SIFAS's Card Roles _(e.g. Sk, Vo, Sp and Gd)_.
 
 The Type of a card determines which materials are used for Idolization. It also gives an outline of which type of Skill a card has by looking at the Skill icon's color, as certain Types only have a certain type of Skills (although there's a few cards that don't follow this pattern).
+
+###### ![](https://i.imgur.com/0ZxEKtw.png) <div align="center">**Card Type** Icons along their name in both Japanese and English. The translated name is colored to match the [Daily Live](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live) that rewards the respective Medals to Idolize.</div>
 
 ### Preferred Mood
 
@@ -113,9 +120,9 @@ Some of these conditions are, but not limited to:
 
 ### Level Up (Skill)
 
-Here you can upgrade your card's Special and Active Skill by using materials acquired in Quest Live stages.
+Here you can upgrade your card's Special and Active Skill by using materials acquired in Quest Live stages. Both Special and Active Skills use the same type and amount of materials per card, with the cost of materials going up depending on rarity.
 
-Both Special and Active Skills use the same type and amount of materials per card, with the latter going up depending on rarity.
+###### ![](https://i.imgur.com/VqmOkxD.png) <div align="center">**Skill Level Up** menu for a R card. </div>
 
 *** 
 
