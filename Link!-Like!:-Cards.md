@@ -32,7 +32,9 @@ Unlocked once the second Idolization is completed. Repeats the voice line that p
 
 ### Level Up/Idolize
 
-![](https://i.imgur.com/EFpykQj.png)
+<p align="center">
+  <img src="https://i.imgur.com/EFpykQj.png">
+</p>
 
 This button is "強化 (Level Up)" when the card's level is not at its maximum, you can use this to raise the experience using **Style Pts.** gained after Live Shows. When the level is at its maximum, then this button is for "特訓 (Idolize)", where you can use **Medals** gained from [Daily Lives](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live).
 
