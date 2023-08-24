@@ -1,4 +1,29 @@
-## Top Buttons
+- [Top-Right Buttons](#top-right-buttons)
+    - [Message](#message)
+    - [Level Up/Idolize](#level-upidolize)
+    - [Limit Break](#limit-break)
+- [Basic Stats](#basic-stats)
+    - [Basic Parameters](#basic-parameters)
+    - [Mental](#mental)
+    - [BP](#bp)
+    - [Card Type](#card-type)
+    - [Preferred Mood](#preferred-mood)
+- [Skills](#skills)
+    - [Special Skill](#special-skill)
+    - [Active Skill](#active-skill)
+    - [Passive Skill](#passive-skill)
+    - [Level Up (Skill)](#level-up-skill)
+- [Bonuses](#bonuses)
+    - [Song Mastery Bonus](#song-mastery-bonus)
+    - [Season Fan Lv. Bonus](#season-fan-lv-bonus)
+    - [Limit Break Bonus](#limit-break-bonus)
+
+***
+
+![](https://i.imgur.com/koBBsQe.png)
+###### <div align="center">Card Details Menu</div>
+
+## Top-Right Buttons
 
 ### Message
 
@@ -24,7 +49,7 @@ Limit Breaking raises the level cap for the card's Special Skill and Active Skil
 
 ### Basic Parameters
 
-> Similar to SIF and SIF2 attributes.
+##### Similar to SIF and SIF2 attributes.
 
 Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` when the Song Attribute matches _(for example, a card with 10,000 points in Smile, will have 15,000 points in a Smile song instead)_.
 
@@ -32,7 +57,7 @@ These basic parameters affect the amount of base LOVE you gain when you play Liv
 
 ### Mental
 
-> Similar to SIFAS's Stamina.
+##### Similar to SIFAS's Stamina.
 
 The more Mental your cards have, the longer it'll take for the Mental gauge to fully deplete. When playing a Live Show, the Mental stat is calculated using only the Mental stat of the Idols that sing in the selected song _(e.g. a Miracle Park song will only use Rurino and Megumi cards' Mental stats)_.
 
@@ -44,7 +69,7 @@ BP affects the amount at which Hearts are generated in a Live Show.
 
 ### Card Type
 
-> Similar to SIFAS's Card Roles _(e.g. Sk, Vo, Sp and Gd)_.
+##### Similar to SIFAS's Card Roles _(e.g. Sk, Vo, Sp and Gd)_.
 
 The Type of a card determines which materials are used for Idolization. It also gives an outline of which type of Skill a card has by looking at the Skill icon's color, as certain Types only have a certain type of Skills (although there's a few cards that don't follow this pattern).
 
