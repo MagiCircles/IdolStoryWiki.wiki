@@ -20,7 +20,7 @@
 
 ***
 
-###### ![](https://i.imgur.com/koBBsQe.png) <div align="center">Card Details menu.</div>
+##### ![](https://i.imgur.com/koBBsQe.png) <div align="center">Card Details menu.</div>
 
 ***
 
@@ -38,7 +38,7 @@ This button is "強化 (Level Up)" when the card's level is not at its maximum, 
 
 Idolizing a card will both raise the level and reduce the AP cost of the Special Skill twice, while changing the card's art once, for the first Idolization.
 
-###### ![](https://i.imgur.com/AA8gDR0.png) <div align="center">To the left, the **Level Up** menu; to the right, the **Idolization** menu.</div>
+##### ![](https://i.imgur.com/AA8gDR0.png) <div align="center">To the left, the **Level Up** menu; to the right, the **Idolization** menu.</div>
 
 ### Limit Break
 
@@ -46,7 +46,7 @@ This button allows you to Limit Break a card using "解放Pt. (Limit Break Pts.)
 
 Limit Breaking raises the level cap for the card's Special Skill and Active Skill by 1 (up to 4 times, Lv. 14). It also increases a bonus multiplier used in Live Grand Prix when the card is present in your deck.
 
-###### ![](https://i.imgur.com/qplUmGy.png) <div align="center">**Limit Break** menu for a SR card.</div>
+##### ![](https://i.imgur.com/qplUmGy.png) <div align="center">**Limit Break** menu for a SR card.</div>
 
 ***
 
@@ -78,7 +78,7 @@ BP affects the amount at which Hearts are generated in a Live Show.
 
 The Type of a card determines which materials are used for Idolization. It also gives an outline of which type of Skill a card has by looking at the Skill icon's color, as certain Types only have a certain type of Skills (although there's a few cards that don't follow this pattern).
 
-###### ![](https://i.imgur.com/0ZxEKtw.png) <div align="center">**Card Type** Icons along their name in both Japanese and English. The translated name is colored to match the [Daily Live](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live) that rewards the respective Medals to Idolize.</div>
+##### ![](https://i.imgur.com/0ZxEKtw.png) <div align="center">**Card Type** Icons along their name in both Japanese and English. The translated name is colored to match the [Daily Live](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live) that rewards the respective Medals to Idolize.</div>
 
 ### Preferred Mood
 
@@ -94,7 +94,7 @@ Also, if the Mood of the Center Idol's MAIN Style card matches the current Mood 
 
 ## Skills
 
-###### Also see: ??? – Skill Effects
+##### Also see: ??? – Skill Effects
 
 ### Special Skill
 
@@ -122,7 +122,7 @@ Some of these conditions are, but not limited to:
 
 Here you can upgrade your card's Special and Active Skill by using materials acquired in Quest Live stages. Both Special and Active Skills use the same type and amount of materials per card, with the cost of materials going up depending on rarity.
 
-###### ![](https://i.imgur.com/VqmOkxD.png) <div align="center">**Skill Level Up** menu for a R card. </div>
+##### ![](https://i.imgur.com/VqmOkxD.png) <div align="center">**Skill Level Up** menu for a R card. </div>
 
 *** 
 
