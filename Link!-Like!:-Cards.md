@@ -1,6 +1,6 @@
 - [Top-Right Buttons](#top-right-buttons)
     - [Message](#message)
-    - [Level Up/Idolize](#level-upidolize)
+    - [Level Up and Idolize](#level-up-and-idolize)
     - [Limit Break](#limit-break)
 - [Basic Stats](#basic-stats)
     - [Basic Parameters](#basic-parameters)
@@ -12,7 +12,7 @@
     - [Special Skill](#special-skill)
     - [Active Skill](#active-skill)
     - [Passive Skill](#passive-skill)
-    - [Level Up (Skill)](#level-up-skill)
+    - [Skill Level Up](#skill-level-up)
 - [Bonuses](#bonuses)
     - [Song Mastery Bonus](#song-mastery-bonus)
     - [Season Fan Lv. Bonus](#season-fan-lv-bonus)
@@ -28,25 +28,25 @@
 
 ### Message
 
-Unlocked once the second Idolization is completed. Repeats the voice line that plays when you Idolize a second time.
+Unlocked once the second Idolization is completed. Repeats the short message that plays when you Idolize a second time.
 
-### Level Up/Idolize
+### Level Up and Idolize
 
 <p align="center">
   <img src="https://i.imgur.com/EFpykQj.png">
 </p>
 
-This button is "強化 (Level Up)" when the card's level is not at its maximum, you can use this to raise the experience using **Style Pts.** gained after Live Shows. When the level is at its maximum, then this button is for "特訓 (Idolize)", where you can use **Medals** gained from [Daily Lives](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live).
+This button will be "強化 (Level Up)" when the card's level is not at its maximum, you can use this section to raise the level of your cards using **Style Pts.** gained after completing Live Shows. Once the level reaches the maximum, then this button will become "特訓 (Idolize)," where you can use **Medals** gained from [Daily Lives](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#daily-live) to Idolize your cards.
 
-Idolizing a card will both raise the level and reduce the AP cost of the Special Skill twice, while changing the card's art once, for the first Idolization.
+Idolizing a card will raise the level cap and reduce the AP cost of the Special Skill by 1, both up to two times. The first Idolization will change the card's art to the trained version.
 
 ##### ![](https://i.imgur.com/AA8gDR0.png) <div align="center">To the left, the **Level Up** menu; to the right, the **Idolization** menu.</div>
 
 ### Limit Break
 
-This button allows you to Limit Break a card using "解放Pt. (Limit Break Pts.)" gained by scouting duplicates of this card or by buying them in the Shop using "ペタルコイン (Petal Coins). R cards require 25 Limit Break Pts. per Limit Break, SR cards require 50, and UR cards require 100.
+This button allows you to Limit Break a card using "解放Pt. (Limit Break Pts.)" gained by scouting duplicates of that card or by buying them in the Shop using "ペタルコイン (Petal Coins)." R cards require 25 Limit Break Pts. per Limit Break, SR cards require 50, and UR cards require 100.
 
-Limit Breaking raises the level cap for the card's Special Skill and Active Skill by 1 (up to 4 times, Lv. 14). It also increases a bonus multiplier used in Live Grand Prix when the card is present in your deck.
+Limit Breaking raises the level cap for the card's Special Skill and Active Skill by 1 (up to 4 times, Lv. 14). Limit Breaks also give score bonuses in Live Grand Prix when possible.
 
 ##### ![](https://i.imgur.com/qplUmGy.png) <div align="center">**Limit Break** menu for a SR card.</div>
 
@@ -54,13 +54,13 @@ Limit Breaking raises the level cap for the card's Special Skill and Active Skil
 
 ## Basic Stats
 
-### Basic Parameters
+These stats are all characteristics that directly affect your Live Show performance in their own way. While they all work differently, there _is_ one thing they share; for the following three types of stats, the MAIN Style card will contribute 100%
 
-##### Similar to SIF and SIF2 attributes.
+### Parameters
 
-Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` in songs with a matching Attribute _(for example, a card with 10,000 points in Smile, will have 15,000 points in a Smile song instead)_.
+##### Similar to SIF and SIF2 Attributes.
 
-These basic parameters affect the amount of base LOVE you gain when you play Live Shows, so try matching as many cards in your deck as you want.
+Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` in songs with a matching Attribute (for example, a card with 6,000 base points in Smile, will effectively have 9,000 points in a Smile song instead). These parameters affect the amount of base LOVE you gain when you collect Hearts in Live Shows.
 
 ### Mental
 
@@ -110,7 +110,7 @@ The Skill that activates whenever you use a card inside of a Live Show. The card
 
 ### Passive Skill
 
-> Somewhat similar to SIFAS's Live Show Abilities (a.k.a. LSA).
+##### Somewhat similar to SIFAS's Live Show Abilities (a.k.a. LSA).
 
 Passive Skills are effects that activate when the condition specified in the card's details is met. R rarity cards do not have Passive Skills.
 
@@ -120,7 +120,7 @@ Some of these conditions are, but not limited to:
 - When you are in a specific section of a song
 - When a card of a specific Idol is used
 
-### Level Up (Skill)
+### Skill Level Up
 
 Here you can upgrade your card's Special and Active Skill by using materials acquired in Quest Live stages. Both Special and Active Skills use the same type and amount of materials per card, with the cost of materials going up depending on rarity.
 
@@ -132,7 +132,7 @@ Here you can upgrade your card's Special and Active Skill by using materials acq
 
 ### Song Mastery Bonus
 
-Song Mastery Bonuses are acquired by playing in Learning Live (link). Here you can see all the Bonuses you will receive in a Live Show whenever the Idol you're viewing is the Center of a song.
+Song Mastery Bonuses are acquired by playing in [Learning Lives](https://idol.st/wiki/Link!%20Like!:%20School%20Idol%20Stage/#learning-live). Here you will be able to see the passive LOVE boost when playing Lives, and all the Bonus Skills that can activate in a Live Show when the Idol is the Center of the selected song.
 
 ### Season Fan Lv. Bonus
 
