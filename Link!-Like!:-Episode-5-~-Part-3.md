@@ -97,7 +97,8 @@ I think… I get it.
 
 ***
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Good afternoon, everyone~! Today we've got bargains for everything from Japanese sardines to deep-sea giant shrimp!
 
 And just for today, instead of a salesgirl, we've got a special sales school idol~!!
@@ -106,14 +107,16 @@ And just for today, instead of a salesgirl, we've got a special sales school ido
 <br/>
 H-Hey! Reika-san!?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Oh, shoot, sorry! There's no problem with school idols being salesgirls, is there?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 That's not the problem here! Stop making me your poster child!
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 It's fine~! It's not just you, you know! Look over there!
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
@@ -124,14 +127,16 @@ It's fine~! It's not just you, you know! Look over there!
 <br/>
 I've been wondering since yesterday, but… what is Yugiri-senpai even doing?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Standing there.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 …Huh!?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 I mean, we tried having her work at first, but…
 
 ***
@@ -140,7 +145,8 @@ I mean, we tried having her work at first, but…
 <br/>
 Where did you come from?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 That's supposed to be our product! Put it back, already!
 
 ***
@@ -151,7 +157,8 @@ We've got great deals here, great deals. Great deals, great… steals? You know,
 
 Great deals… What even is a "great deal"...?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Wait, huh!? I think I don't get it anymore, either!
 
 ***
@@ -162,33 +169,38 @@ That'll be 2145 yen in total. Yeah, I can do math. There's a lot of things I can
 
 Recently, I've been thinking about doing my best at what I can do. I might not be great at it, but I'll definitely be able to calculate your change.
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 There's a line of customers waiting! Tsuzuri-chan!
 
 ***
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 And well… you get it, right? I'm really happy that she always takes initiative and cleans up before anyone else does, but…
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Ahaha…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 That's why everyone's really looking forward to you, Sayaka-chan!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Everyone!?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Yeah! Everyone that's come here!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 …They're looking forward… to me?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Huh…? Sayaka-chan?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -203,7 +215,8 @@ For everyone, I should… alright.
 <br/>
 Hello, everyone! Thank you all so much for supporting me!!
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Yeah, just like that! Everyone, thank you for coming to our store! …Wait, did you just say supporting you?
 
 ***
