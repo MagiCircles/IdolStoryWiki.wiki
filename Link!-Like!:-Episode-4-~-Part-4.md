@@ -1,4 +1,4 @@
-# **Episode 4 - My Ideal School Idol**
+# **Episode 4: My Ideal School Idol**
 ***
 #### _Seeing Kaho and Kozue wholeheartedly perform at their event has inspired Sayaka, but Tsuzuri, who was watching alongside her, has been acting somewhat strangely…?_
 ***
