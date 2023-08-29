@@ -125,7 +125,8 @@ Sayaka-chan, why'd you come work here? If you needed money, you should've just s
 <br/>
 N-No, that's not it! I'm here because… it's just, Yugiri-senpai said–
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Sayaka-chaaan! Could you handle this transaction for me~?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -218,42 +219,48 @@ I wonder… Could I really do it…?
 <br/>
 Y-you've been having me work at different places every day, huh, Reika-san…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Hehehe, get excited! I told you, didn't I? You'll be working around this area!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 I don't think that's normally what that means, though…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 So anyway, what do you think? I didn't think you'd come back for a third consecutive day… Are you already used to it?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 I'm… not so sure… I haven't actually done something like this before…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Heh, sorry about that. Alright, let's give it our all today as well, then! I'm counting on you, Sayaka-chan!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 O-Okay.
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 I'll really be counting on you! I'll be following your lead!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Excuse me!?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Kidding, kidding. But on another note, I never would've guessed Tsuzuri-chan would be mentoring a girl like you.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 So um, how was Yugiri-senpai when you first met her?
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Oh? Are you interested?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -262,22 +269,26 @@ I, um… Yes, I am interested. It's not like I'm unhappy about helping here. I'v
 
 But, I still have no idea why she brought me here in the first place.
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Hm…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Just like you, Tsuzuri-chan was brought here by her senior.
 
 And also just like you, she was really mesmerized looking at the district. But, heh…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Unlike you, she had some difficulties. As for what those were… well, it's just like what I told you before.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
 <br/>
 Oh… ahaha… But Yugiri-senpai was brought here by her senior too, huh…
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 Personally, I don't know why Tsuzuri-chan brought you here. But what I do know is that she was adamant that she had a good reason to.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -290,7 +301,8 @@ Yo, everyone. Yeah, that's right. I'm here today too. Saya's making _oden_ today
 
 Me? I'm standing here. Heh, yeah, I can stand here really well.
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 You don't see her saying something like that?
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -299,7 +311,8 @@ No, I'm sure she did. She said that she'd do whatever she could for me.
 
 Even though I don't deserve this much help from her… That's why I really want to be able to meet her expectations.
 
-**Reika-san:** 
+**Reika-san:**
+<br/> 
 I don't really have much else to add.
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
