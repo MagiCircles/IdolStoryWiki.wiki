@@ -1,11 +1,11 @@
-# **Episode 5 - Face Forward**
+# **Episode 5: Face Forward**
 ***
 #### _Following her performance with Sayaka, Tsuzuri has begun working harder to better express her feelings. Meanwhile, Sayaka has become anxious about the difference in performing skill between her and Tsuzuri._
 ***
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E5P2](https://i.imgur.com/mvIuUn2.png)](https://youtu.be/fa5CDZOEaxY)</div>
+# <div align="center">[![E5P2](https://i.imgur.com/mvIuUn2.png)](https://youtu.be/hcuUdCZrwFE)</div>
 
 ### <div align="center">Click the video to watch Episode 5 ~ Part 2 with English subtitles!</div>
 
