@@ -162,7 +162,7 @@ The opposite…? H-Hey! Senpai!?
 We're here to help out.
 
 **Reika-san:**
- 
+<br/> 
 Oh me, oh my! Long time no see, Tsuzuri-chan!
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
@@ -174,7 +174,7 @@ Yeah. This is Saya.
 Huh? A-ah, okay! I'm Murano Sayaka… and, uh…
 
 **Reika-san:**
- 
+<br/> 
 Yeah, I know you! We've been watching your livestreams!
 
 Hey, everyone! Tsuzuri-chan brought Sayaka-chan here!
@@ -188,7 +188,7 @@ You've been watching my livestreams!?
 Um, what should I do?
 
 **Reika-san:**
- 
+<br/> 
 Hm… it has been a while for you, huh, Tsuzuri-chan… Okay then, can Sayaka-chan cook?
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
@@ -196,7 +196,7 @@ Hm… it has been a while for you, huh, Tsuzuri-chan… Okay then, can Sayaka-ch
 Yeah. Her food's really good.
 
 **Reika-san:**
- 
+<br/> 
 Oh, nice! Then she can help out inside!
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
@@ -204,7 +204,7 @@ Oh, nice! Then she can help out inside!
 Huh? What about me?
 
 **Reika-san:**
- 
+<br/> 
 Even just standing there will make everyone happy, Tsuzuri-chan.
 
 <img src="https://i.imgur.com/6ms3II4.png" width="30" height="30"> **Tsuzuri:**
@@ -216,7 +216,7 @@ Alright, I got it. Leave it to me.
 Wait, what do you mean, just– Hey, what are–!?
 
 **Reika-san:**
- 
+<br/> 
 Alright, right this way, Sayaka-chan!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -226,7 +226,7 @@ H-huh–!? Yugiri-senpai…!
 ***
 
 **Reika-san:**
- 
+<br/> 
 Alright, I'm looking forward to working with you! Feel free to call me "Reika-san"!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -234,7 +234,7 @@ Alright, I'm looking forward to working with you! Feel free to call me "Reika-sa
 O-okay… I-I'm looking forward to it. Though I still don't quite understand what 'it' is supposed to be yet…
 
 **Reika-san:**
- 
+<br/> 
 What are you saying~? Since you've come to the shopping district, of course that means you'll be helping out at the shops here! First up, let's go to the _kaisendon_ shop!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -252,7 +252,7 @@ H-how did I end up here…
 Ah, excuse me, what should I do?
 
 **Reika-san:**
- 
+<br/> 
 Oh, right! For now, just watch and learn!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -262,7 +262,7 @@ Huh!?
 ***
 
 **Reika-san:**
- 
+<br/> 
 Welcome, everyone! We recommend the Omicho_Kaisendon_ today!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -270,7 +270,7 @@ Welcome, everyone! We recommend the Omicho_Kaisendon_ today!
 U-uh… Welcome…!
 
 **Reika-san:**
- 
+<br/> 
 Psst, Sayaka-chan, your smile looks really forced!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -278,7 +278,7 @@ Psst, Sayaka-chan, your smile looks really forced!
 I-I'm sorry…
 
 **Reika-san:**
- 
+<br/> 
 Try to be more like this! Welcome!!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
@@ -290,7 +290,7 @@ W-welcome…!
 Hnnn…
 
 **Reika-san:**
- 
+<br/> 
 Hmmm, I guess you need to get more used to it. Let's do our best!
 
 <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> **Sayaka:**
