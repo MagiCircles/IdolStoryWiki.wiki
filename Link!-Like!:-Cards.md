@@ -148,4 +148,4 @@ Similar to the Season Fan Lv. Bonus, the Limit Break Bonus acts as a score multi
 
 This bonus is calculated using the total Limit Breaks of all the cards of that Idol in your deck.
 
-[test](asdasd)
+[test](#asdasd)
