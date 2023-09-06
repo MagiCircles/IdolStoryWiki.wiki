@@ -1,11 +1,3 @@
-<div class="asdasd" style="visibility:hidden">
-
-#### asdasd
-
-qweqwe
-
-</div>
-
 - [Top-Right Buttons](#top-right-buttons)
     - [Message](#message)
     - [Level Up and Idolize](#level-up-and-idolize)
@@ -153,5 +145,3 @@ Season Fan Lv. has a maximum of 10, and is reset after a Live Grand Prix season 
 Similar to the Season Fan Lv. Bonus, the Limit Break Bonus acts as a score multiplier for Live Grand Prix in songs where the Idol participates.
 
 This bonus is calculated using the total Limit Breaks of all the cards of that Idol in your deck.
-
-[test](#asdasd)
