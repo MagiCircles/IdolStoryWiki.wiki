@@ -133,7 +133,7 @@ No, mo! Autumn has to be about the oranges.
 
 <img src="https://i.imgur.com/QTI1iXi.png" width="30" height="30"> **Chika:**
 <br/>
-The miyagawa oranges<sup>[[1]](#cite)</sup> are representative of autumn delicacies at Uchiura.
+The <u>miyagawa oranges</u><sup>[[1]](#cite)</sup> are representative of autumn delicacies at Uchiura.
 
 <img src="https://i.imgur.com/QxifSMn.png" width="30" height="30"> **Dia:**
 <br/>
