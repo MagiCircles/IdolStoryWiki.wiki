@@ -28,6 +28,7 @@
     - [[SIF2: Settings]]
     - [[SIF2: Items]]
     - [[SIF2: Stories]]
+    - [[SIF2: Story]]
     - [[SIF2: Chat]]
     - [[SIF2: Data Transfer]]
 
