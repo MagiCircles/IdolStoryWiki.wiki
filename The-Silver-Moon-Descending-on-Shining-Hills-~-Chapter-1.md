@@ -1,7 +1,9 @@
-# **The Silver Moon Descending on Shining Hills**
+# <div align="center">**The Silver Moon Descending on Shining Hills**</div>
 ***
-##### Translation: Nyattie ([Idol Story](https://idol.st/user/18060/nattie/) - [Twitter](https://twitter.com/nattie_neko)) | Proofreader: [Gryphon](https://discordapp.com/users/496561580448677888) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & [Gryphon](https://discordapp.com/users/496561580448677888)
+##### <div align="center">Translation: Nyattie ([Idol Story](https://idol.st/user/18060/nattie/) - [Twitter](https://twitter.com/nattie_neko)) | Proofreader: [Gryphon](https://discordapp.com/users/496561580448677888) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & [Gryphon](https://discordapp.com/users/496561580448677888)</div>
 ***
+
+<div align="center"> ![](https://i.imgur.com/gF0q50U.png) </div>
 
 #### <div align="center">〜 _Uranohoshi Girls School: Club Room_ 〜</div>
 
