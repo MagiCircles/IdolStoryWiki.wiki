@@ -111,7 +111,7 @@ I…
 
 <img src="https://i.imgur.com/Kqjy8pl.png" width="30" height="30"> **Yoshiko:**
 <br/>
-But when I'm with everyone, I cause problems for them. I hate that too. Because, everyone's……. Everyone is my precious friend, after all.
+But when I'm with everyone, I cause problems for them. I hate that too. Because, everyone's… Everyone is my precious friend, after all.
 
 <img src="https://i.imgur.com/t7LwVbz.png" width="30" height="30"> **Mari:**
 <br/>
