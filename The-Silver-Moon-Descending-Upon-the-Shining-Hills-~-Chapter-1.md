@@ -255,4 +255,4 @@ Why!?
 
 ***
 
-## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20on%20Shining%20Hills%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20Upon%20the%20Shining%20Hills%20~%20Chapter%202)</div>
