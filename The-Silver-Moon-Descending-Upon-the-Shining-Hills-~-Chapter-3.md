@@ -223,5 +223,5 @@ This is the punishment that's been dished out to the Fallen Angel Yohane by the 
 
 ***
 
-## <div align="center">[Go to Chapter 4 ▶](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20on%20Shining%20Hills%20~%20Chapter%204)</div>
-## <div align="center">[◀ Back to Chapter 2](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20on%20Shining%20Hills%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 4 ▶](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20Upon%20the%20Shining%20Hills%20~%20Chapter%204)</div>
+## <div align="center">[◀ Back to Chapter 2](https://idol.st/wiki/The%20Silver%20Moon%20Descending%20Upon%20the%20Shining%20Hills%20~%20Chapter%202)</div>
