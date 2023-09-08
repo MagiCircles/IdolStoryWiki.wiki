@@ -1,6 +1,6 @@
-# <div align="center">**The Silver Moon Descending on Shining Hills**</div>
+# <div align="center">**The Silver Moon Descending Upon the Shining Hills**</div>
 ***
-##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: Gryphon (_@datagryphon_) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon (_@datagryphon_)</div>
+##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: Gryphon | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
 
 <div align="center"> ![](https://i.imgur.com/gF0q50U.png) </div>
