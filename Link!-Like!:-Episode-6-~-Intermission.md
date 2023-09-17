@@ -41,7 +41,7 @@ _I_…_I_… uh… _fish_!! _I fish, yeah!!_
 
 <img src="https://i.imgur.com/9PHQmVJ.png" width="30" height="30"> **Rurino:**
 <br/>
-Oh…! _Go… straight…?_That way? Over there!?
+Oh…! _Go… straight…?_ That way? Over there!?
 
 _Yeah! Thank you! Thank you! Thank you! Thank you, sister–!_
 
