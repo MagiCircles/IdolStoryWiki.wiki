@@ -6,4 +6,4 @@
 # [![P4](https://i.imgur.com/sO0ISSb.png)](/wiki/Link!%20Like!:%20Episode%206%20~%20Part%204)
 # [![P5](https://i.imgur.com/ilV1MDL.png)](/wiki/Link!%20Like!:%20Episode%206%20~%20Part%205)
 # [![P6](https://i.imgur.com/VaRCTFo.png)](/wiki/Link!%20Like!:%20Episode%206%20~%20Part%206)
-# [![P9](https://i.imgur.com/fl5DrfA.png)](/wiki/Link!%20Like!:%20Episode%206%20~%20Part%20Intermission)
+# [![P9](https://i.imgur.com/fl5DrfA.png)](/wiki/Link!%20Like!:%20Episode%206%20~%20Intermission)
