@@ -500,5 +500,5 @@ DOLLCHESTRA!
 
 ***
 
-## <div align="center">[Go to Episode 6 ~ Intermission ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%206%20~%20Part%20Intermission)</div>
+## <div align="center">[Go to Episode 6 ~ Intermission ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%206%20~%20Intermission)</div>
 ## <div align="center">[◀ Back to Episode 6 ~ Part 5](https://idol.st/wiki/Link!%20Like!:%20Episode%206%20~%20Part%205)</div>
