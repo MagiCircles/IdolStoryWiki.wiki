@@ -1,11 +1,11 @@
-# **Episode 6 - Selfish on the ICE!!**
+# **Episode 6: Selfish on the ICE!!**
 ***
 #### _While Sayaka has found satisfaction in being a school idol, she has yet to address her figure skating problems. However, with a tournament coming this weekend…_
 ***
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E6P2](https://i.imgur.com/tu4o0cz.png)]()</div>
+# <div align="center">[![E6P2](https://i.imgur.com/tu4o0cz.png)](https://youtu.be/-7ehFvBpNxM?si=u_vLkR9u3rtV9ICw)</div>
 
 ### <div align="center">Click the video to watch Episode 6 ~ Part 2 with English subtitles!</div>
 
