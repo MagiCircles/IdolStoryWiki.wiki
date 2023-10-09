@@ -105,7 +105,7 @@ Excuse me~
 
 <img src="https://i.imgur.com/bchqSqZ.png" width="30" height="30"> **Lanzhu:**
 <br/>
-Yu!?
+Yu?!
 
 <img src="https://i.imgur.com/iqWRWMY.png" width="30" height="30"> **Shizuku:**
 <br/>
@@ -165,7 +165,7 @@ You make it seem like it is troublesome for you, but you're really excited about
 
 <img src="https://i.imgur.com/RnxpixH.png" width="30" height="30"> **Mia:**
 <br/>
-Huh!? That's not really the case!
+Huh?! That's not really the case!
 
 <img src="https://i.imgur.com/SeFy0oU.png" width="30" height="30"> **Yu:**
 <br/>
@@ -209,4 +209,5 @@ Grrr…! Won't anybody listen to me!
 
 ***
 
-## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 2 ▶](https://idol
+.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%202)</div>
