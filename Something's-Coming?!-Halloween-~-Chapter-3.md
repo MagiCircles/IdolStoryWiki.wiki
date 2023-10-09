@@ -275,5 +275,5 @@ Bon appetit!
 
 ***
 
-## <div align="center">[Go to Chapter 3 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%204)</div>
-## <div align="center">[◀ Back to Chapter 1](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 4 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%204)</div>
+## <div align="center">[◀ Back to Chapter 2](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%202)</div>
