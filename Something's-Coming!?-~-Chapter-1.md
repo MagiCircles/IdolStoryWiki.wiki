@@ -1,4 +1,4 @@
-# <div align="center">**Something's coming!?**</div>
+# <div align="center">**Something's Coming!?**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
