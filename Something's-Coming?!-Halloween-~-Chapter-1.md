@@ -1,4 +1,4 @@
-# <div align="center">**Something's Coming!?**</div>
+# <div align="center">**Something's Coming?! Halloween**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
@@ -209,4 +209,4 @@ Grrr…! Won't anybody listen to me!
 
 ***
 
-## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/Something%27s%20Coming%21%3F%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20~%20Chapter%202)</div>
