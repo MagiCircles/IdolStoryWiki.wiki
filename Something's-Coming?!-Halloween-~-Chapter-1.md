@@ -209,4 +209,4 @@ Grrr…! Won't anybody listen to me!
 
 ***
 
-## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20~%20Chapter%202)</div>
+## <div align="center">[Go to Chapter 2 ▶](https://idol.st/wiki/Something%27s%20Coming%3F%21%20Halloween%20~%20Chapter%202)</div>
