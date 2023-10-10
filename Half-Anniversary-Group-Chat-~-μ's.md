@@ -1,4 +1,4 @@
-# <div align="center">**Half Anniversary Group Chat ~ μ's 11**</div>
+# <div align="center">**Half Anniversary Group Chat ~ μ's**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
