@@ -27,9 +27,9 @@ We've been waiting for you~!
 **:Player**
 <br/>
 ?Huh
-<br/>
+<br/><br/>
 ?!Waiting for me
-<br/>
+<br/><br/>
 ?Sorry, have I forgotten something
 </div>
 
@@ -69,7 +69,7 @@ It has been six months since you first met us!
 **:Player**
 <br/>
 ?!Half-anniversary
-<br/>
+<br/><br/>
 !You're right, it has been six months
 </div>
 
@@ -87,13 +87,13 @@ You're always writing about us in such high regard…
 **:Player**
 <br/>
 !That's all thanks to everyone being so amazing
-<br/>
-I'm only writing what the truth is.
-<br/>
+<br/><br/>
+.I'm only writing what the truth is
+<br/><br/>
 **:Player**
 <br/>
-I knew nothing about school idols from the start, but…
-<br/>
+…I knew nothing about school idols from the start, but…
+<br/><br/>
 **:Player**
 <br/>
 !Thanks to everyone, I now love, love, loooooove school idols
@@ -143,7 +143,7 @@ Your existence is our power-spot!
 **:Player**
 <br/>
 !Girls… Thank you
-
+<br/>
 **Player:**
 <br/>
 !I'll write more and more articles to show off how amazing everyone is
