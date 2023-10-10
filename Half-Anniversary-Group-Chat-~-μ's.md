@@ -1,4 +1,4 @@
-# <div align="center">**Half Anniversary Group Chat ~ μ's 9**</div>
+# <div align="center">**Half Anniversary Group Chat ~ μ's 10**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
@@ -12,7 +12,7 @@
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/> 
 Hey!
-<br/>
+<br/><br/>
 You're here! You're here!
 
 <img src="https://i.imgur.com/szdCV6c.png" width="30" height="30"> **Nico:**
@@ -102,7 +102,7 @@ You're always writing about us in such high regard…
 <img src="https://i.imgur.com/FrACRnV.png" width="30" height="30"> **Hanayo:**
 <br/>
 Saying that makes us really touched…!
-<br/>
+<br/><br/>
 I'm looking forward to working with you from here on, too.
 
 <img src="https://i.imgur.com/y074Kmh.png" width="30" height="30"> **Rin:**
@@ -152,7 +152,7 @@ Your existence is our power-spot!
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
 Yay!
-<br/>
+<br/><br/>
 Let's all continue to do our best!
 
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
