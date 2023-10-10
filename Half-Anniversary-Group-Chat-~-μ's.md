@@ -1,4 +1,4 @@
-# <div align="center">**Half Anniversary Group Chat ~ μ's 6**</div>
+# <div align="center">**Half Anniversary Group Chat ~ μ's**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
@@ -10,7 +10,7 @@
 </div>
 <br/>
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
-<br/>
+<br/> 
 Hey!
 
 You're here! You're here!
@@ -32,7 +32,7 @@ We've been waiting for you~!
 <br/><br/>
 ?Sorry, have I forgotten something
 </div>
-<br/>
+<br/> 
 <img src="https://i.imgur.com/UohWQaz.png" width="30" height="30"> **Nozomi:**
 <br/>
 Fufu, it seems that you haven't noticed it yet?
@@ -72,7 +72,7 @@ It has been six months since you first met us!
 <br/><br/>
 !You're right, it has been six months
 </div>
-<br/>
+<br/> 
 <img src="https://i.imgur.com/W9jhdUV.png" width="30" height="30"> **Maki:**
 <br/>
 We're really thankful for all the articles you've written about us.
@@ -98,7 +98,7 @@ You're always writing about us in such high regard…
 <br/>
 !Thanks to everyone, I now love, love, loooooove school idols
 </div>
-<br/>
+<br/> 
 <img src="https://i.imgur.com/FrACRnV.png" width="30" height="30"> **Hanayo:**
 <br/>
 Saying that makes us really touched…!
@@ -143,11 +143,11 @@ Your existence is our power-spot!
 **:Player**
 <br/>
 !Girls… Thank you
-<br/>
-**:Player**
 <br/><br/>
+**:Player**
+<br/>
 !I'll write more and more articles to show off how amazing everyone is
-</div>
+</div> 
 <br/>
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
