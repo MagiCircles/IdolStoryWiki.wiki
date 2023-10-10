@@ -1,4 +1,4 @@
-# <div align="center">**Half Anniversary Group Chat ~ μ's 5**</div>
+# <div align="center">**Half Anniversary Group Chat ~ μ's 6**</div>
 ***
 ##### <div align="center">Translation: [Nyattie](https://idol.st/user/18060/nattie/) | Proofreader: [epipyon](https://idol.st/user/15896/Epikkyu/) | Site Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/) & Gryphon</div>
 ***
@@ -7,8 +7,8 @@
 **:Player**
 <br/>
 !How has everything been? Good job, everyone
-</div><br/>
-
+</div>
+<br/>
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
 Hey!
@@ -22,8 +22,7 @@ We've been waiting for you~!
 <img src="https://i.imgur.com/EPaRzaG.png" width="30" height="30"> **Kotori:**
 <br/>
 ![](https://i.imgur.com/94azRUm.png)
-
-
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -33,8 +32,7 @@ We've been waiting for you~!
 <br/><br/>
 ?Sorry, have I forgotten something
 </div>
-
-
+<br/>
 <img src="https://i.imgur.com/UohWQaz.png" width="30" height="30"> **Nozomi:**
 <br/>
 Fufu, it seems that you haven't noticed it yet?
@@ -66,8 +64,7 @@ It has been six months since you first met us!
 <img src="https://i.imgur.com/szdCV6c.png" width="30" height="30"> **Nico:**
 <br/>
 ![](https://i.imgur.com/Dv5EBk7.png)
-
-
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -75,8 +72,7 @@ It has been six months since you first met us!
 <br/><br/>
 !You're right, it has been six months
 </div>
-
-
+<br/>
 <img src="https://i.imgur.com/W9jhdUV.png" width="30" height="30"> **Maki:**
 <br/>
 We're really thankful for all the articles you've written about us.
@@ -86,8 +82,7 @@ We're really thankful for all the articles you've written about us.
 All the new articles have been a pleasure to read!
 
 You're always writing about us in such high regard…
-
-
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -103,8 +98,7 @@ You're always writing about us in such high regard…
 <br/>
 !Thanks to everyone, I now love, love, loooooove school idols
 </div>
-
-
+<br/>
 <img src="https://i.imgur.com/FrACRnV.png" width="30" height="30"> **Hanayo:**
 <br/>
 Saying that makes us really touched…!
@@ -144,9 +138,7 @@ You've given us the courage to want to do even more.
 <img src="https://i.imgur.com/UohWQaz.png" width="30" height="30"> **Nozomi:**
 <br/>
 Your existence is our power-spot!
-
-
-
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -156,8 +148,7 @@ Your existence is our power-spot!
 <br/><br/>
 !I'll write more and more articles to show off how amazing everyone is
 </div>
-
-
+<br/>
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
 Yay!
