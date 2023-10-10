@@ -7,7 +7,7 @@
 **:Player**
 <br/>
 !How has everything been? Good job, everyone
-</div>
+</div><br/>
 
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
@@ -23,6 +23,7 @@ We've been waiting for you~!
 <br/>
 ![](https://i.imgur.com/94azRUm.png)
 
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -31,7 +32,7 @@ We've been waiting for you~!
 ?!Waiting for me
 <br/><br/>
 ?Sorry, have I forgotten something
-</div>
+</div><br/>
 
 <img src="https://i.imgur.com/UohWQaz.png" width="30" height="30"> **Nozomi:**
 <br/>
@@ -65,13 +66,14 @@ It has been six months since you first met us!
 <br/>
 ![](https://i.imgur.com/Dv5EBk7.png)
 
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
 ?!Half-anniversary
 <br/><br/>
 !You're right, it has been six months
-</div>
+</div><br/>
 
 <img src="https://i.imgur.com/W9jhdUV.png" width="30" height="30"> **Maki:**
 <br/>
@@ -83,6 +85,7 @@ All the new articles have been a pleasure to read!
 
 You're always writing about us in such high regard…
 
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
@@ -92,12 +95,12 @@ You're always writing about us in such high regard…
 <br/><br/>
 **:Player**
 <br/>
-…I knew nothing about school idols from the start, but…
+…I knew nothing about school idols from the start, but
 <br/><br/>
 **:Player**
 <br/>
 !Thanks to everyone, I now love, love, loooooove school idols
-</div>
+</div><br/>
 
 <img src="https://i.imgur.com/FrACRnV.png" width="30" height="30"> **Hanayo:**
 <br/>
@@ -139,15 +142,16 @@ You've given us the courage to want to do even more.
 <br/>
 Your existence is our power-spot!
 
+<br/>
 <div dir='rtl'>
 **:Player**
 <br/>
 !Girls… Thank you
 <br/>
-**Player:**
-<br/>
+**:Player**
+<br/><br/>
 !I'll write more and more articles to show off how amazing everyone is
-</div>
+</div><br/>
 
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
