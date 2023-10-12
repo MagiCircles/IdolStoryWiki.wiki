@@ -123,7 +123,7 @@ I'd like to read more of your articles.
 **Player:**
 <br/>
 Thank you.
-
+<br/><br/>
 **Player:**
 <br/>
 I'd love to know more about everyone, as well as about school idols!
