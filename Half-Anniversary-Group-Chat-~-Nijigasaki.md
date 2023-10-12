@@ -45,7 +45,7 @@ You've become really close with all of us, haven't you~
 
 <img src="https://i.imgur.com/SIbJoQM.png" width="30" height="30"> **Setsuna:**
 <br/>
-You've done such a great job spreading the awesomeness of school idols!You have really unique ways of spreading the awesomeness of school idols!
+You've done such a great job spreading the awesomeness of school idols! You have really unique ways of spreading the awesomeness of school idols!
 
 <img src="https://i.imgur.com/SIbJoQM.png" width="30" height="30"> **Setsuna:**
 <br/>
@@ -53,7 +53,7 @@ It's like you've become part of the group! That means you're a dear friend of us
 
 <img src="https://i.imgur.com/8j3XlK7.png" width="30" height="30"> **Shioriko:**
 <br/>
-Your articles have definitely been driving more traffic to our live shows.Everyone who has read your articles has started coming more often to our live shows.
+Your articles have definitely been driving more traffic to our live shows. Everyone who has read your articles has started coming more often to our live shows.
 
 <img src="https://i.imgur.com/0VTmulL.png" width="30" height="30"> **Rina:**
 <br/>
@@ -81,7 +81,7 @@ We've been chatting so much with each other!
 
 <img src="https://i.imgur.com/bchqSqZ.png" width="30" height="30"> **Lanzhu:**
 <br/>
-It's always a pleasure chatting with you!Chatting with you has been a pleasure too!
+It's always a pleasure chatting with you! Chatting with you has been a pleasure too!
 
 <img src="https://i.imgur.com/bchqSqZ.png" width="30" height="30"> **Lanzhu:**
 <br/>
