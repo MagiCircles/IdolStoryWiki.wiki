@@ -21,7 +21,7 @@ We've been waiting for you~!
 
 <img src="https://i.imgur.com/EPaRzaG.png" width="30" height="30"> **Kotori:**
 <br/>
-![](https://i.imgur.com/94azRUm.png)
+![](https://i.imgur.com/OR104DV.png)
 
 <p align="right">
 **Player:**
@@ -63,7 +63,7 @@ It has been six months since you first met us!
 
 <img src="https://i.imgur.com/szdCV6c.png" width="30" height="30"> **Nico:**
 <br/>
-![](https://i.imgur.com/Dv5EBk7.png)
+![](https://i.imgur.com/QPn88cm.png)
 
 <p align="right">
 **Player:**
@@ -107,11 +107,11 @@ I'm looking forward to working with you from here on, too.
 
 <img src="https://i.imgur.com/y074Kmh.png" width="30" height="30"> **Rin:**
 <br/>
-![](https://i.imgur.com/khoRzge.png)
+![](https://i.imgur.com/rqqFPTY.png)
 
 <img src="https://i.imgur.com/szdCV6c.png" width="30" height="30"> **Nico:**
 <br/>
-In order to show you even more of Niconi's charm, I'll be doing my best!
+In order to show you even more of Nico-nii's charm, I'll be doing my best!
 
 <img src="https://i.imgur.com/y074Kmh.png" width="30" height="30"> **Rin:**
 <br/>
@@ -121,7 +121,7 @@ You're getting ahead of all of us, nya!
 
 <img src="https://i.imgur.com/szdCV6c.png" width="30" height="30"> **Nico:**
 <br/>
-![](https://i.imgur.com/M9QKnCm.png)
+![](https://i.imgur.com/w9Yn4vY.png)
 
 <img src="https://i.imgur.com/dJunYxf.png" width="30" height="30"> **Eli:**
 <br/>
@@ -129,7 +129,7 @@ Never change, Nico…
 
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
-![](https://i.imgur.com/R4RmeaA.png)
+![](https://i.imgur.com/32OzWtx.png)
 
 <img src="https://i.imgur.com/EPaRzaG.png" width="30" height="30"> **Kotori:**
 <br/>
@@ -157,4 +157,4 @@ Let's all continue to do our best!
 
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
-![](https://i.imgur.com/7nj3b8R.png)
+![](https://i.imgur.com/I17WJUF.png)
