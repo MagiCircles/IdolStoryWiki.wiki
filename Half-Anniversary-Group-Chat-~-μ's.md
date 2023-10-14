@@ -158,3 +158,9 @@ Let's all continue to do our best!
 <img src="https://i.imgur.com/wRM9SLV.png" width="30" height="30"> **Honoka:**
 <br/>
 ![](https://i.imgur.com/I17WJUF.png)
+
+***
+
+## <div align="center">[💙 Read Aqours's Half Anniversary Chat! 💙](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Aqours)</div>
+## <div align="center">[💛 Read Nijigasaki's Half Anniversary Chat! 💛](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Nijigasaki)</div>
+## <div align="center">[💜 Read Liella's Half Anniversary Chat! 💜](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Liella!)</div>
