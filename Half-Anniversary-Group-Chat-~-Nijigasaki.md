@@ -128,3 +128,9 @@ So her closest friend should be Yu-chan…?
 <img src="https://i.imgur.com/SeFy0oU.png" width="30" height="30"> **Yu:**
 <br/>
 ![](https://i.imgur.com/omjJISw.png)
+
+***
+
+## <div align="center">[❤️ Read μ's's Half Anniversary Chat! ❤️](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20μ's)</div>
+## <div align="center">[💙 Read Aqours's Half Anniversary Chat! 💙](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Aqours)</div>
+## <div align="center">[💜 Read Liella's Half Anniversary Chat! 💜](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Liella!)</div>
