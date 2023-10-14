@@ -135,6 +135,6 @@ Let's continue to be together from here on~!
 
 ***
 
-## <div align="center">[Read μ's's Half Anniversary Chat](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20μ's)</div>
-## <div align="center">[Read Nijigasaki's Half Anniversary Chat](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Nijigasaki)</div>
-## <div align="center">[Read Liella's Half Anniversary Chat](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Liella!)</div>
+## <div align="center">[❤️ Read μ's's Half Anniversary Chat! ❤️](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20μ's)</div>
+## <div align="center">[💛 Read Nijigasaki's Half Anniversary Chat! 💛](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Nijigasaki)</div>
+## <div align="center">[💜 Read Liella's Half Anniversary Chat! 💜](https://idol.st/wiki/Half%20Anniversary%20Group%20Chat%20~%20Liella!)</div>
