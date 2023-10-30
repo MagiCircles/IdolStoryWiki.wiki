@@ -12,4 +12,4 @@
 
 ***
 
-# <div align="center">[![E7](https://i.imgur.com/eAW2cda.png)](/wiki/Link!%20Like!:%20Episode%207/) ![](https://i.imgur.com/PCIjLqm.png)</div>
+# <div align="center">[![E7](https://i.imgur.com/eAW2cda.png)](/wiki/Link!%20Like!:%20Episode%207/) [![E8](https://i.imgur.com/PCIjLqm.png)](#)</div>
