@@ -5,7 +5,7 @@
 ##### Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)
 ***
 
-# <div align="center">[![E7P2](https://i.imgur.com/1Rr6tW8.png)]()</div>
+# <div align="center">[![E7P2](https://i.imgur.com/1Rr6tW8.png)](https://www.youtube.com/watch?v=fQa7hqUE3LY)</div>
 
 ### <div align="center">Click the video to watch Episode 7 ~ Part 2 with English subtitles!</div>
 
