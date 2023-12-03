@@ -272,5 +272,5 @@ Because I want to have the best performance, together with all of you!
 
 ***
 
-## <div align="center">[Go to Episode 8 ~ Epilogue ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Part%20Epilogue)</div>
+## <div align="center">[Go to Episode 8 ~ Epilogue ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Epilogue)</div>
 ## <div align="center">[◀ Back to Episode 8 ~ Part 5](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Part%205)</div>
