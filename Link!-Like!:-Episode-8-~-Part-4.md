@@ -163,8 +163,7 @@ That way, we can show everyone watching the festival a performance worthy of the
 Let's go!
 
 <img src="https://i.imgur.com/RAmDkxi.png" width="30" height="30"> <img src="https://i.imgur.com/0FhcYRe.png" width="30"
- height="30"> <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> <img src="https://i.imgur.com/6ms3II4
- .png" height="30"> **Kaho, Kozue, Sayaka & Tsuzuri:**
+ height="30"> <img src="https://i.imgur.com/oVqBx9F.png" width="30" height="30"> <img src="https://i.imgur.com/6ms3II4.png" height="30"> **Kaho, Kozue, Sayaka & Tsuzuri:**
 <br/>
 …Oh?
 
