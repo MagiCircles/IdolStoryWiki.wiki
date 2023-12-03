@@ -521,5 +521,5 @@ Alright.
 
 ***
 
-## <div align="center">[Go to Episode 8 ~ Part 5 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Part%203)</div>
+## <div align="center">[Go to Episode 8 ~ Part 5 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Part%205)</div>
 ## <div align="center">[◀ Back to Episode 8 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%208%20~%20Part%203)</div>
