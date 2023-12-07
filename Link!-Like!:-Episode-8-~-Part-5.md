@@ -418,7 +418,7 @@ But you know, Kaho-san? Even having said all that, I still couldn't do well.
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
-Sachi-senpai retired, and Megumi… the other member in the club, got injured and quit as a result. That left just the two of us…
+Sachi-senpai retired, and Megumi… the other member in the club, got injured and stopped performing as a result. That left just the two of us…
 
 <img src="https://i.imgur.com/0FhcYRe.png" width="30" height="30"> **Kozue:**
 <br/>
