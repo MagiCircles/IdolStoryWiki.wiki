@@ -4,7 +4,7 @@
 ***
 ##### <div align="center">Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)</div>
 ***
-# <div align="center">[![E8P2](https://i.imgur.com/pDbEKWK.png)]()</div>
+# <div align="center">[![E8P2](https://i.imgur.com/pDbEKWK.png)](https://youtu.be/zv0BtiCp2u0)</div>
 
 ### <div align="center">Click the video to watch Episode 8 ~ Part 2 with English subtitles!</div>
 
