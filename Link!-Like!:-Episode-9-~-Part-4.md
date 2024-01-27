@@ -346,5 +346,5 @@ Huuuuh!?
 
 ***
 
-## <div align="center">[Go to Episode 9 ~ Part 5 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%209%20~%20Part%203)</div>
+## <div align="center">[Go to Episode 9 ~ Part 5 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%209%20~%20Part%205)</div>
 ## <div align="center">[◀ Back to Episode 9 ~ Part 3](https://idol.st/wiki/Link!%20Like!:%20Episode%209%20~%20Part%203)</div>
