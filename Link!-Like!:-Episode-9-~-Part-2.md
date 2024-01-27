@@ -86,7 +86,8 @@ Oh, no… what should we do…?
 Desperate times call for desperate measures…!
 
 
-Ena:
+**Ena:**
+<br/>
 Hey, hey, Osawa-san! Wanna try out for the school choir~?
 
 <img src="https://i.imgur.com/9PHQmVJ.png" width="30" height="30"> **Rurino:**
@@ -99,7 +100,8 @@ Choir? It’d feel good to sing really loudly, huh~!
 Hold it!
 
 
-Ena:
+**Ena:**
+<br/>
 Ah–! W-where’d you come from!? Why are you butting in, Kaho-chan!?
 
 
@@ -117,7 +119,8 @@ Oh, that’d be really nice!
 Let’s go, Rurino-chan! C’mon, hurry!
 
 
-Ena:
+**Ena:**
+<br/>
 Ah–! Hey!! We were just about to recruit a new club member–!
 
 
