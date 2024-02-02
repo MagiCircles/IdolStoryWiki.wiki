@@ -4,7 +4,7 @@
 ***
 ##### <div align="center">Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)</div>
 ***
-# <div align="center">[![E9P1](https://i.imgur.com/kEWEKDF.png)]()</div>
+# <div align="center">[![E9P1](https://i.imgur.com/kEWEKDF.png)](https://youtu.be/pfFwfFGqUFc)</div>
 
 ### <div align="center">Click the video to watch Episode 9 ~ Part 1 with English subtitles!</div>
 
