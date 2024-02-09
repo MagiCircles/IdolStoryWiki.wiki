@@ -9,9 +9,6 @@ We will begin by introducing the event types in SIF2 as of the date of writing o
 
 - [Miracle Star Collection](#miracle-star-collection)
     - [Event Description](#event-description)
-    - [Multi Live](#multi-live)
-    - [Star Challenge](#star-challenge)
-    - [Free Tour](#free-tour)
 - [Multi Live](#multi-live)
     - [Event Description](#event-description)
 - [Star Challenge](#star-challenge)
