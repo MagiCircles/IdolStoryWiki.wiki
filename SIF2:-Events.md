@@ -8,13 +8,13 @@ Each event features URs of a single group. The rotation of the groups at the tim
 We will begin by introducing the event types in SIF2 as of the date of writing of this guide. The names of the event are subject to change depending on what it is called in the Global version.
 
 - [Miracle Star Collection](#miracle-star-collection)
-    - [Event Description](#event-description)
+    - [About Miracle Star Collection](#about-miracle-star-collection)
 - [Multi Live](#multi-live)
-    - [Event Description](#event-description)
+    - [About Multi Live](#about-multi-live)
 - [Star Challenge](#star-challenge)
-    - [Event Description](#event-description)
+    - [About Star Challenge](#about-star-challenge)
 - [Free Tour](#free-tour)
-    - [Event Description](#event-description)
+    - [About Free Tour](#about-free-tour)
 
 ### Scheduling
 
@@ -27,7 +27,7 @@ We will now take a closer look at each event type and how to play them.
 
 ## Miracle Star Collection
 
-### Event Description:
+### About Miracle Star Collection:
 
 Remember “Icon Collection Event” from SIF1? This event is basically the same! And strap yourself - if Global follows the same update pattern as JP, you will be playing nothing but this event for the first 3 months or so!
 
@@ -84,7 +84,7 @@ Daily goals: Get 10k EP for 30 Loveca. Clear 5x of the current event’s group s
 
 ## Multi-Live
 
-### Event Description:
+### About Multi-Live:
 
 Introduced as the second event type of the game is Multi-Live Match Event. If you played SIF1, this event is similar to the “Companion Match” event.
 
@@ -120,7 +120,7 @@ More information about event goals here, require screenshots or links etc.
 
 ## Star Challenge
 
-### Event Description:
+### About Star Challenge:
 
 New to SIF2 is the Star Challenge! It runs exclusively in the second half of the month. Like Multi Live Show, it has no event stories.
 
@@ -185,7 +185,7 @@ Aim to reach a high Star Level on each run of the event so that you can begin at
 
 ## Free Tour
 
-### Event Description:
+### About Free Tour:
 
 Free Tour is often simply known as an “intermission” event. Play any random songs in free play while gaining event points. Obtain rewards from event points and from completing the event goals. Access the event page daily for a login bonus.
 
