@@ -6,8 +6,10 @@ All the groups in the Love Live! franchise appear here in the form of songs, suc
 
 # Install SIF2 ⬇
 
-## [**🇯🇵 Install the Japanese version of the game**](https://idol.st/help/Install%20Japanese%20apps/)
-## **A global version of the game has been announced for a 2023 release.**
+## [**(JP) Install the Japanese version of the game**](https://idol.st/help/Install%20Japanese%20apps/)
+## [**(GL - iOS) Install the Global version of the game**](https://apps.apple.com/sg/app/love-live-sif2-miracle-live/id6455889305)
+## [**(GL - Android) Install the Global version of the game**](https://play.google.com/store/apps/details?id=com.bushiroad.global.lovelive.sif2.google)
+## **Both versions of the game will end their service this spring. JP will close on March 31st, 2024. GL will close on May 31st, 2024.**
 
 ![](https://i.imgur.com/wCNwYEX.jpg)
 
