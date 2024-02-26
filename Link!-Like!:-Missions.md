@@ -1,3 +1,6 @@
+##### <div align="center">Written by: [MegumiAki]() | Translation: [MegumiAki]() | Site Graphics: [MegumiAki]()</div>
+***
+
 Missions are a method by which you can earn various rewards, such as SIsCa and other items, for accomplishing tasks in-game. They can be accessed from the first white button in the main menu.
 
 ![](https://i.imgur.com/hdsfo3I.png)
