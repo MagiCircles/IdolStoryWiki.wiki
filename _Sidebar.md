@@ -40,7 +40,7 @@
     - [[Link! Like!: School Idol Stage]]
     - [[Link! Like!: Cards]]
     - [[Link! Like!: Scouting]]
-    - [[Link! Like!: Goals]]
+    - [[Link! Like!: Missions]]
     - [[Link! Like!: Fes x LIVE]]
     - [[Link! Like!: With x MEETS]]
     - [[Link! Like!: Profile]]
