@@ -10,8 +10,11 @@ The two main categories are each further divided into three subcategories, which
 ![](https://i.imgur.com/Y8zlJpY.png)
 
 This category of Missions contains the following subcategories:
+
 **Daily**: Missions that refresh every day at 4am JST.
+
 **Weekly**: Missions that refresh every week on Monday at 4am JST.
+
 **Main**: General, overarching goals that can only be completed once.
 
 Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. Instead, completing them earns you Flower Petals for that subcategory, which then contribute to the Completion Rewards found at the bottom of the Missions screen. Once you acquire a certain number of Flower Petals, you'll receive SIsCa as a reward. You can earn more Flower Petals than are needed to receive all rewards, which means that you don't need to complete every single Daily or Weekly Mission to obtain all of the available rewards for that day or week. Completion Rewards are completed one at a time, in the order they appear.
