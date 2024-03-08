@@ -26,8 +26,8 @@ The settings can be found at the bottom right of the screen inside a folder with
 
 |                            |                                                                                                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Push Notifications**        | ...                                                                              |
-| **Clear Cache**  | ...                                                           |
+| **Push Notifications**        | Toggle to receive push notifications when School Idol Stage Play Pts. are fully recovered. Toggle options from left-to-right are ON and OFF.                                                                              |
+| **Clear Cache**  | Press the white button to clear cache. After tapping OK, you will be directed to the login screen. Press the button on the upper right to open the login menu. The button to clear cache will be at the top right.                                                           |
 
 ### Fes×LIVE
 
