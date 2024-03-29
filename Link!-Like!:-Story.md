@@ -16,4 +16,4 @@
 
 ***
 
-# <div align="center">[![E9](https://i.imgur.com/JFjfcPP.png)](/wiki/Link!%20Like!:%20Episode%209/) 
+# <div align="center">[![E9](https://i.imgur.com/JFjfcPP.png)](/wiki/Link!%20Like!:%20Episode%209/) [![E10](https://i.imgur.com/6Zd2OPJ.png)](/wiki/Link!%20Like!:%20Episode%2010/)</div>
