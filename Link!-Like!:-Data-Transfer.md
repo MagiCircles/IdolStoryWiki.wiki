@@ -8,7 +8,7 @@ From the home screen, open the trigram/hamburger button screen and click the bot
 
 From here, click on the top left button. You will be prompted to select which service to register a password for, but as of now the only option is LinkLikeID.
 
-![3](https://i.imgur.com/U3TnxRj_d.png)
+![3](https://imgur.com/U3TnxRj.png)
 
 Upon selecting it, you will be shown a screen with information. Click proceed and you will begin making your password.
 
