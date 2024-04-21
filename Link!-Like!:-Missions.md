@@ -1,4 +1,6 @@
 ##### <div align="center">Written by: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Translation: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Site Graphics: [MegumiAki](https://idol.st/user/31037/MegumiAki/)</div>
+
+Last updated: 4/21/2024
 ***
 
 Missions are a method by which you can earn various rewards, such as SIsCa and other items, for accomplishing tasks in-game. They can be accessed from the first white button in the main menu.
@@ -22,7 +24,7 @@ This category of Missions contains the following subcategories:
 
 **Main**: General, overarching goals that can only be completed once.
 
-Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. Instead, completing them earns you Flower Petals for that subcategory, which then contribute to the Completion Rewards found at the bottom of the Missions screen. Once you acquire a certain number of Flower Petals, you'll receive SIsCa as a reward. You can earn more Flower Petals than are needed to receive all rewards, which means that you don't need to complete every single Daily or Weekly Mission to obtain all of the available rewards for that day or week. Completion Rewards are achieved one at a time, in the order they appear.
+Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. Instead, completing them earns you Flower Petals for that subcategory, which then contribute to the Completion Rewards found at the bottom of the Missions screen. Once you acquire a certain number of Flower Petals, you'll receive SIsCa and gift items as a reward. You can earn more Flower Petals than are needed to receive all rewards, which means that you don't need to complete every single Daily or Weekly Mission to obtain all of the available rewards for that day or week. Completion Rewards are achieved one at a time, in the order they appear.
 
 ### Daily Missions
 
@@ -39,9 +41,9 @@ Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. 
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Collect 2 Flower Petals | 花びらを2枚集める |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Collect 2 Flower Petals | 花びらを2枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/8fxKYtm.png) | Bouquet (Mini) x3 | Collect 2 Flower Petals | 花びらを2枚集める |
 
 
 ### Weekly Missions
@@ -76,14 +78,14 @@ Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. 
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Collect 3 Flower Petals | 花びらを3枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 3 Flower Petals | 花びらを3枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | 花びらを2枚集める |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x75 | Collect 2 Flower Petals | 花びらを2枚集める |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 2 Flower Petals | 花びらを2枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 2 Flower Petals | 花びらを2枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 2 Flower Petals | 花びらを2枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | 花びらを2枚集める |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x1 | Collect 2 Flower Petals | 花びらを2枚集める |
 
 
 ### Main Missions
@@ -104,10 +106,32 @@ Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. 
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Murano Sayaka's Member Fan Lv. to 20 | 村野さやかのMember Fan Lv.を20まで上げよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 10 | 大沢瑠璃乃のMember Fan Lv.を10まで上げよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 20 | 大沢瑠璃乃のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 10 | 百生吟子のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 20 | 百生吟子のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 10 | 徒町小鈴のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 20 | 徒町小鈴のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 10 | 安養寺姫芽のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 20 | 安養寺姫芽のMember Fan Lv.を20まで上げよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x500 | Clear 1 Dream Live Show | ドリームライブを1回クリアしよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Otomune Kozue cards | 乙宗梢のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Yugiri Tsuzuri cards | 夕霧綴理のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Fujishima Megumi cards | 藤島慈のカードを5種類入手しよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Hinoshita Kaho cards | 日野下花帆のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Murano Sayaka cards | 村野さやかのカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Osawa Rurino cards | 大沢瑠璃乃のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Momose Ginko cards | 百生吟子のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Kachimachi Kosuzu cards | 徒町小鈴のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Anyoji Hime cards | 安養寺姫芽のカードを5種類入手しよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Obtain 20 different cards in total | カードを計20種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Otomune Kozue styles to a total of 300 | 乙宗梢のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Yugiri Tsuzuri styles to a total of 300 | 夕霧綴理のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Fujishima Megumi styles to a total of 300 | 藤島慈のスタイルのスタイルLv.を合計300まで上げよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Hinoshita Kaho styles to a total of 300 | 日野下花帆のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Murano Sayaka styles to a total of 300 | 村野さやかのスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Osawa Rurino styles to a total of 300 | 大沢瑠璃乃のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Momose Ginko styles to a total of 300 | 百生吟子のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Kachimachi Kosuzu styles to a total of 300 | 徒町小鈴のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Anyoji Hime styles to a total of 300 | 安養寺姫芽のスタイルのスタイルLv.を合計300まで上げよう |
 | ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Clear all types of Daily Live Shows at Difficulty I | デイリーライブの難易度Iを全てクリアしよう |
 
 
@@ -129,11 +153,11 @@ Completing all of the Missions in a given Newcomer Missions subcategory will ear
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch Chapter 1: I Want to Blossom! Part 1 | 第1話『花咲きたい！』PART1を読もう |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch Chapter 1: I Want to Blossom! Part 2 | 第1話『花咲きたい！』PART2を読もう |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch Chapter 1: I Want to Blossom! Part 3 | 第1話『花咲きたい！』PART3を読もう |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch Chapter 1: I Want to Blossom! Part 4 | 第1話『花咲きたい！』PART4を読もう |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch Chapter 1: I Want to Blossom! Part 5 | 第1話『花咲きたい！』PART5を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 1 | 2023 April 第1話『花咲きたい！』PART1を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 2 | 2023 April 第1話『花咲きたい！』PART2を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 3 | 2023 April 第1話『花咲きたい！』PART3を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 4 | 2023 April 第1話『花咲きたい！』PART4を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 5 | 2023 April 第1話『花咲きたい！』PART5を読もう |
 | ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 1 time | いずれかのWith×MEETSのアーカイブを1回視聴しよう |
 | ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 2 times | いずれかのWith×MEETSのアーカイブを2回視聴しよう |
 | ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 3 times | いずれかのWith×MEETSのアーカイブを3回視聴しよう |
