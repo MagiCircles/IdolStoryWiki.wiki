@@ -1,7 +1,6 @@
-##### <div align="center">Written by: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Translation: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Site Graphics: [MegumiAki](https://idol.st/user/31037/MegumiAki/)
+##### <div align="center">_Last updated: 4/21/2024_
 
-_Last updated: 4/21/2024_
-</div>
+Written by: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Translation: [MegumiAki](https://idol.st/user/31037/MegumiAki/) | Site Graphics: [MegumiAki](https://idol.st/user/31037/MegumiAki/)</div>
 
 ***
 
