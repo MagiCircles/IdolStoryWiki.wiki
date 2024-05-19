@@ -4,7 +4,7 @@ Unlike past Love Live! games, data transfer in Link! Like! Love Live! can only b
 
 From the home screen, open the trigram/hamburger button screen and click the bottom right button. This will open a folder containing four buttons. Clicking the bottom right button here will take you to the menu.
 
-![1](https://imgur.com/U3TnxRj.png)
+![1](https://imgur.com/GZVOMJx.png)
 ![2](https://imgur.com/eFzJ0n9.png)
 
 From here, click on the top left button. You will be prompted to select which service to register a password for, but as of now the only option is LinkLikeID.
