@@ -14,9 +14,9 @@ From here, click on the top left button. You will be prompted to select which se
 Upon selecting it, you will be shown a screen with information. Click proceed and you will begin making your password.
 
 ![4](https://imgur.com/ul7TZiE.png)
-![5](https://imgur.com/U3TnxRj.png)
-![6](https://imgur.com/U3TnxRj.png)
-![7](https://imgur.com/U3TnxRj.png)
+![5](https://imgur.com/y4Qby9q.png)
+![6](https://imgur.com/qxjaUPr.png)
+![7](https://imgur.com/otxPosU.png)
 
 ### Performing Data Transfer
 
@@ -24,16 +24,16 @@ Multiple devices can be logged in to the same account. However, they cannot acce
 
 To transfer your game data to a new device, tap on the login screen as if you were going to make a new account. You will be shown this prompt. Select Login and choose which service to use for data transfer (LinkLikeID).
 
-![8](https://imgur.com/U3TnxRj.png)
-![9](https://imgur.com/U3TnxRj.png)
+![8](https://imgur.com/1fXr5yD.png)
+![9](https://imgur.com/VyXdRT4.png)
 
 Enter your previously registered LinkLikeID and Link Password.
 
-![10](https://imgur.com/U3TnxRj.png)
+![10](https://imgur.com/05Vk5dW.png)
 
 If you've entered it correctly, you will be shown a screen with the game data associated with the account. 
 
-![11](https://imgur.com/U3TnxRj.png)
+![11](https://imgur.com/LAWBjqT.png)
 
 Once you've confirmed that is your account, your login is complete!
 
