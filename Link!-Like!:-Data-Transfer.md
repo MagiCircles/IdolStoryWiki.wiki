@@ -13,7 +13,7 @@ From here, click on the top left button. You will be prompted to select which se
 
 Upon selecting it, you will be shown a screen with information. Click proceed and you will begin making your password.
 
-![4](https://imgur.com/ul7TZiE).png)
+![4](https://imgur.com/ul7TZiE.png)
 ![5](https://imgur.com/U3TnxRj.png)
 ![6](https://imgur.com/U3TnxRj.png)
 ![7](https://imgur.com/U3TnxRj.png)
