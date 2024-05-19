@@ -39,5 +39,4 @@ Once you've confirmed that is your account, your login is complete!
 
 Some settings will not transfer into the new device, and you will have to set them manually again. For example, the home screen wallpaper you've had previously will be reset to the original wallpaper.
 
-![12](https://imgur.com/U3TnxRj.png)
-![13](https://imgur.com/U3TnxRj.png)
+![12](https://imgur.com/8WcIrb2.png)
