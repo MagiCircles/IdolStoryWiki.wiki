@@ -4,7 +4,8 @@ Unlike past Love Live! games, data transfer in Link! Like! Love Live! can only b
 
 From the home screen, open the trigram/hamburger button screen and click the bottom right button. This will open a folder containing four buttons. Clicking the bottom right button here will take you to the menu.
 
-<image 1 and 2>
+![1](https://imgur.com/U3TnxRj.png)
+![2](https://imgur.com/U3TnxRj.png)
 
 From here, click on the top left button. You will be prompted to select which service to register a password for, but as of now the only option is LinkLikeID.
 
@@ -12,7 +13,10 @@ From here, click on the top left button. You will be prompted to select which se
 
 Upon selecting it, you will be shown a screen with information. Click proceed and you will begin making your password.
 
-<image 4, 5, 6, 7>
+![4](https://imgur.com/U3TnxRj.png)
+![5](https://imgur.com/U3TnxRj.png)
+![6](https://imgur.com/U3TnxRj.png)
+![7](https://imgur.com/U3TnxRj.png)
 
 ### Performing Data Transfer
 
@@ -20,18 +24,20 @@ Multiple devices can be logged in to the same account. However, they cannot acce
 
 To transfer your game data to a new device, tap on the login screen as if you were going to make a new account. You will be shown this prompt. Select Login and choose which service to use for data transfer (LinkLikeID).
 
-<image 8 and 9>
+![8](https://imgur.com/U3TnxRj.png)
+![9](https://imgur.com/U3TnxRj.png)
 
 Enter your previously registered LinkLikeID and Link Password.
 
-<image 10>
+![10](https://imgur.com/U3TnxRj.png)
 
 If you've entered it correctly, you will be shown a screen with the game data associated with the account. 
 
-<image 11>
+![11](https://imgur.com/U3TnxRj.png)
 
 Once you've confirmed that is your account, your login is complete!
 
 Some settings will not transfer into the new device, and you will have to set them manually again. For example, the home screen wallpaper you've had previously will be reset to the original wallpaper.
 
-<image 12 and 13>
+![12](https://imgur.com/U3TnxRj.png)
+![13](https://imgur.com/U3TnxRj.png)
