@@ -66,7 +66,7 @@ Cards have a Smile, Pure and Cool stat, which gets boosted by `×1.5` in songs w
 
 ##### Similar to SIFAS's Stamina.
 
-The more Mental your cards have, the longer it'll take for the Mental gauge to fully deplete. When playing a Live Show, the Mental stat is calculated using only the Mental stat of the Idols that sing in the selected song _(e.g. a Miracle Park song will only use Rurino and Megumi cards' Mental stats)_.
+The more Mental your cards have, the longer it'll take for the Mental gauge to fully deplete. When playing a Live Show, the Mental stat is calculated using only the Mental stat of the Idols that sing in the selected song _(e.g. a MiraCra Park! song will only use Rurino and Megumi cards' Mental stats)_.
 
 ### BP
 
