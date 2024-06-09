@@ -4,7 +4,7 @@
 ***
 ##### <div align="center">Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)</div>
 ***
-# <div align="center">[![E11P1](https://i.imgur.com/9j2HnT1.png)]()</div>
+# <div align="center">[![E11P1](https://i.imgur.com/9j2HnT1.png)](https://www.youtube.com/watch?v=fMg3wZgufNo)</div>
 
 ### <div align="center">Click the video to watch Episode 11 ~ Part 1 with English subtitles!</div>
 
