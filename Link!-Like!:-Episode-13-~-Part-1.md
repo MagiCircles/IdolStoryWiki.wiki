@@ -603,6 +603,6 @@ Right.
 
 ***
 
-## <div align="center">[Go to Episode 13 ~ Part 1 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%2013%20~%20Part%201)</div>
+## <div align="center">[Go to Episode 13 ~ Part 2 ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%2013%20~%20Part%202)</div>
 
 ## <div align="center">[◀ Back to Episode 12 ~ Epilogue 2](https://idol.st/wiki/Link!%20Like!:%20Episode%2012%20~%20Epilogue%202)</div>
