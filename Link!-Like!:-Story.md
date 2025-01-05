@@ -25,3 +25,7 @@
 ***
 
 # <div align="center">[![E13](https://i.imgur.com/2PpsABW.png)](/wiki/Link!%20Like!:%20Episode%2013/) [![E14](https://i.imgur.com/3m1PNjp.png)](/wiki/Link!%20Like!:%20Episode%2014/)</div>
+
+***
+
+# <div align="center">[![E15](https://i.imgur.com/ybgYyPa.png)](/wiki/Link!%20Like!:%20Episode%2015/) [![E16](https://i.imgur.com/4LgNAOS.png)](#)</div>
