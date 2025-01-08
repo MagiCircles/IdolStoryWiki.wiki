@@ -6,7 +6,7 @@
 ***
 ##### <div align="center">Translation: [Luna_LL](https://idol.st/user/4930/Luna-LL/) | Proofreaders: [Eagles](https://idol.st/user/6361/Eagles/) & [zura](https://idol.st/user/8044/zura/) | YouTube Subs: [Denzi](https://idol.st/user/18560/Denzi/) | Site & YouTube Graphics: [epipyon](https://idol.st/user/15896/Epikkyu/)</div>
 ***
-# <div align="center">[![E15P1](https://i.imgur.com/SqDwK48.png)](https://www.youtube.com/watch?v=KgS89PXfZQs&list=PLaAT1QITq4srkng6wVEHXo8DNRU1RGEvv&index=1&pp=iAQB)</div>
+# <div align="center">[![E15P1](https://i.imgur.com/s9dgajG.png)](https://www.youtube.com/watch?v=KgS89PXfZQs&list=PLaAT1QITq4srkng6wVEHXo8DNRU1RGEvv&index=1&pp=iAQB)</div>
 
 ### <div align="center">Click the video to watch Episode 15 ~ Part 1 with English subtitles!</div>
 
