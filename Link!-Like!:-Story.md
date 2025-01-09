@@ -28,4 +28,4 @@
 
 ***
 
-# <div align="center">[![E15](https://i.imgur.com/ybgYyPa.png)](/wiki/Link!%20Like!:%20Episode%2015/) [![E16](https://i.imgur.com/4LgNAOS.png)](#)</div>
+# <div align="center">[![E15](https://i.imgur.com/ybgYyPa.png)](/wiki/Link!%20Like!:%20Episode%2015/) [![E16](https://i.imgur.com/6yAKAIw.png)](/wiki/Link!%20Like!:%20Episode%2016/)</div>
