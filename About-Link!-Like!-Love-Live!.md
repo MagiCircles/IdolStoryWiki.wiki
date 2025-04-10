@@ -1,1 +1,4 @@
-Coming soon!
+Link! Like! Love Live! (Link! Like! ラブライブ! Rinku! Raiku! Rabu Raibu!) is the mobile app name of Project Love Live! Hasunosora Girls' High School Idol Club which was released on April 15, 2023. The group that appears in it is [Hasunosora Girls' High School Idol Club](https://idol.st/idols/hasunosora/). The official members & cast of the project were announced on February 10, 2023 through the official Love Live! [YouTube channel](https://www.youtube.com/@lovelive_series).
+
+This is the first "virtual school idol" project in Love Live! history.
+The publisher of the app is [ODD No. Inc.](https://twitter.com/ODDNumber_Inc) with the record label being Lantis.
