@@ -9,7 +9,6 @@
     - [[Love Live! Sunshine!!]]
     - [[Love Live! Nijigasaki High School Idol Club]]
     - [[Love Live! Superstar!!]]
-
 - [[Movies]]
     - [[Love Live! The School Idol Movie]]
     - [[Love Live! Sunshine!! The School Idol Movie Over The Rainbow]]
