@@ -5,14 +5,12 @@
 ## Media
 
 - [[TV Anime]]
-
     - [[Love Live! School Idol Project]]
     - [[Love Live! Sunshine!!]]
     - [[Love Live! Nijigasaki High School Idol Club]]
     - [[Love Live! Superstar!!]]
 
 - [[Movies]]
-
     - [[Love Live! The School Idol Movie]]
     - [[Love Live! Sunshine!! The School Idol Movie Over The Rainbow]]
     - [[Love Live! Nijigasaki High School Idol Club The Movie: Final Chapter]]
