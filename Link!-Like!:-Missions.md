@@ -282,6 +282,8 @@ In this tab, you earn prizes by raising your **Class** in three categories:
 
 Every time you reach the required total in one of these categories, your Class in that category advances to the next rank, earning you prizes. Your Class in each category starts at D1, and can currently be increased up until LL1. There is also a fourth group of prizes, called Combined Missions, awarded every time you reach a new Class rank in all three categories. The prizes at each Class rank are identical between the three categories, but the prizes for Combined Missions are unique.
 
+
+
 **Class Prizes**
 | Image | Class | Rewards |
 |---|---|---|
