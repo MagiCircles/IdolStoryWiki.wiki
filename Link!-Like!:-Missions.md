@@ -285,56 +285,56 @@ Every time you reach the required total in one of these categories, your Class i
 
 
 **Class Prizes**
-<br>
-| Image | Class | Rewards |
-|---|---|---|
-| ![](https://i.imgur.com/95uhTej.png) | D1 | None |
-| ![](https://i.imgur.com/LNhuQl1.png) | D2 | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Beginner) x200 |
-| ![](https://i.imgur.com/ykUzJa7.png) | D3 | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Intermediate) x150 |
-| ![](https://i.imgur.com/cby9PIw.png) | D4 | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Advanced) x25 |
-| ![](https://i.imgur.com/6HHl9sH.png) | C1 | SR Select Ticket (Term 103 Permanent Cards Only) x1, Card Pack Ticket x4, Bouquet (Standard) x5, Style Pts. x250000, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/7TLedTe.png) | C2 | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Beginner) x200 |
-| ![](https://i.imgur.com/O4gdptr.png) | C3 | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Intermediate) x150 |
-| ![](https://i.imgur.com/iaewyro.png) | C4 | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Advanced) x25 |
-| ![](https://i.imgur.com/tEDo8Ft.png) | B1 | SR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x7, Bronze Tear x300, 100-Play Pt. Charge Ticket x5 |
-| ![](https://i.imgur.com/XSvoJNb.png) | B2 | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2 |
-| ![](https://i.imgur.com/2quvSCA.png) | B3 | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2 |
-| ![](https://i.imgur.com/QGzRCrh.png) | B4 | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2 |
-| ![](https://i.imgur.com/ePOHHfX.png) | A1 | SR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x9, Silver Tear x100, 100-Play Pt. Charge Ticket x5, Petal Coin x50 |
-| ![](https://i.imgur.com/Wznc3r3.png) | A2 | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/04Wr69R.png) | A3 | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/vM5dYhI.png) | A4 | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/UvyzuO9.png) | S1 | UR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x12, Gold Tear x20, 100-Play Pt. Charge Ticket x5, Petal Coin x100 |
-| ![](https://i.imgur.com/xb3ZiT0.png) | S2 | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/ulBYBHk.png) | S3 | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/aNd2ggM.png) | S4 | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3 |
-| ![](https://i.imgur.com/BIQfVHF.png) | LL1 | Crystal Tear x5, Dream Ticket x100, Card Pack Ticket x10, Petal Coin x200, Bouquet (Special) x10 |
+
+| Image                                | Class | Rewards                                                                                                                                                                            |
+|--------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](https://i.imgur.com/95uhTej.png) | D1    | None                                                                                                                                                                               |
+| ![](https://i.imgur.com/LNhuQl1.png) | D2    | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Beginner) x200                                                                                                              |
+| ![](https://i.imgur.com/ykUzJa7.png) | D3    | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Intermediate) x150                                                                                                          |
+| ![](https://i.imgur.com/cby9PIw.png) | D4    | Card Pack Ticket x2, Style Pts. x100000, Style Medals (Advanced) x25                                                                                                               |
+| ![](https://i.imgur.com/6HHl9sH.png) | C1    | SR Select Ticket (Term 103 Permanent Cards Only) x1, Card Pack Ticket x4, Bouquet (Standard) x5, Style Pts. x250000, 100-Play Pt. Charge Ticket x3                                 |
+| ![](https://i.imgur.com/7TLedTe.png) | C2    | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Beginner) x200                                                                |
+| ![](https://i.imgur.com/O4gdptr.png) | C3    | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Intermediate) x150                                                            |
+| ![](https://i.imgur.com/iaewyro.png) | C4    | Crystal Charm x1, GP PRIZE Exchange Ticket x30, Bouquet (Mini) x5, Style Pts. x100000, Style Medals (Advanced) x25                                                                 |
+| ![](https://i.imgur.com/tEDo8Ft.png) | B1    | SR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x7, Bronze Tear x300, 100-Play Pt. Charge Ticket x5                 |
+| ![](https://i.imgur.com/XSvoJNb.png) | B2    | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2                                                                 |
+| ![](https://i.imgur.com/2quvSCA.png) | B3    | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2                                                                 |
+| ![](https://i.imgur.com/QGzRCrh.png) | B4    | Crystal Charm x2, GP PRIZE Exchange Ticket x40, Bouquet (Mini) x7, Bronze Tear x100, 100-Play Pt. Charge Ticket x2                                                                 |
+| ![](https://i.imgur.com/ePOHHfX.png) | A1    | SR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x9, Silver Tear x100, 100-Play Pt. Charge Ticket x5, Petal Coin x50 |
+| ![](https://i.imgur.com/Wznc3r3.png) | A2    | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3                                                                  |
+| ![](https://i.imgur.com/04Wr69R.png) | A3    | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3                                                                  |
+| ![](https://i.imgur.com/vM5dYhI.png) | A4    | Crystal Charm x3, GP PRIZE Exchange Ticket x50, Bouquet (Mini) x9, Silver Tear x50, 100-Play Pt. Charge Ticket x3                                                                  |
+| ![](https://i.imgur.com/UvyzuO9.png) | S1    | UR Select Ticket (Term 103 Permanent Cards Only) x1, 10-Pull Card Pack Ticket (2025/H1) x1, Bouquet (Standard) x12, Gold Tear x20, 100-Play Pt. Charge Ticket x5, Petal Coin x100  |
+| ![](https://i.imgur.com/xb3ZiT0.png) | S2    | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3                                                                   |
+| ![](https://i.imgur.com/ulBYBHk.png) | S3    | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3                                                                   |
+| ![](https://i.imgur.com/aNd2ggM.png) | S4    | Crystal Charm x3, GP PRIZE Exchange Ticket x60, Bouquet (Mini) x12, Gold Tear x10, 100-Play Pt. Charge Ticket x3                                                                   |
+| ![](https://i.imgur.com/BIQfVHF.png) | LL1   | Crystal Tear x5, Dream Ticket x100, Card Pack Ticket x10, Petal Coin x200, Bouquet (Special) x10                                                                                   |
 
 
 
 **Combined Missions**
-<br>
-| Image | Rewards | Class Requirement |
-|---|---|---|
-| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100 | D2 in all three categories |
-| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100 | D3 in all three categories |
-| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100 | D4 in all three categories |
-| ![](https://i.imgur.com/perr34S.png) | SIsCa x500, Play Pt. Cap Up x20 | C1 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | C2 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | C3 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | C4 in all three categories |
-| ![](https://i.imgur.com/perr34S.png) | SIsCa x1000, Play Pt. Cap Up x20 | B1 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | B2 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | B3 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | B4 in all three categories |
-| ![](https://i.imgur.com/perr34S.png) | SIsCa x1500, Play Pt. Cap Up x20 | A1 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | A2 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | A3 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100 | A4 in all three categories |
-| ![](https://i.imgur.com/perr34S.png) | SIsCa x2000, Play Pt. Cap Up x20 | S1 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200 | S2 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200 | S3 in all three categories |
-| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200 | S4 in all three categories |
+
+| Image                                | Rewards                          | Class Requirement           |
+|--------------------------------------|----------------------------------|-----------------------------|
+| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100    | D2 in all three categories  |
+| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100    | D3 in all three categories  |
+| ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100    | D4 in all three categories  |
+| ![](https://i.imgur.com/perr34S.png) | SIsCa x500, Play Pt. Cap Up x20  | C1 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | C2 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | C3 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | C4 in all three categories  |
+| ![](https://i.imgur.com/perr34S.png) | SIsCa x1000, Play Pt. Cap Up x20 | B1 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | B2 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | B3 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | B4 in all three categories  |
+| ![](https://i.imgur.com/perr34S.png) | SIsCa x1500, Play Pt. Cap Up x20 | A1 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | A2 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | A3 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x100                | A4 in all three categories  |
+| ![](https://i.imgur.com/perr34S.png) | SIsCa x2000, Play Pt. Cap Up x20 | S1 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200                | S2 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200                | S3 in all three categories  |
+| ![](https://i.imgur.com/wTJOozS.png) | Dream Ticket x200                | S4 in all three categories  |
 | ![](https://i.imgur.com/perr34S.png) | SIsCa x3000, Play Pt. Cap Up x20 | LL1 in all three categories |
 
 
