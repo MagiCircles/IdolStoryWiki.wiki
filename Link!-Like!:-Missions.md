@@ -308,6 +308,7 @@ Every time you reach the required total in one of these categories, your Class i
 | ![](https://i.imgur.com/BIQfVHF.png) | LL1 | Crystal Tear x5, Dream Ticket x100, Card Pack Ticket x10, Petal Coin x200, Bouquet (Special) x10 |
 
 
+
 **Combined Missions**
 | Image | Rewards | Class Requirement |
 |---|---|---|
