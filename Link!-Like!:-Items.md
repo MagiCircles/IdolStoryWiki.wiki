@@ -1,3 +1,9 @@
+##### <div align="center">Written, translated, and compiled by: [MegumiAki](https://idol.st/user/MegumiAki) 
+
+Last update: 6/18/2025 </div>
+
+***
+
 There are three categories of items in Link! Like! Love Live!:
 
 **School Idol Stage**: Items acquired in the School Idol Stage and School Idol Show game modes, used for increasing the strength of your cards.
