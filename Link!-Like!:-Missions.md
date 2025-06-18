@@ -285,6 +285,7 @@ Every time you reach the required total in one of these categories, your Class i
 
 
 **Class Prizes**
+<br>
 | Image | Class | Rewards |
 |---|---|---|
 | ![](https://i.imgur.com/95uhTej.png) | D1 | None |
@@ -312,6 +313,7 @@ Every time you reach the required total in one of these categories, your Class i
 
 
 **Combined Missions**
+<br>
 | Image | Rewards | Class Requirement |
 |---|---|---|
 | ![](https://i.imgur.com/tMjPqHn.png) | GP PRIZE Exchange Ticket x100 | D2 in all three categories |
