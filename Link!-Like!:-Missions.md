@@ -33,136 +33,136 @@ Unlike other Missions, Daily and Weekly Missions do not directly offer rewards. 
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 3 Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ã©ã¤ãã3åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ã©ã¤ãã5åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ã©ã¤ãã10åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 20 Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ã©ã¤ãã20åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 30 Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ã©ã¤ãã30åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 3 Daily Live Shows in School Idol Stage | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ã§ãã¤ãªã¼ã©ã¤ãã3åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 1 song of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã1åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 2 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã2åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 3 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã3åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã5åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 7 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã7åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã10åã¯ãªã¢ããã |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 3 Live Shows in School Idol Stage | スクールアイドルステージでライブを3回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 Live Shows in School Idol Stage | スクールアイドルステージでライブを5回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 Live Shows in School Idol Stage | スクールアイドルステージでライブを10回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 20 Live Shows in School Idol Stage | スクールアイドルステージでライブを20回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 30 Live Shows in School Idol Stage | スクールアイドルステージでライブを30回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 3 Daily Live Shows in School Idol Stage | スクールアイドルステージでデイリーライブを3回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 1 song of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を1回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 2 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を2回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 3 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を3回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を5回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 7 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を7回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を10回クリアしよう |
 
 **Daily Mission Completion Rewards**
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/8fxKYtm.png) | Bouquet (Mini) x3 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/8fxKYtm.png) | Bouquet (Mini) x3 | Collect 2 Flower Petals | 花びらを2枚集める |
 
 
 ### Weekly Missions
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 50 Live Shows in School Idol Stage | ã©ã¤ãã50åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 100 Live Shows in School Idol Stage | ã©ã¤ãã100åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 150 Live Shows in School Idol Stage | ã©ã¤ãã150åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 200 Live Shows in School Idol Stage | ã©ã¤ãã200åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 300 Live Shows in School Idol Stage | ã©ã¤ãã300åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 400 Live Shows in School Idol Stage | ã©ã¤ãã400åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 500 Live Shows in School Idol Stage | ã©ã¤ãã500åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 12 Daily Live Shows in School Idol Stage | ãã¤ãªã¼ã©ã¤ãã12åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 18 Daily Live Shows in School Idol Stage | ãã¤ãªã¼ã©ã¤ãã18åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 24 Daily Live Shows in School Idol Stage | ãã¤ãªã¼ã©ã¤ãã24åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã5åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã10åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 15 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã15åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 20 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã20åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 25 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã25åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 30 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã30åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 35 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã35åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 40 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã40åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 45 songs of your choice in School Idol Show | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ä»»æã®æ¥½æ²ã45åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Obtain 3 cards | ã«ã¼ãã3åå¥æããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Obtain 10 cards | ã«ã¼ãã10åå¥æããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x3 | Obtain 30 cards | ã«ã¼ãã30åå¥æããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Style Lv. by a total of 20 | ã¹ã¿ã¤ã«ã®Lvãåè¨20ä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Style Lv. by a total of 40 | ã¹ã¿ã¤ã«ã®Lvãåè¨40ä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Style Lv. by a total of 60 | ã¹ã¿ã¤ã«ã®Lvãåè¨60ä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Style Lv. by a total of 80 | ã¹ã¿ã¤ã«ã®Lvãåè¨80ä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Undergo Special Training 1 time | 1åç¹è¨ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Undergo Special Training 3 times | 3åç¹è¨ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Skill Lvs. in School Idol Stage or School Idol Show 1 time | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ãã¾ãã¯ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ã¹ã­ã«Lvã1åä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Skill Lvs. in School Idol Stage or School Idol Show 3 times | ã¹ã¯ã¼ã«ã¢ã¤ãã«ã¹ãã¼ã¸ãã¾ãã¯ã¹ã¯ã¼ã«ã¢ã¤ãã«ã·ã§ã¦ã§ã¹ã­ã«Lvã3åä¸ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Watch 1 WithÃMEETS stream | WithÃMEETSã1åè¦è´ããã |
-| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Watch 2 WithÃMEETS streams | WithÃMEETSã2åè¦è´ããã |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 50 Live Shows in School Idol Stage | ライブを50回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 100 Live Shows in School Idol Stage | ライブを100回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 150 Live Shows in School Idol Stage | ライブを150回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 200 Live Shows in School Idol Stage | ライブを200回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 300 Live Shows in School Idol Stage | ライブを300回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 400 Live Shows in School Idol Stage | ライブを400回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 500 Live Shows in School Idol Stage | ライブを500回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 12 Daily Live Shows in School Idol Stage | デイリーライブを12回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 18 Daily Live Shows in School Idol Stage | デイリーライブを18回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 24 Daily Live Shows in School Idol Stage | デイリーライブを24回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 5 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を5回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 10 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を10回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 15 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を15回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 20 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を20回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 25 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を25回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 30 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を30回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 35 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を35回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Clear 40 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を40回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Clear 45 songs of your choice in School Idol Show | スクールアイドルショウで任意の楽曲を45回クリアしよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Obtain 3 cards | カードを3回入手しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Obtain 10 cards | カードを10回入手しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x3 | Obtain 30 cards | カードを30回入手しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Style Lv. by a total of 20 | スタイルのLvを合計20上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Style Lv. by a total of 40 | スタイルのLvを合計40上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Style Lv. by a total of 60 | スタイルのLvを合計60上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Style Lv. by a total of 80 | スタイルのLvを合計80上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Undergo Special Training 1 time | 1回特訓しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Undergo Special Training 3 times | 3回特訓しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Raise cards' Skill Lvs. in School Idol Stage or School Idol Show 1 time | スクールアイドルステージ、またはスクールアイドルショウでスキルLvを1回上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Raise cards' Skill Lvs. in School Idol Stage or School Idol Show 3 times | スクールアイドルステージ、またはスクールアイドルショウでスキルLvを3回上げよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x1 | Watch 1 With×MEETS stream | With×MEETSを1回視聴しよう |
+| ![](https://i.imgur.com/IfQ3iGr.png) | Flower Petals x2 | Watch 2 With×MEETS streams | With×MEETSを2回視聴しよう |
 
 **Weekly Mission Completion Rewards**
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 3 Flower Petals | è±ã³ãã3æéãã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Collect 2 Flower Petals | è±ã³ãã2æéãã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
-| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x1 | Collect 1 Flower Petal | è±ã³ãã1æéãã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 3 Flower Petals | 花びらを3枚集める |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | 花びらを1枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Collect 1 Flower Petal | 花びらを1枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | 花びらを1枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Collect 1 Flower Petal | 花びらを1枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Collect 2 Flower Petals | 花びらを2枚集める |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x1 | Collect 1 Flower Petal | 花びらを1枚集める |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x1 | Collect 1 Flower Petal | 花びらを1枚集める |
 
 
 ### Main Missions
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Obtain 30 stars in Quest Live Shows | ã¯ã¨ã¹ãã©ã¤ãã®âã30åç²å¾ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Obtain 60 stars in Quest Live Shows | ã¯ã¨ã¹ãã©ã¤ãã®âã60åç²å¾ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Otomune Kozue's Member Fan Lv. to 10 | ä¹å®æ¢¢ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Otomune Kozue's Member Fan Lv. to 20 | ä¹å®æ¢¢ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Yugiri Tsuzuri's Member Fan Lv. to 10 | å¤é§ç¶´çã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Yugiri Tsuzuri's Member Fan Lv. to 20 | å¤é§ç¶´çã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Fujishima Megumi's Member Fan Lv. to 10 | è¤å³¶æã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Fujishima Megumi's Member Fan Lv. to 20 | è¤å³¶æã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Hinoshita Kaho's Member Fan Lv. to 10 | æ¥éä¸è±å¸ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Hinoshita Kaho's Member Fan Lv. to 20 | æ¥éä¸è±å¸ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Murano Sayaka's Member Fan Lv. to 10 | æéãããã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Murano Sayaka's Member Fan Lv. to 20 | æéãããã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 10 | å¤§æ²¢ç çä¹ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 20 | å¤§æ²¢ç çä¹ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 10 | ç¾çåå­ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 20 | ç¾çåå­ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 10 | å¾çºå°é´ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 20 | å¾çºå°é´ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 10 | å®é¤å¯ºå§«è½ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 20 | å®é¤å¯ºå§«è½ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Katsuragi Izumi's Member Fan Lv. to 10 | æ¡åæ³ã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Katsuragi Izumi's Member Fan Lv. to 20 | æ¡åæ³ã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Ceras Yanagida Lilienfeld's Member Fan Lv. to 10 | ã»ã©ã¹ æ³ç° ãªãªã¨ã³ãã§ã«ãã®Member Fan Lv.ã10ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Ceras Yanagida Lilienfeld's Member Fan Lv. to 20 | ã»ã©ã¹ æ³ç° ãªãªã¨ã³ãã§ã«ãã®Member Fan Lv.ã20ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x500 | Clear 1 Dream Live Show | ããªã¼ã ã©ã¤ãã1åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x500 | Clear 2 Dream Live Shows | ããªã¼ã ã©ã¤ãã2åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Otomune Kozue cards | ä¹å®æ¢¢ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Yugiri Tsuzuri cards | å¤é§ç¶´çã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Fujishima Megumi cards | è¤å³¶æã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Hinoshita Kaho cards | æ¥éä¸è±å¸ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Murano Sayaka cards | æéãããã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Osawa Rurino cards | å¤§æ²¢ç çä¹ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Momose Ginko cards | ç¾çåå­ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Kachimachi Kosuzu cards | å¾çºå°é´ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Anyoji Hime cards | å®é¤å¯ºå§«è½ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Katsuragi Izumi cards | æ¡åæ³ã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Ceras Yanagida Lilienfeld cards | ã»ã©ã¹ æ³ç° ãªãªã¨ã³ãã§ã«ãã®ã«ã¼ãã5ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Obtain 20 different cards in total | ã«ã¼ããè¨20ç¨®é¡å¥æããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Otomune Kozue styles to a total of 300 | ä¹å®æ¢¢ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Yugiri Tsuzuri styles to a total of 300 | å¤é§ç¶´çã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Fujishima Megumi styles to a total of 300 | è¤å³¶æã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Hinoshita Kaho styles to a total of 300 | æ¥éä¸è±å¸ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Murano Sayaka styles to a total of 300 | æéãããã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Osawa Rurino styles to a total of 300 | å¤§æ²¢ç çä¹ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Momose Ginko styles to a total of 300 | ç¾çåå­ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Kachimachi Kosuzu styles to a total of 300 | å¾çºå°é´ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Anyoji Hime styles to a total of 300 | å®é¤å¯ºå§«è½ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Katsuragi Izumi styles to a total of 300 | æ¡åæ³ã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Ceras Yanagida Lilienfeld styles to a total of 300 | ã»ã©ã¹ æ³ç° ãªãªã¨ã³ãã§ã«ãã®ã¹ã¿ã¤ã«ã®ã¹ã¿ã¤ã«Lv.ãåè¨300ã¾ã§ä¸ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Clear all types of Daily Live Shows at Difficulty I | ãã¤ãªã¼ã©ã¤ãã®é£æåº¦Iãå¨ã¦ã¯ãªã¢ããã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Obtain 30 stars in Quest Live Shows | クエストライブの☆を30個獲得しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x25 | Obtain 60 stars in Quest Live Shows | クエストライブの☆を60個獲得しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Otomune Kozue's Member Fan Lv. to 10 | 乙宗梢のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Otomune Kozue's Member Fan Lv. to 20 | 乙宗梢のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Yugiri Tsuzuri's Member Fan Lv. to 10 | 夕霧綴理のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Yugiri Tsuzuri's Member Fan Lv. to 20 | 夕霧綴理のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Fujishima Megumi's Member Fan Lv. to 10 | 藤島慈のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Fujishima Megumi's Member Fan Lv. to 20 | 藤島慈のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Hinoshita Kaho's Member Fan Lv. to 10 | 日野下花帆のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Hinoshita Kaho's Member Fan Lv. to 20 | 日野下花帆のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Murano Sayaka's Member Fan Lv. to 10 | 村野さやかのMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Murano Sayaka's Member Fan Lv. to 20 | 村野さやかのMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 10 | 大沢瑠璃乃のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Osawa Rurino's Member Fan Lv. to 20 | 大沢瑠璃乃のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 10 | 百生吟子のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Momose Ginko's Member Fan Lv. to 20 | 百生吟子のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 10 | 徒町小鈴のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Kachimachi Kosuzu's Member Fan Lv. to 20 | 徒町小鈴のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 10 | 安養寺姫芽のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Anyoji Hime's Member Fan Lv. to 20 | 安養寺姫芽のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Katsuragi Izumi's Member Fan Lv. to 10 | 桂城泉のMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Katsuragi Izumi's Member Fan Lv. to 20 | 桂城泉のMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Ceras Yanagida Lilienfeld's Member Fan Lv. to 10 | セラス 柳田 リリエンフェルトのMember Fan Lv.を10まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x150 | Raise Ceras Yanagida Lilienfeld's Member Fan Lv. to 20 | セラス 柳田 リリエンフェルトのMember Fan Lv.を20まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x500 | Clear 1 Dream Live Show | ドリームライブを1回クリアしよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x500 | Clear 2 Dream Live Shows | ドリームライブを2回クリアしよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Otomune Kozue cards | 乙宗梢のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Yugiri Tsuzuri cards | 夕霧綴理のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Fujishima Megumi cards | 藤島慈のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Hinoshita Kaho cards | 日野下花帆のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Murano Sayaka cards | 村野さやかのカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Osawa Rurino cards | 大沢瑠璃乃のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Momose Ginko cards | 百生吟子のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Kachimachi Kosuzu cards | 徒町小鈴のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Anyoji Hime cards | 安養寺姫芽のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Katsuragi Izumi cards | 桂城泉のカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Obtain 5 different Ceras Yanagida Lilienfeld cards | セラス 柳田 リリエンフェルトのカードを5種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Obtain 20 different cards in total | カードを計20種類入手しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Otomune Kozue styles to a total of 300 | 乙宗梢のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Yugiri Tsuzuri styles to a total of 300 | 夕霧綴理のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Fujishima Megumi styles to a total of 300 | 藤島慈のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Hinoshita Kaho styles to a total of 300 | 日野下花帆のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Murano Sayaka styles to a total of 300 | 村野さやかのスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Osawa Rurino styles to a total of 300 | 大沢瑠璃乃のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Momose Ginko styles to a total of 300 | 百生吟子のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Kachimachi Kosuzu styles to a total of 300 | 徒町小鈴のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Anyoji Hime styles to a total of 300 | 安養寺姫芽のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Katsuragi Izumi styles to a total of 300 | 桂城泉のスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Raise the Style Lv. across all Ceras Yanagida Lilienfeld styles to a total of 300 | セラス 柳田 リリエンフェルトのスタイルのスタイルLv.を合計300まで上げよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x50 | Clear all types of Daily Live Shows at Difficulty I | デイリーライブの難易度Iを全てクリアしよう |
 
 
 
@@ -183,46 +183,46 @@ Completing all of the Missions in a given Newcomer Missions subcategory will ear
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 1 | 2023 April ç¬¬1è©±ãè±å²ãããï¼ãPART1ãèª­ãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 2 | 2023 April ç¬¬1è©±ãè±å²ãããï¼ãPART2ãèª­ãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 3 | 2023 April ç¬¬1è©±ãè±å²ãããï¼ãPART3ãèª­ãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 4 | 2023 April ç¬¬1è©±ãè±å²ãããï¼ãPART4ãèª­ãã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 5 | 2023 April ç¬¬1è©±ãè±å²ãããï¼ãPART5ãèª­ãã |
-| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a WithÃMEETS archive 1 time | ããããã®WithÃMEETSã®ã¢ã¼ã«ã¤ãã1åè¦è´ããã |
-| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a WithÃMEETS archive 2 times | ããããã®WithÃMEETSã®ã¢ã¼ã«ã¤ãã2åè¦è´ããã |
-| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a WithÃMEETS archive 3 times | ããããã®WithÃMEETSã®ã¢ã¼ã«ã¤ãã3åè¦è´ããã |
-| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a FesÃLIVE archive 1 time | ããããã®FesÃLIVEã®ã¢ã¼ã«ã¤ãã1åè¦è´ããã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 1 | 2023 April 第1話『花咲きたい！』PART1を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 2 | 2023 April 第1話『花咲きたい！』PART2を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 3 | 2023 April 第1話『花咲きたい！』PART3を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 4 | 2023 April 第1話『花咲きたい！』PART4を読もう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Watch 2023 April Chapter 1: I Want to Blossom! Part 5 | 2023 April 第1話『花咲きたい！』PART5を読もう |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 1 time | いずれかのWith×MEETSのアーカイブを1回視聴しよう |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 2 times | いずれかのWith×MEETSのアーカイブを2回視聴しよう |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a With×MEETS archive 3 times | いずれかのWith×MEETSのアーカイブを3回視聴しよう |
+| ![](https://i.imgur.com/Q7CqZ0X.png) | Bouquet (Standard) x25 | Watch a Fes×LIVE archive 1 time | いずれかのFes×LIVEのアーカイブを1回視聴しよう |
 
 
 ### School Idol Stage
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Pull from a Gacha banner 1 time | ããããã®ã¬ãã£ã1åå¼ãã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x90000 | Use a selection ticket to obtain a member card of your choosing | ã»ã¬ã¯ããã±ãããä½¿ç¨ãã¦ä»»æã®ã¡ã³ãã¼ã«ã¼ããäº¤æããã |
-| ![](https://i.imgur.com/S26AuJG.png) | Skill Book (Beginner) x110 and Skill Book (Intermediate) x50 | Clear 3 Quest Live Shows | ã¯ã¨ã¹ãã©ã¤ãã3åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/mXhC7cO.png) | Gem Pieces (R1) x22 | Clear 10 Quest Live Shows | ã¯ã¨ã¹ãã©ã¤ãã10åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/jZ9iefI.png) | Gem Pieces (R2) x10 | Clear 30 Quest Live Shows | ã¯ã¨ã¹ãã©ã¤ãã30åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/kn9uzBc.png) | Style Medals (Beginner) x48 | Clear 3 Daily Live Shows | ãã¤ãªã¼ã©ã¤ãã3åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/1ImA8id.png) | Style Medals (Intermediate) x24 | Clear 6 Daily Live Shows | ãã¤ãªã¼ã©ã¤ãã6åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x90000 | Spend a Music Pt. to unlock 1 song | ãã¥ã¼ã¸ãã¯Pt.ãæ¶è²»ãã¦æ¥½æ²ã1ã¤è§£æ¾ããã |
-| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Check the unlock requirements for any member's Dream Live Show | ããªã¼ã ã©ã¤ãã§ããããã®ã¡ã³ãã¼ã®ã¯ã¨ã¹ãè§£æ¾æ¡ä»¶ãç¢ºèªããã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x75000 | Raise any member card's level to 10 in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã®ã¬ãã«ã10ã«ããã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x75000 | Undergo Special Training (Idolization) for any member card in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã1åç¹è¨ããã |
-| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Open the Limit Break screen for any member card in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã§è§£æ¾ç»é¢ãéãã |
-| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Set a member card as your Ace Card in Formations | ç·¨æã§ããããã®ã¡ã³ãã¼ã«ã¼ããã¨ã¼ã¹ã«ã¼ãã«è¨­å®ããã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x60000 | Make use of the Auto Formation function in Formations 1 time | ç·¨æã§ããããç·¨æã1åä½¿ç¨ããã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x200 | Pull from a Gacha banner 1 time | いずれかのガチャを1回引こう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x90000 | Use a selection ticket to obtain a member card of your choosing | セレクトチケットを使用して任意のメンバーカードを交換しよう |
+| ![](https://i.imgur.com/S26AuJG.png) | Skill Book (Beginner) x110 and Skill Book (Intermediate) x50 | Clear 3 Quest Live Shows | クエストライブを3回クリアしよう |
+| ![](https://i.imgur.com/mXhC7cO.png) | Gem Pieces (R1) x22 | Clear 10 Quest Live Shows | クエストライブを10回クリアしよう |
+| ![](https://i.imgur.com/jZ9iefI.png) | Gem Pieces (R2) x10 | Clear 30 Quest Live Shows | クエストライブを30回クリアしよう |
+| ![](https://i.imgur.com/kn9uzBc.png) | Style Medals (Beginner) x48 | Clear 3 Daily Live Shows | デイリーライブを3回クリアしよう |
+| ![](https://i.imgur.com/1ImA8id.png) | Style Medals (Intermediate) x24 | Clear 6 Daily Live Shows | デイリーライブを6回クリアしよう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x90000 | Spend a Music Pt. to unlock 1 song | ミュージックPt.を消費して楽曲を1つ解放しよう |
+| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Check the unlock requirements for any member's Dream Live Show | ドリームライブでいずれかのメンバーのクエスト解放条件を確認しよう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x75000 | Raise any member card's level to 10 in Training | 育成でいずれかのメンバーカードのレベルを10にしよう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x75000 | Undergo Special Training (Idolization) for any member card in Training | 育成でいずれかのメンバーカードを1回特訓しよう |
+| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Open the Limit Break screen for any member card in Training | 育成でいずれかのメンバーカードで解放画面を開こう |
+| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x1 | Set a member card as your Ace Card in Formations | 編成でいずれかのメンバーカードをエースカードに設定しよう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x60000 | Make use of the Auto Formation function in Formations 1 time | 編成でおすすめ編成を1回使用しよう |
 
 
 ### Customization
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|-----------------------|-----------------------|-------------------------|
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change the home screen wallpaper | ãã¼ã å£ç´ãå¤æ´ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Display the clock on the home screen | ãã¼ã ç»é¢ã«æè¨ãè¡¨ç¤ºããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change the design of the clock | æè¨ã®ãã¶ã¤ã³ãå¤æ´ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Set a member card animation as the home screen wallpaper | ããããã®ã¡ã³ãã¼ã®ã¢ãã¡ã¼ã·ã§ã³ã«ã¼ãããã¼ã å£ç´ã«è¨­å®ããã |
-| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change your profile card | ãã­ãã£ã¼ã«ã«ã¼ããå¤æ´ããã |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change the home screen wallpaper | ホーム壁紙を変更しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Display the clock on the home screen | ホーム画面に時計を表示しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change the design of the clock | 時計のデザインを変更しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Set a member card animation as the home screen wallpaper | いずれかのメンバーのアニメーションカードをホーム壁紙に設定しよう |
+| ![](https://i.imgur.com/CKOXOQd.png) | SIsCa x100 | Change your profile card | プロフィールカードを変更しよう |
 
 
 
@@ -340,18 +340,18 @@ Every time you reach the required total in one of these categories, your Class i
 
 | Image | Rewards | Requirements (English) | Requirements (Japanese) |
 |---|---|---|---|
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x50000, Skill Book (Beginner) x50, Sol/Luna/Stella Pieces (R1) x1000 | Clear any song on NORMAL difficulty 1 time | ããããã®æ¥½æ²ã®é£æåº¦NORMALã1åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x50000, Style Medals (Beginner) x200 | Raise any member card's level to 30 in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã®ã¬ãã«ã30ã«ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x100000, Skill Book (Intermediate) x50, Sol/Luna/Stella Pieces (R2) x200 | Clear songs 5 times | ããããã®æ¥½æ²ã5åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Medals (Intermediate) x120 | Level up any member card's Center Skill or Skill in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã®ã»ã³ã¿ã¼ã¹ã­ã«ãã¾ãã¯ã¹ã­ã«ãå¼·åããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Medals (Beginner) x200, Style Medals (Intermediate) x60 | Undergo Special Training for any member card in Training | è²æã§ããããã®ã¡ã³ãã¼ã«ã¼ãã1åç¹è¨ããã |
-| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x5, Skill Book (Beginner) x100, Sol/Luna/Stella Pieces (R1) x1000 | Clear any song on HARD difficulty or higher 1 time | ããããã®æ¥½æ²ã®é£æåº¦HARDä»¥ä¸ã1åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Music Pt. x5, Skill Book (Intermediate) x50, Style Medals (Intermediate) x120 | Spend a Music Pt. to unlock 1 song | ãã¥ã¼ã¸ãã¯Pt.ãæ¶è²»ãã¦æ¥½æ²ã1ã¤è§£æ¾ããã |
-| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x150000, 100-Play Pt. Charge Ticket x3, Skill Book (Intermediate) x100, Sol/Luna/Stella Pieces (R2) x300 | Clear songs 10 times | ããããã®æ¥½æ²ã10åã¯ãªã¢ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Skill Book (Intermediate) x100, Style Medals (Advanced) x25 | Make use of the Auto Formation function in Formations 1 time | ç·¨æã§ããããç·¨æã1åä½¿ããã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, Skill Book (Advanced) x25, Sol/Luna/Stella Pieces (R3) x25 | Use a "10-Pull Card Pack Ticket (2025/H1)" to pull from Gacha | ã10é£ã«ã¼ãããã¯ãã±ããï¼2025/H1ï¼ããä½¿ç¨ãã¦ã¬ãã£ãå¼ãã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x1, Style Pts. x150000, Skill Book (Advanced) x25, Sol/Luna/Stella Pieces (R3) x25 | Allow Skills to activate 7 times within 1 song | 1ãã¬ã¤ã®éã«ã¹ã­ã«ãåè¨7åçºåãããã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, 100-Play Pt. Charge Ticket x2, Style Pts. x200000, Skill Book (Advanced) x50, Sol/Luna/Stella Pieces (R3) x25 | Allow a Center Skill to activate 1 time | ã»ã³ã¿ã¼ã¹ã­ã«ã1åçºåãããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x2, Style Pts. x250000, Style Medals (Advanced) x25 | Reach Voltage Lv. 8 or higher within 1 song | 1ãã¬ã¤ã®éã«ãã«ãã¼ã¸Lv.ã8ä»¥ä¸ã«ããã |
-| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, 100-Play Pt. Charge Ticket x3, Style Pts. x300000, Skill Book (Advanced) x50, Sol/Luna/Stella Pieces (R3) x50 | Achieve at least 1,500,000 Score in any song | ããããã®æ¥½æ²ã§ã¹ã³ã¢ã1500000ä»¥ä¸ç²å¾ããã |
-| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x3, Style Pts. x500000, Sol/Luna/Stella Pieces (R4) x25 | Achieve a FULL COMBO in any song 1 time | ããããã®æ¥½æ²ã§FULL COMBOã1åéæããã |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x50000, Skill Book (Beginner) x50, Sol/Luna/Stella Pieces (R1) x1000 | Clear any song on NORMAL difficulty 1 time | いずれかの楽曲の難易度NORMALを1回クリアしよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x50000, Style Medals (Beginner) x200 | Raise any member card's level to 30 in Training | 育成でいずれかのメンバーカードのレベルを30にしよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Pts. x100000, Skill Book (Intermediate) x50, Sol/Luna/Stella Pieces (R2) x200 | Clear songs 5 times | いずれかの楽曲を5回クリアしよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Medals (Intermediate) x120 | Level up any member card's Center Skill or Skill in Training | 育成でいずれかのメンバーカードのセンタースキル、またはスキルを強化しよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Style Medals (Beginner) x200, Style Medals (Intermediate) x60 | Undergo Special Training for any member card in Training | 育成でいずれかのメンバーカードを1回特訓しよう |
+| ![](https://i.imgur.com/1apCMk5.png) | Music Pt. x5, Skill Book (Beginner) x100, Sol/Luna/Stella Pieces (R1) x1000 | Clear any song on HARD difficulty or higher 1 time | いずれかの楽曲の難易度HARD以上を1回クリアしよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Music Pt. x5, Skill Book (Intermediate) x50, Style Medals (Intermediate) x120 | Spend a Music Pt. to unlock 1 song | ミュージックPt.を消費して楽曲を1つ解放しよう |
+| ![](https://i.imgur.com/ZnhGfR5.png) | Style Pts. x150000, 100-Play Pt. Charge Ticket x3, Skill Book (Intermediate) x100, Sol/Luna/Stella Pieces (R2) x300 | Clear songs 10 times | いずれかの楽曲を10回クリアしよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, Skill Book (Intermediate) x100, Style Medals (Advanced) x25 | Make use of the Auto Formation function in Formations 1 time | 編成でおすすめ編成を1回使しよう |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, Skill Book (Advanced) x25, Sol/Luna/Stella Pieces (R3) x25 | Use a "10-Pull Card Pack Ticket (2025/H1)" to pull from Gacha | 「10連カードパックチケット（2025/H1）」を使用してガチャを引こう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x1, Style Pts. x150000, Skill Book (Advanced) x25, Sol/Luna/Stella Pieces (R3) x25 | Allow Skills to activate 7 times within 1 song | 1プレイの間にスキルを合計7回発動させよう |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, 100-Play Pt. Charge Ticket x2, Style Pts. x200000, Skill Book (Advanced) x50, Sol/Luna/Stella Pieces (R3) x25 | Allow a Center Skill to activate 1 time | センタースキルを1回発動させよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x2, Style Pts. x250000, Style Medals (Advanced) x25 | Reach Voltage Lv. 8 or higher within 1 song | 1プレイの間にボルテージLv.を8以上にしよう |
+| ![](https://i.imgur.com/Z1bOkQp.png) | Crystal Charm x3, 100-Play Pt. Charge Ticket x3, Style Pts. x300000, Skill Book (Advanced) x50, Sol/Luna/Stella Pieces (R3) x50 | Achieve at least 1,500,000 Score in any song | いずれかの楽曲でスコアを1500000以上獲得しよう |
+| ![](https://i.imgur.com/pVWjNK8.png) | 10-Pull Card Pack Ticket (2025/H1) x1, 100-Play Pt. Charge Ticket x3, Style Pts. x500000, Sol/Luna/Stella Pieces (R4) x25 | Achieve a FULL COMBO in any song 1 time | いずれかの楽曲でFULL COMBOを1回達成しよう |
