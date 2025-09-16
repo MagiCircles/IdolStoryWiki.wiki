@@ -238,6 +238,6 @@ Nah, nah. This is just… how my wonderful juniors are.
 
 ***
 
-## <div align="center">[Go to Episode 18 ~ Epilogue ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%2018%20~%20Part%20Epilogue)</div>
+## <div align="center">[Go to Episode 18 ~ Epilogue ▶](https://idol.st/wiki/Link!%20Like!:%20Episode%2018%20~%20Epilogue)</div>
 
 ## <div align="center">[◀ Back to Episode 18 ~ Part 9](https://idol.st/wiki/Link!%20Like!:%20Episode%2017%20~%20Part%209)</div>
