@@ -10,4 +10,4 @@
 # [![Part08](https://i.imgur.com/jGXis0Z.png)](/wiki/Link!%20Like!:%20Episode%2018%20~%20Part%208)
 # [![Part09](https://i.imgur.com/ojsmpz5.png)](/wiki/Link!%20Like!:%20Episode%2018%20~%20Part%209)
 # [![Part10](https://i.imgur.com/PMopJsM.png)](/wiki/Link!%20Like!:%20Episode%2018%20~%20Part%2010)
-# [![Part11](https://i.imgur.com/TW452XG.png)](/wiki/Link!%20Like!:%20Episode%2018%20~%20Part%20Epilogue)
+# [![Part11](https://i.imgur.com/TW452XG.png)](/wiki/Link!%20Like!:%20Episode%2018%20~%20Epilogue)
